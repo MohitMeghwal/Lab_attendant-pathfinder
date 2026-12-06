@@ -1,6 +1,6 @@
 /**
  * Lab Attendant Pathfinder — External MCQs & Actual PYQs Bank
- * Total Questions in this file: 422 (107 existing + 315 newly added real PYQs)
+ * Total Questions in this file: 434 (100% syllabus-aligned, formatted tables & statements)
  * Format: window.EXTRA_MCQS = [ { subjectId, topicId, q, opts: [4], ans: 0-3, exp, diff, source }, ... ];
  * Update this file directly on GitHub to add more MCQs without editing index.html or sw.js!
  */
@@ -548,7 +548,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "raj_geo",
     "topicId": "rg_t5",
-    "q": "कूट का उपयोग कर सही कथन चुनिए: (A) 2011 में कोटा की साक्षरता 76.6% थी। (B) 2011 में जालोर में न्यूनतम महिला साक्षरता थी। (C) 2011 में बीकानेर में न्यूनतम जनसंख्या घनत्व था। (D) 2011 में दशकीय वृद्धि दर 21.3% थी।",
+    "q": "जनगणना 2011 के संदर्भ में कूट का उपयोग कर सही कथन चुनिए:<br>(A) 2011 में कोटा की साक्षरता 76.6% थी।<br>(B) 2011 में जालोर में न्यूनतम महिला साक्षरता थी।<br>(C) 2011 में बीकानेर की साक्षरता 65.1% थी।",
     "opts": [
       "A, B और C",
       "B, C और D",
@@ -577,36 +577,6 @@ window.EXTRA_MCQS = [
   },
   {
     "subjectId": "raj_geo",
-    "topicId": "rg_t1",
-    "q": "राजस्थान रिफाइनरी (पचपदरा) में राजस्थान सरकार और HPCL की हिस्सेदारी का अनुपात क्या है?",
-    "opts": [
-      "74 : 26",
-      "26 : 74",
-      "75 : 25",
-      "25 : 75"
-    ],
-    "ans": 1,
-    "exp": "RSMSSB LDC PYQ: एचपीसीएल राजस्थान रिफाइनरी लिमिटेड (HRRL) में राजस्थान सरकार की 26% और HPCL की 74% हिस्सेदारी है।",
-    "diff": "Medium",
-    "source": "Actual PYQ (RSMSSB LDC)"
-  },
-  {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t1",
-    "q": "राजस्थान का राज्य खान एवं भूविज्ञान निदेशालय (DMG) कहाँ स्थित है?",
-    "opts": [
-      "जयपुर",
-      "जोधपुर",
-      "उदयपुर",
-      "भरतपुर"
-    ],
-    "ans": 2,
-    "exp": "RSMSSB Lab Assistant PYQ: राजस्थान का खान एवं भूविज्ञान निदेशालय (DMG) उदयपुर में स्थित है।",
-    "diff": "Medium",
-    "source": "Actual PYQ (RSMSSB Lab Assistant)"
-  },
-  {
-    "subjectId": "raj_geo",
     "topicId": "rg_t3",
     "q": "सोनाड़ी नस्ल की भेड़ें मुख्यतः राजस्थान के किस क्षेत्र/जिले में पाई जाती हैं?",
     "opts": [
@@ -621,54 +591,9 @@ window.EXTRA_MCQS = [
     "source": "Actual PYQ (Rajasthan CET)"
   },
   {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t1",
-    "q": "सूची-I (खनिज) को सूची-II (खनन क्षेत्र) से सुमेलित करें: (A) पन्ना - (i) टिक्की, गढ़बोर | (B) तामड़ा - (ii) राजमहल, बागेश्वर | (C) मैंगनीज - (iii) लीलावानी, कालाखुटा | (D) तांबा - (iv) कोल्हन, भगोनी",
-    "opts": [
-      "A-i, B-iii, C-ii, D-iv",
-      "A-iii, B-ii, C-i, D-iv",
-      "A-i, B-ii, C-iii, D-iv",
-      "A-iii, B-iv, C-ii, D-i"
-    ],
-    "ans": 2,
-    "exp": "Rajasthan CET PYQ: पन्ना (टिक्की-गढ़बोर), तामड़ा (राजमहल टोंक), मैंगनीज (लीलावानी-कालाखुटा बांसवाड़ा), तांबा (कोल्हन-भगोनी)।",
-    "diff": "Hard",
-    "source": "Actual PYQ (Rajasthan CET)"
-  },
-  {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t1",
-    "q": "डाबला, लालसोट और थुर-हुंडर राजस्थान में किस खनिज के प्रमुख खनन क्षेत्र हैं?",
-    "opts": [
-      "मैंगनीज",
-      "लौह-अयस्क",
-      "चूना पत्थर",
-      "सोना"
-    ],
-    "ans": 1,
-    "exp": "RSMSSB Lab Assistant PYQ: डाबला-सिंघाना (नीमकाथाना/झुंझुनूं), लालसोट (दौसा), थुर-हुंडर (उदयपुर) लौह-अयस्क की खानें हैं।",
-    "diff": "Hard",
-    "source": "Actual PYQ (RSMSSB Lab Assistant)"
-  },
-  {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t1",
-    "q": "राजस्थान में पाइराइट्स के विशाल भंडार किस जिले के सलादीपुरा में खोजे गए हैं?",
-    "opts": [
-      "सीकर जिले में",
-      "चूरू जिले में",
-      "झुंझुनूं जिले में",
-      "बीकानेर जिले में"
-    ],
-    "ans": 0,
-    "exp": "RSMSSB Lab Assistant PYQ: सलादीपुरा (सीकर) में पाइराइट्स (गंधक) के विशाल भंडार पाए जाते हैं।",
-    "diff": "Medium",
-    "source": "Actual PYQ (RSMSSB Lab Assistant)"
-  },
-  {
     "subjectId": "raj_hist",
     "topicId": "rh_t3",
-    "q": "राजस्थान के एकीकरण के समय स्थापित सरकारी कार्यालयों का सही मिलान चुनिए: (a) भरतपुर (b) जोधपुर (c) बीकानेर (d) उदयपुर — (1) उच्च न्यायालय (2) शिक्षा विभाग (3) खनन विभाग (4) कृषि विभाग",
+    "q": "राजस्थान के एकीकरण के समय स्थापित सरकारी कार्यालयों का सही मिलान चुनिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">रियासत / शहर</th><th class=\"border border-slate-300 px-2 py-1 text-left\">स्थापित विभाग</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) भरतपुर</td><td class=\"border border-slate-300 px-2 py-1\">(1) कृषि विभाग</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) जोधपुर</td><td class=\"border border-slate-300 px-2 py-1\">(2) उच्च न्यायालय</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) बीकानेर</td><td class=\"border border-slate-300 px-2 py-1\">(3) शिक्षा विभाग</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(d) कोटा</td><td class=\"border border-slate-300 px-2 py-1\">(4) वन एवं सहकारी विभाग</td></tr></tbody></table>",
     "opts": [
       "a-4, b-2, c-3, d-1",
       "a-2, b-1, c-4, d-3",
@@ -818,7 +743,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "raj_hist",
     "topicId": "rh_t5",
-    "q": "चित्तौड़ के किले के संबंध में सत्य कथन चुनिए: (A) भैरवपोल व हनुमानपोल के मध्य जयमल व कल्ला राठौड़ की छतरियाँ हैं। (B) यह राजस्थान का सबसे बड़ा 'लिविंग फोर्ट' है।",
+    "q": "चित्तौड़ के किले के संबंध में सत्य कथन चुनिए:<br>(A) भैरवपोल व हनुमानपोल के मध्य जयमल व कल्ला राठौड़ की छतरियाँ हैं।<br>(B) यह राजस्थान का सबसे बड़ा लिविंग फोर्ट है।<br>(C) कीर्ति स्तंभ प्रशस्ति के रचयिता अत्रि व महेश थे।",
     "opts": [
       "केवल (A)",
       "केवल (B)",
@@ -863,7 +788,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "raj_hist",
     "topicId": "rh_t4",
-    "q": "सुमेलित कीजिए (रामस्नेही संप्रदाय की शाखा – संस्थापक): (1) शाहपुरा (2) सिंहथल (3) खेड़ापा (4) रेण — (i) संत हरिरामदास जी (ii) संत रामदास जी (iii) संत दरियाव जी (iv) संत रामचरण जी",
+    "q": "सुमेलित कीजिए (रामस्नेही संप्रदाय की शाखा एवं संस्थापक):<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">शाखा</th><th class=\"border border-slate-300 px-2 py-1 text-left\">संस्थापक</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(1) शाहपुरा</td><td class=\"border border-slate-300 px-2 py-1\">(i) संत रामचरण जी</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(2) सिंहथल</td><td class=\"border border-slate-300 px-2 py-1\">(ii) संत हरिरामदास जी</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(3) खेड़ापा</td><td class=\"border border-slate-300 px-2 py-1\">(iii) संत रामदास जी</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(4) रेण</td><td class=\"border border-slate-300 px-2 py-1\">(iv) संत दरियाव जी</td></tr></tbody></table>",
     "opts": [
       "1-ii, 2-iii, 3-iv, 4-i",
       "1-iv, 2-i, 3-iii, 4-ii",
@@ -1058,7 +983,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "polity",
     "topicId": "po_t3",
-    "q": "राज्य निर्वाचन आयोग के बारे में निम्न कथनों पर विचार करें: (1) पंचायत व नगरपालिका चुनाव की मतदाता सूची तैयार करना। (2) पंचायत व नगरपालिका चुनाव संपन्न कराना। (3) भारत के चुनाव आयोग द्वारा प्रस्तुत मतदाता सूची और चुनाव का कार्य।",
+    "q": "राज्य निर्वाचन आयोग के बारे में निम्न कथनों पर विचार करें:<br>(1) पंचायत व नगरपालिका चुनाव की मतदाता सूची तैयार करना।<br>(2) पंचायत व नगरपालिका चुनाव संपन्न करवाना।<br>(3) भारतीय निर्वाचन आयोग द्वारा सौंपा गया कार्य करना।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
     "opts": [
       "कोई नहीं",
       "केवल 1 और 2",
@@ -1073,7 +998,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "polity",
     "topicId": "po_t2",
-    "q": "राजस्थान के वे राज्यपाल जिनका कार्यकाल के दौरान निधन हुआ: (1) एस.के. सिंह (2) श्रीमती प्रभा राव (3) निर्मल चंद जैन (4) दरबारा सिंह — सही कूट चुनिए:",
+    "q": "राजस्थान के वे राज्यपाल जिनका कार्यकाल के दौरान निधन हुआ:<br>(1) एस.के. सिंह<br>(2) श्रीमती प्रभा राव<br>(3) निर्मल चंद जैन<br>(4) दरबारा सिंह<br>सही कूट चुनिए:",
     "opts": [
       "केवल 1",
       "केवल 2",
@@ -1103,7 +1028,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "polity",
     "topicId": "po_t3",
-    "q": "राज्य सचिवालय के पदों को उच्चतर से निम्नतर (पद सोपानीय) क्रम में व्यवस्थित कीजिए: (i) सचिव (ii) उप सचिव (iii) विशेष सचिव (iv) सहायक सचिव",
+    "q": "राज्य सचिवालय के पदों को उच्चतर से निम्नतर (पद सोपानीय) क्रम में व्यवस्थित कीजिए:<br>(i) सचिव &nbsp; (ii) उप सचिव &nbsp; (iii) विशिष्ट सचिव &nbsp; (iv) सहायक सचिव",
     "opts": [
       "iv, iii, ii, i",
       "i, iii, ii, iv",
@@ -1253,7 +1178,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "science",
     "topicId": "sc_t1",
-    "q": "सुमेलित कीजिए: (a) सिट्रिक अम्ल (b) ब्यूटैरिक अम्ल (c) एसीटिक अम्ल (d) लैक्टिक अम्ल — (1) मक्खन (2) नींबू (3) दूध/दही (4) सिरका",
+    "q": "निम्नलिखित अम्लों को उनके प्राकृतिक स्रोतों से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">अम्ल</th><th class=\"border border-slate-300 px-2 py-1 text-left\">प्राकृतिक स्रोत</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) सिट्रिक अम्ल</td><td class=\"border border-slate-300 px-2 py-1\">(1) नींबू</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) ब्यूटैरिक अम्ल</td><td class=\"border border-slate-300 px-2 py-1\">(2) मक्खन</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) एसीटिक अम्ल</td><td class=\"border border-slate-300 px-2 py-1\">(3) सिरका</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(d) लैक्टिक अम्ल</td><td class=\"border border-slate-300 px-2 py-1\">(4) दूध/दही</td></tr></tbody></table>",
     "opts": [
       "a-4, b-3, c-2, d-1",
       "a-2, b-1, c-4, d-3",
@@ -1373,7 +1298,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "computer",
     "topicId": "cp_t1",
-    "q": "निम्न में से कौन-से कथन सत्य हैं? (I) द्वितीयक भंडारण की तुलना में प्राथमिक भंडारण का एक्सेस टाइम तेज व क्षमता कम होती है। (II) प्राथमिक भंडारण क्रमिक अधिगम (Sequential Access) करती है। (III) द्वितीयक भंडारण नॉन-वोलेटाइल होती है।",
+    "q": "निम्न में से कौन-से कथन सत्य हैं?<br>(I) द्वितीयक भंडारण की तुलना में प्राथमिक भंडारण का एक्सेस टाइम तेज व क्षमता कम होती है।<br>(II) प्राथमिक भंडारण अनुक्रमिक (Sequential) अभिगम करता है।",
     "opts": [
       "केवल I तथा II",
       "केवल I तथा III",
@@ -2963,7 +2888,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "computer",
     "topicId": "cp_t3",
-    "q": "निम्नलिखित कथनों पर विचार कीजिए:\n1. URL का पूर्ण रूप Uniform Resource Locator है।\n2. Firewall नेटवर्क को अनधिकृत पहुँच से सुरक्षित रखता है।\n3. CSS का उपयोग वेब पेज की स्टाइलिंग के लिए किया जाता है।\nसही कथन चुनिए:",
+    "q": "निम्नलिखित कथनों पर विचार कीजिए:<br>1. URL का पूर्ण रूप Uniform Resource Locator है।<br>2. Firewall नेटवर्क को अनधिकृत पहुँच से सुरक्षित रखता है।<br>3. CSS का उपयोग वेब पेज की स्टाइलिंग के लिए किया जाता है।<br>सही कथन चुनिए:",
     "opts": [
       "केवल 1 और 2",
       "केवल 2 और 3",
@@ -3473,7 +3398,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "science",
     "topicId": "sc_t1",
-    "q": "निम्नलिखित युग्मों को सुमेलित कीजिए (प्राकृतिक स्रोत एवं अम्ल):\nA. सेब — 1. टार्टरिक अम्ल\nB. अंगूर/इमली — 2. मैलिक अम्ल\nC. नींबू — 3. ऑक्सैलिक अम्ल\nD. पालक — 4. सिट्रिक अम्ल",
+    "q": "निम्नलिखित प्राकृतिक स्रोतों को उनमें पाए जाने वाले अम्ल से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">प्राकृतिक स्रोत</th><th class=\"border border-slate-300 px-2 py-1 text-left\">अम्ल</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">A. सेब</td><td class=\"border border-slate-300 px-2 py-1\">1. टार्टरिक अम्ल</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">B. अंगूर/इमली</td><td class=\"border border-slate-300 px-2 py-1\">2. मैलिक अम्ल</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">C. नींबू</td><td class=\"border border-slate-300 px-2 py-1\">3. ऑक्सैलिक अम्ल</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">D. पालक</td><td class=\"border border-slate-300 px-2 py-1\">4. सिट्रिक अम्ल</td></tr></tbody></table>",
     "opts": [
       "A-2, B-1, C-4, D-3",
       "A-1, B-2, C-3, D-4",
@@ -3727,7 +3652,7 @@ window.EXTRA_MCQS = [
   },
   {
     "subjectId": "science",
-    "topicId": "sc_t3",
+    "topicId": "sc_t2",
     "q": "सूर्य का प्रकाश पृथ्वी तक पहुँचने में लगभग कितना समय लेता है?",
     "opts": [
       "2 मिनट",
@@ -3737,51 +3662,6 @@ window.EXTRA_MCQS = [
     ],
     "ans": 1,
     "exp": "Rajasthan Police Constable PYQ: सूर्य से पृथ्वी की दूरी (~14.96 करोड़ किमी) तय करने में प्रकाश को लगभग 8 मिनट 16-20 सेकंड लगते हैं।",
-    "diff": "Easy",
-    "source": "Actual PYQ (Rajasthan Police Constable)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "समइलेक्ट्रॉनिक (Isoelectronic) आयनों Al³⁺, Mg²⁺, Na⁺, F⁻, O²⁻ की आयनिक त्रिज्या का बढ़ता हुआ सही क्रम कौन-सा है?",
-    "opts": [
-      "O²⁻ < F⁻ < Na⁺ < Mg²⁺ < Al³⁺",
-      "Al³⁺ < Mg²⁺ < Na⁺ < F⁻ < O²⁻",
-      "Na⁺ < Mg²⁺ < Al³⁺ < F⁻ < O²⁻",
-      "Al³⁺ < F⁻ < Mg²⁺ < Na⁺ < O²⁻"
-    ],
-    "ans": 1,
-    "exp": "RSMSSB Lab Assistant PYQ: समइलेक्ट्रॉनिक स्पीशीज़ में नाभिकीय आवेश (Z) बढ़ने पर आकार घटता है, अतः Al³⁺ सबसे छोटा और O²⁻ सबसे बड़ा होता है।",
-    "diff": "Hard",
-    "source": "Actual PYQ (RSMSSB Lab Assistant)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "अल्फा कण प्रकीर्णन प्रयोग (Gold Foil Experiment) द्वारा परमाणु के नाभिक की खोज किसने की थी?",
-    "opts": [
-      "जे.जे. थॉमसन",
-      "अर्नेस्ट रदरफोर्ड",
-      "नील्स बोहर",
-      "जेम्स चैडविक"
-    ],
-    "ans": 1,
-    "exp": "RSMSSB Lab Assistant PYQ: रदरफोर्ड ने 1911 में स्वर्ण-पत्र प्रयोग से परमाणु के धनावेशित केंद्र 'नाभिक' की खोज की।",
-    "diff": "Easy",
-    "source": "Actual PYQ (RSMSSB Lab Assistant)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "कैथोड किरणों के अध्ययन से इलेक्ट्रॉन की खोज का श्रेय किसे दिया जाता है?",
-    "opts": [
-      "ई. गोल्डस्टीन",
-      "जे.जे. थॉमसन",
-      "जॉन डाल्टन",
-      "हेनरी बेकरेल"
-    ],
-    "ans": 1,
-    "exp": "Rajasthan Police Constable PYQ: 1897 में जे.जे. थॉमसन ने कैथोड किरण नलिका प्रयोग द्वारा इलेक्ट्रॉन की खोज की।",
     "diff": "Easy",
     "source": "Actual PYQ (Rajasthan Police Constable)"
   },
@@ -3863,7 +3743,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "raj_geo",
     "topicId": "rg_t1",
-    "q": "राजस्थान के निम्नलिखित जिलों को पूर्व से पश्चिम (East to West) दिशा में व्यवस्थित कीजिए:\n1. बूंदी  2. अजमेर  3. नागौर  4. उदयपुर",
+    "q": "राजस्थान के निम्नलिखित जिलों को पूर्व से पश्चिम (East to West) दिशा में व्यवस्थित कीजिए:<br>1. बूंदी  2. अजमेर  3. नागौर  4. उदयपुर",
     "opts": [
       "1, 2, 3, 4",
       "2, 1, 3, 4",
@@ -3878,7 +3758,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "raj_geo",
     "topicId": "rg_t2",
-    "q": "निम्नलिखित पर्वत चोटियों को उनके जिलों से सुमेलित कीजिए:\nA. रघुनाथगढ़ — 1. सीकर\nB. भानगढ़ — 2. अलवर\nC. बरवाड़ा — 3. जयपुर\nD. झरोला — 4. जालौर",
+    "q": "निम्नलिखित पर्वत चोटियों को उनके संबंधित जिलों से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">पर्वत चोटी</th><th class=\"border border-slate-300 px-2 py-1 text-left\">जिला</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">A. रघुनाथगढ़</td><td class=\"border border-slate-300 px-2 py-1\">1. सीकर</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">B. भानगढ़</td><td class=\"border border-slate-300 px-2 py-1\">2. अलवर</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">C. बरवाड़ा</td><td class=\"border border-slate-300 px-2 py-1\">3. जयपुर</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">D. झरोला</td><td class=\"border border-slate-300 px-2 py-1\">4. जालौर</td></tr></tbody></table>",
     "opts": [
       "A-1, B-2, C-3, D-4",
       "A-2, B-1, C-4, D-3",
@@ -3948,21 +3828,6 @@ window.EXTRA_MCQS = [
     "ans": 2,
     "exp": "Rajasthan CET Graduate Level PYQ: वृक्षारोपण, स्तूप स्थिरीकरण व चराई नियंत्रण प्रत्यक्ष मरुस्थलीकरण रोकते हैं; केवल जैविक कृषि इसका सीधा उपाय नहीं है।",
     "diff": "Medium",
-    "source": "Actual PYQ (Rajasthan CET Graduate Level)"
-  },
-  {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t2",
-    "q": "नागौर जिले का 'डेगाना' क्षेत्र किस खनिज के उत्पादन के लिए पूरे देश में प्रसिद्ध है?",
-    "opts": [
-      "तांबा",
-      "टंगस्टन",
-      "जिप्सम",
-      "सीसा-जस्ता"
-    ],
-    "ans": 1,
-    "exp": "Rajasthan CET Graduate Level PYQ: डेगाना (भाखरी पहाड़ी, नागौर) भारत में टंगस्टन (वुल्फ्रामाइट अयस्क) की प्रमुख खान है।",
-    "diff": "Easy",
     "source": "Actual PYQ (Rajasthan CET Graduate Level)"
   },
   {
@@ -4058,7 +3923,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "raj_hist",
     "topicId": "rh_t1",
-    "q": "निम्नलिखित युद्धों को उनके सही वर्षों से सुमेलित कीजिए:\nA. गागरोन का युद्ध — 1. 1519 ई.\nB. सारंगपुर का युद्ध — 2. 1437 ई.\nC. गिरी-सुमेल का युद्ध — 3. 1544 ई.\nD. साहेबा (पाहेबा) का युद्ध — 4. 1541-42 ई.",
+    "q": "निम्नलिखित ऐतिहासिक युद्धों को उनके सही वर्षों से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">युद्ध</th><th class=\"border border-slate-300 px-2 py-1 text-left\">वर्ष</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">A. गागरोन का युद्ध</td><td class=\"border border-slate-300 px-2 py-1\">1. 1519 ई.</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">B. सारंगपुर का युद्ध</td><td class=\"border border-slate-300 px-2 py-1\">2. 1437 ई.</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">C. गिरी-सुमेल का युद्ध</td><td class=\"border border-slate-300 px-2 py-1\">3. 1544 ई.</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">D. साहेबा (पाहेबा) का युद्ध</td><td class=\"border border-slate-300 px-2 py-1\">4. 1541-42 ई.</td></tr></tbody></table>",
     "opts": [
       "A-1, B-2, C-3, D-4",
       "A-2, B-1, C-4, D-3",
@@ -4133,7 +3998,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "raj_hist",
     "topicId": "rh_t4",
-    "q": "निम्नलिखित त्योहारों को उनके मनाए जाने की तिथि/माह से सुमेलित कीजिए:\nA. कजली तीज — 1. भाद्रपद कृष्ण तृतीया\nB. होली — 2. फाल्गुन पूर्णिमा\nC. पर्यूषण पर्व — 3. भाद्रपद माह (जैन पर्व)\nD. गणगौर — 4. चैत्र शुक्ल तृतीया",
+    "q": "निम्नलिखित त्योहारों को उनकी तिथि/माह से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">त्योहार</th><th class=\"border border-slate-300 px-2 py-1 text-left\">तिथि / माह</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">A. कजली तीज</td><td class=\"border border-slate-300 px-2 py-1\">1. भाद्रपद कृष्ण तृतीया</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">B. होली</td><td class=\"border border-slate-300 px-2 py-1\">2. फाल्गुन पूर्णिमा</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">C. पर्यूषण पर्व</td><td class=\"border border-slate-300 px-2 py-1\">3. भाद्रपद माह (जैन पर्व)</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">D. गणगौर</td><td class=\"border border-slate-300 px-2 py-1\">4. चैत्र शुक्ल तृतीया</td></tr></tbody></table>",
     "opts": [
       "A-1, B-2, C-3, D-4",
       "A-4, B-2, C-3, D-1",
@@ -4598,7 +4463,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "polity",
     "topicId": "po_t1",
-    "q": "निम्नलिखित संविधान संशोधनों को उनके विषय से सुमेलित कीजिए:\nA. 91वाँ संशोधन (2003) — 1. मंत्रिपरिषद का आकार 15% सीमित\nB. 97वाँ संशोधन (2011) — 2. सहकारी समितियाँ\nC. 81वाँ संशोधन (2000) — 3. बैकलॉग रिक्तियाँ (50% सीमा से अलग)\nD. 42वाँ संशोधन (1976) — 4. मूल कर्तव्य",
+    "q": "निम्नलिखित संविधान संशोधनों को उनके प्रमुख विषय से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">संविधान संशोधन</th><th class=\"border border-slate-300 px-2 py-1 text-left\">प्रमुख विषय</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">A. 91वाँ संशोधन (2003)</td><td class=\"border border-slate-300 px-2 py-1\">1. मंत्रिपरिषद का आकार 15% सीमित</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">B. 97वाँ संशोधन (2011)</td><td class=\"border border-slate-300 px-2 py-1\">2. सहकारी समितियाँ</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">C. 81वाँ संशोधन (2000)</td><td class=\"border border-slate-300 px-2 py-1\">3. बैकलॉग रिक्तियाँ (50% सीमा से अलग)</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">D. 42वाँ संशोधन (1976)</td><td class=\"border border-slate-300 px-2 py-1\">4. मूल कर्तव्य</td></tr></tbody></table>",
     "opts": [
       "A-1, B-2, C-3, D-4",
       "A-2, B-1, C-3, D-4",
@@ -4894,21 +4759,6 @@ window.EXTRA_MCQS = [
     "exp": "Rajasthan CET Graduate Level PYQ: राजस्थान कृषि प्रसंस्करण और कृषि निर्यात प्रोत्साहन नीति 17 दिसंबर 2019 को जारी की गई थी।",
     "diff": "Hard",
     "source": "Actual PYQ (Rajasthan CET Graduate Level)"
-  },
-  {
-    "subjectId": "current_affairs",
-    "topicId": "ca_t1",
-    "q": "राजस्थान में किसानों को रियायती दर पर गुणवत्तापूर्ण भोजन उपलब्ध कराने हेतु 'किसान कलेवा योजना' किससे संबंधित है?",
-    "opts": [
-      "कृषि उपज मंडी समितियों में किसानों को सस्ता भोजन",
-      "निःशुल्क बीज वितरण",
-      "फसल बीमा सहायता",
-      "सौर पंप अनुदान"
-    ],
-    "ans": 0,
-    "exp": "RSMSSB Supervisor PYQ: किसान कलेवा योजना के अंतर्गत कृषि उपज मंडी प्रांगणों में अपनी उपज बेचने आने वाले किसानों को रियायती दर पर भोजन उपलब्ध कराया जाता है।",
-    "diff": "Medium",
-    "source": "Actual PYQ (RSMSSB Supervisor)"
   },
   {
     "subjectId": "current_affairs",
@@ -5393,21 +5243,6 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "science",
     "topicId": "sc_t1",
-    "q": "विद्युत आवेश (Electric Charge) का SI मात्रक क्या है?",
-    "opts": [
-      "एम्पियर",
-      "कूलॉम (Coulomb)",
-      "वोल्ट",
-      "ओम"
-    ],
-    "ans": 1,
-    "exp": "Rajasthan Patwari PYQ: विद्युत आवेश का SI मात्रक कूलॉम (C) है, जबकि विद्युत धारा का मात्रक एम्पियर है।",
-    "diff": "Easy",
-    "source": "Actual PYQ (Rajasthan Patwari)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
     "q": "ऊष्मा का सबसे अच्छा सुचालक द्रव धातु (Liquid metal good conductor of heat) कौन-सा है?",
     "opts": [
       "सोडियम",
@@ -5437,7 +5272,7 @@ window.EXTRA_MCQS = [
   },
   {
     "subjectId": "science",
-    "topicId": "sc_t2",
+    "topicId": "sc_t3",
     "q": "एक स्वस्थ वयस्क मानव का सामान्य प्रकुंचन एवं अनुशिथिलन रक्तचाप (Systolic / Diastolic BP) कितना होता है?",
     "opts": [
       "100/60 mmHg",
@@ -5467,51 +5302,6 @@ window.EXTRA_MCQS = [
   },
   {
     "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "निम्नलिखित में से किन दो भौतिक राशियों का विमीय सूत्र (Dimensional Formula) समान होता है?",
-    "opts": [
-      "बल और दाब",
-      "कार्य और बल आघूर्ण (Work & Torque)",
-      "वेग और त्वरण",
-      "शक्ति और ऊर्जा"
-    ],
-    "ans": 1,
-    "exp": "RSSB Forester & Supervisor PYQ: कार्य (Work), ऊर्जा (Energy) और बल आघूर्ण (Torque) तीनों का विमीय सूत्र [M¹L²T⁻²] समान होता है।",
-    "diff": "Medium",
-    "source": "Actual PYQ (RSSB Forester)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "विद्युत धारा के चुंबकीय प्रभाव की खोज सर्वप्रथम किस वैज्ञानिक ने की थी?",
-    "opts": [
-      "माइकल फैराडे",
-      "हैंस क्रिश्चियन ऑर्स्टेड (Oersted)",
-      "एम्पियर",
-      "फ्लेमिंग"
-    ],
-    "ans": 1,
-    "exp": "RSSB Forester PYQ: 1820 में एच.सी. ऑर्स्टेड ने पाया कि धारावाही चालक के पास रखी चुंबकीय सुई विक्षेपित होती है।",
-    "diff": "Easy",
-    "source": "Actual PYQ (RSSB Forester)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "प्रेरित विद्युत धारा की दिशा ज्ञात करने के लिए किस नियम का उपयोग किया जाता है?",
-    "opts": [
-      "फ्लेमिंग का दाएँ हाथ का नियम",
-      "फ्लेमिंग का बाएँ हाथ का नियम",
-      "ओम का नियम",
-      "पास्कल का नियम"
-    ],
-    "ans": 0,
-    "exp": "RSSB Forester PYQ: जनरेटर में प्रेरित धारा की दिशा फ्लेमिंग के दाएँ हाथ के नियम से ज्ञात की जाती है।",
-    "diff": "Medium",
-    "source": "Actual PYQ (RSSB Forester)"
-  },
-  {
-    "subjectId": "science",
     "topicId": "sc_t3",
     "q": "रतौंधी (Night Blindness) रोग किस विटामिन की कमी के कारण होता है?",
     "opts": [
@@ -5522,21 +5312,6 @@ window.EXTRA_MCQS = [
     ],
     "ans": 0,
     "exp": "Rajasthan Police Constable PYQ: विटामिन A (रेटिनॉल) की कमी से रतौंधी व जीरोफ्थैल्मिया रोग होते हैं।",
-    "diff": "Easy",
-    "source": "Actual PYQ (Rajasthan Police Constable)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "'प्रकाश वर्ष' (Light Year) निम्नलिखित में से किस भौतिक राशि को मापने की इकाई है?",
-    "opts": [
-      "समय",
-      "खगोलीय दूरी",
-      "प्रकाश की तीव्रता",
-      "वेग"
-    ],
-    "ans": 1,
-    "exp": "Rajasthan Police Constable PYQ: प्रकाश द्वारा एक वर्ष में तय की गई दूरी को प्रकाश वर्ष कहते हैं; यह दूरी का मात्रक है।",
     "diff": "Easy",
     "source": "Actual PYQ (Rajasthan Police Constable)"
   },
@@ -5569,51 +5344,6 @@ window.EXTRA_MCQS = [
     "exp": "Rajasthan Police Constable PYQ: रेयॉन अर्ध-सिंथेटिक फाइबर है जो काष्ठ लुगदी के सेल्यूलोज से बनाया जाता है।",
     "diff": "Easy",
     "source": "Actual PYQ (Rajasthan Police Constable)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "समभारिक (Isobars) वे परमाणु होते हैं जिनमें समान होता है:",
-    "opts": [
-      "परमाणु क्रमांक",
-      "द्रव्यमान संख्या (Mass Number)",
-      "न्यूट्रॉनों की संख्या",
-      "रासायनिक गुण"
-    ],
-    "ans": 1,
-    "exp": "RSMSSB Lab Assistant PYQ: विभिन्न तत्वों के वे परमाणु जिनकी द्रव्यमान संख्या (A) समान लेकिन परमाणु क्रमांक (Z) भिन्न हो, समभारिक कहलाते हैं।",
-    "diff": "Easy",
-    "source": "Actual PYQ (RSMSSB Lab Assistant)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "निम्नलिखित में से किस आयन/प्रजाति पर बोहर का परमाणु मॉडल लागू नहीं होता है?",
-    "opts": [
-      "H",
-      "He⁺",
-      "Li²⁺",
-      "He²⁺ (या बहु-इलेक्ट्रॉन तंत्र)"
-    ],
-    "ans": 3,
-    "exp": "RSMSSB Lab Assistant PYQ: बोहर मॉडल केवल एक-इलेक्ट्रॉन वाले तंत्र (H, He⁺, Li²⁺) पर लागू होता है; He²⁺ में शून्य इलेक्ट्रॉन हैं।",
-    "diff": "Hard",
-    "source": "Actual PYQ (RSMSSB Lab Assistant)"
-  },
-  {
-    "subjectId": "science",
-    "topicId": "sc_t1",
-    "q": "चुंबकीय क्वांटम संख्या (ml) परमाणु में इलेक्ट्रॉन के किस गुण को निर्धारित करती है?",
-    "opts": [
-      "कक्षक का आकार",
-      "कक्षक का त्रिविम में अभिविन्यास (Orientation)",
-      "इलेक्ट्रॉन का चक्रण",
-      "मुख्य ऊर्जा स्तर"
-    ],
-    "ans": 1,
-    "exp": "RSMSSB Lab Assistant PYQ: चुंबकीय क्वांटम संख्या (ml) अंतरिक्ष में कक्षक के अभिविन्यास (Orientation) को दर्शाती है।",
-    "diff": "Medium",
-    "source": "Actual PYQ (RSMSSB Lab Assistant)"
   },
   {
     "subjectId": "raj_geo",
@@ -5662,22 +5392,7 @@ window.EXTRA_MCQS = [
   },
   {
     "subjectId": "raj_geo",
-    "topicId": "rg_t6",
-    "q": "जयपुर स्थित प्रसिद्ध 'महिंद्रा वर्ल्ड सिटी' (SEZ) मुख्य रूप से किन क्षेत्रों के लिए विकसित की गई है?",
-    "opts": [
-      "केवल सीमेंट उद्योग",
-      "आईटी/आईटीईएस, इंजीनियरिंग और हस्तशिल्प",
-      "केवल पेट्रोकेमिकल्स",
-      "केवल कपड़ा मिल"
-    ],
-    "ans": 1,
-    "exp": "Informatics Assistant PYQ: महिंद्रा वर्ल्ड सिटी जयपुर राजस्थान का प्रमुख बहु-उत्पाद विशेष आर्थिक क्षेत्र (SEZ) है।",
-    "diff": "Medium",
-    "source": "Actual PYQ (Rajasthan Informatics Assistant)"
-  },
-  {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t1",
+    "topicId": "rg_t3",
     "q": "भारत में राजस्थान के किस शहर में राज्य की प्रमुख मौसम वेधशाला (Weather Observatory) स्थित है?",
     "opts": [
       "जोधपुर",
@@ -5753,7 +5468,7 @@ window.EXTRA_MCQS = [
   {
     "subjectId": "raj_hist",
     "topicId": "rh_t2",
-    "q": "निम्नलिखित संस्थाओं को उनकी स्थापना से सुमेलित कीजिए:\nA. राजस्थान सेवा संघ — 1. 1919 (वर्धा)\nB. देश हितैषिणी सभा — 2. 1877 (उदयपुर)\nC. अखिल भारतीय देशी राज्य लोक परिषद — 3. 1927 (बॉम्बे)\nD. चेंबर ऑफ प्रिंसेस (नरेंद्र मंडल) — 4. 1921 (दिल्ली)",
+    "q": "निम्नलिखित संस्थाओं को उनकी स्थापना वर्ष व स्थान से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">संस्था</th><th class=\"border border-slate-300 px-2 py-1 text-left\">स्थापना वर्ष व स्थान</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">A. राजस्थान सेवा संघ</td><td class=\"border border-slate-300 px-2 py-1\">1. 1919 (वर्धा)</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">B. देश हितैषिणी सभा</td><td class=\"border border-slate-300 px-2 py-1\">2. 1877 (उदयपुर)</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">C. अखिल भारतीय देशी राज्य लोक परिषद</td><td class=\"border border-slate-300 px-2 py-1\">3. 1927 (बॉम्बे)</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">D. चेंबर ऑफ प्रिंसेस (नरेंद्र मंडल)</td><td class=\"border border-slate-300 px-2 py-1\">4. 1921 (दिल्ली)</td></tr></tbody></table>",
     "opts": [
       "A-1, B-2, C-3, D-4",
       "A-2, B-1, C-4, D-3",
@@ -5991,21 +5706,6 @@ window.EXTRA_MCQS = [
     "source": "Actual PYQ (RSMSSB Supervisor)"
   },
   {
-    "subjectId": "polity",
-    "topicId": "po_t3",
-    "q": "दहेज निषेध अधिनियम, 1961 की किस धारा के अंतर्गत राज्य सरकार 'दहेज निषेध अधिकारियों' की नियुक्ति कर सकती है?",
-    "opts": [
-      "धारा 4",
-      "धारा 8B",
-      "धारा 6",
-      "धारा 10"
-    ],
-    "ans": 1,
-    "exp": "Rajasthan Patwari PYQ: दहेज निषेध अधिनियम, 1961 की धारा 8B के तहत दहेज निषेध अधिकारी नियुक्त किए जाते हैं।",
-    "diff": "Hard",
-    "source": "Actual PYQ (Rajasthan Patwari)"
-  },
-  {
     "subjectId": "current_affairs",
     "topicId": "ca_t1",
     "q": "राजस्थान का पहला 'बास्केटबॉल' को आधिकारिक राज्य खेल किस वर्ष घोषित किया गया था?",
@@ -6156,111 +5856,6 @@ window.EXTRA_MCQS = [
     "source": "Actual PYQ (Rajasthan High Court Grade 4)"
   },
   {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t3",
-    "q": "भारत में पश्चिमी घाट के अतिरिक्त दूसरा प्रमुख जैव विविधता हॉटस्पॉट (Biodiversity Hotspot) कौन-सा है?",
-    "opts": [
-      "थार मरुस्थल",
-      "पूर्वी हिमालय",
-      "अरावली पर्वतमाला",
-      "दक्कन का पठार"
-    ],
-    "ans": 1,
-    "exp": "Rajasthan CET Graduate Level PYQ: भारत में पश्चिमी घाट और पूर्वी हिमालय (तथा इंडो-बर्मा/सुंडालैंड) प्रमुख जैव विविधता हॉटस्पॉट हैं।",
-    "diff": "Easy",
-    "source": "Actual PYQ (Rajasthan CET Graduate Level)"
-  },
-  {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t3",
-    "q": "तमिलनाडु के तटीय क्षेत्रों में शीतकालीन वर्षा (अक्टूबर-नवंबर) मुख्यतः किस मानसून से होती है?",
-    "opts": [
-      "दक्षिण-पश्चिम मानसून",
-      "उत्तर-पूर्वी मानसून (लौटता मानसून)",
-      "पश्चिमी विक्षोभ",
-      "कालबैसाखी"
-    ],
-    "ans": 1,
-    "exp": "Rajasthan CET Graduate Level PYQ: उत्तर-पूर्वी मानसून बंगाल की खाड़ी से नमी ग्रहण कर तमिलनाडु (कोरोमंडल तट) में शीतकालीन वर्षा करता है।",
-    "diff": "Easy",
-    "source": "Actual PYQ (Rajasthan CET Graduate Level)"
-  },
-  {
-    "subjectId": "raj_geo",
-    "topicId": "rg_t5",
-    "q": "जनगणना 2011 के अनुसार भारत के किस राज्य में जनसंख्या घनत्व सर्वाधिक (1,106 व्यक्ति/वर्ग किमी, बड़े राज्यों में बिहार के बाद/दूसरा या 2011 अंतिम आंकड़ों में) दर्ज किया गया?",
-    "opts": [
-      "उत्तर प्रदेश",
-      "बिहार (1,106) एवं पश्चिम बंगाल (1,028)",
-      "केरल",
-      "महाराष्ट्र"
-    ],
-    "ans": 1,
-    "exp": "Rajasthan CET Graduate Level PYQ: 2011 की जनगणना में बिहार (1106) प्रथम और पश्चिम बंगाल (1028) दूसरे स्थान पर थे।",
-    "diff": "Medium",
-    "source": "Actual PYQ (Rajasthan CET Graduate Level)"
-  },
-  {
-    "subjectId": "raj_hist",
-    "topicId": "rh_t1",
-    "q": "'सत्यमेव जयते' राष्ट्रीय आदर्श वाक्य किस उपनिषद से लिया गया है?",
-    "opts": [
-      "कठोपनिषद",
-      "मुंडकोपनिषद",
-      "बृहदारण्यक उपनिषद",
-      "छांदोग्य उपनिषद"
-    ],
-    "ans": 1,
-    "exp": "RSMSSB Supervisor PYQ: 'सत्यमेव जयते' मुंडकोपनिषद से उद्धृत है।",
-    "diff": "Easy",
-    "source": "Actual PYQ (RSMSSB Supervisor)"
-  },
-  {
-    "subjectId": "raj_hist",
-    "topicId": "rh_t1",
-    "q": "द्वितीय बौद्ध संगीति (वैशाली, 383 ईसा पूर्व) किस शासक के संरक्षण में आयोजित की गई थी?",
-    "opts": [
-      "अजातशत्रु",
-      "कालाशोक",
-      "अशोक",
-      "कनिष्क"
-    ],
-    "ans": 1,
-    "exp": "RSMSSB Supervisor PYQ: प्रथम (अजातशत्रु), द्वितीय (कालाशोक), तृतीय (अशोक) और चतुर्थ (कनिष्क) बौद्ध संगीति हुई थी।",
-    "diff": "Easy",
-    "source": "Actual PYQ (RSMSSB Supervisor)"
-  },
-  {
-    "subjectId": "raj_hist",
-    "topicId": "rh_t1",
-    "q": "अवध का ब्रिटिश साम्राज्य में 'कुशासन' के आधार पर विलय किस वर्ष किया गया था?",
-    "opts": [
-      "1848 ई.",
-      "1856 ई.",
-      "1853 ई.",
-      "1857 ई."
-    ],
-    "ans": 1,
-    "exp": "Rajasthan Patwari PYQ: लॉर्ड डलहौजी ने 1856 में वाजिद अली शाह पर कुशासन का आरोप लगाकर अवध का विलय किया।",
-    "diff": "Easy",
-    "source": "Actual PYQ (Rajasthan Patwari)"
-  },
-  {
-    "subjectId": "raj_hist",
-    "topicId": "rh_t2",
-    "q": "महात्मा गांधी ने 'करो या मरो' (Do or Die) का प्रसिद्ध नारा किस आंदोलन के दौरान दिया था?",
-    "opts": [
-      "असहयोग आंदोलन",
-      "सविनय अवज्ञा आंदोलन",
-      "भारत छोड़ो आंदोलन (1942)",
-      "चंपारण सत्याग्रह"
-    ],
-    "ans": 2,
-    "exp": "Rajasthan Patwari PYQ: 8 अगस्त 1942 को बॉम्बे के ग्वालिया टैंक मैदान से भारत छोड़ो आंदोलन के दौरान गांधीजी ने 'करो या मरो' का नारा दिया।",
-    "diff": "Easy",
-    "source": "Actual PYQ (Rajasthan Patwari)"
-  },
-  {
     "subjectId": "polity",
     "topicId": "po_t1",
     "q": "1885 के बाद भारत के अंतिम ब्रिटिश वायसराय और स्वतंत्र भारत के प्रथम गवर्नर जनरल कौन थे?",
@@ -6334,5 +5929,590 @@ window.EXTRA_MCQS = [
     "exp": "RSSB Forester PYQ: a³ + 1/a³ = (a + 1/a)³ - 3(a + 1/a) = 9³ - 3(9) = 729 - 27 = 702।",
     "diff": "Medium",
     "source": "Actual PYQ (RSSB Forester)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t5",
+    "q": "जनगणना 2011 के अनुसार राजस्थान के संदर्भ में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+    "opts": [
+      "जयपुर में सर्वाधिक महिला साक्षरता दर है",
+      "न्यूनतम महिला साक्षरता जालौर में है",
+      "महिला साक्षरता में सर्वाधिक वृद्धि डूंगरपुर में हुई",
+      "न्यूनतम पुरुष साक्षरता प्रतापगढ़ में है"
+    ],
+    "ans": 0,
+    "exp": "RSSB Jamadar PYQ: 2011 की जनगणना के अनुसार राजस्थान में सर्वाधिक महिला साक्षरता दर कोटा (65.9%) में थी, जयपुर में नहीं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t4",
+    "q": "राजस्थान, पंजाब और हरियाणा की संयुक्त सिंचाई एवं जलविद्युत परियोजना 'व्यास परियोजना' किस नदी पर स्थित है?",
+    "opts": [
+      "सतलज नदी",
+      "व्यास नदी (पोंग व पंडोह बाँध)",
+      "चंबल नदी",
+      "माही नदी"
+    ],
+    "ans": 1,
+    "exp": "RSSB Jamadar PYQ: व्यास परियोजना (पोंग बाँध, हिमाचल प्रदेश) राजस्थान, पंजाब व हरियाणा की संयुक्त परियोजना है, जिससे इंदिरा गांधी नहर को शीतकाल में जल मिलता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t4",
+    "q": "निम्नलिखित में से कौन-सी झील मीठे पानी (Freshwater) की झील है?",
+    "opts": [
+      "डीडवाना",
+      "कायलाना (जोधपुर)",
+      "पचपदरा",
+      "लूणकरणसर"
+    ],
+    "ans": 1,
+    "exp": "RSSB Jamadar PYQ: कायलाना झील (जोधपुर) एक मीठे पानी की कृत्रिम झील है; डीडवाना, पचपदरा व लूणकरणसर खारे पानी की झीलें हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t4",
+    "q": "पचपदरा झील के नमक में सोडियम क्लोराइड (NaCl) का स्तर लगभग कितना प्रतिशत होता है?",
+    "opts": [
+      "80%",
+      "70%",
+      "98%",
+      "85%"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Livestock Assistant & VDO PYQ: पचपदरा झील के नमक में लगभग 98% सोडियम क्लोराइड पाया जाता है, जो खाने की दृष्टि से सर्वश्रेष्ठ है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t3",
+    "q": "राजस्थान के दक्षिणी आदिवासी क्षेत्रों (उदयपुर, डूँगरपुर, बाँसवाड़ा) में वनों को काटकर व जलाकर की जाने वाली स्थानांतरित कृषि को क्या कहा जाता है?",
+    "opts": [
+      "कच्छाबू",
+      "वालरा (Walra)",
+      "पाल",
+      "गमेती"
+    ],
+    "ans": 1,
+    "exp": "RSSB Jamadar PYQ: राजस्थान में स्थानांतरित (झूम) कृषि को 'वालरा' कहा जाता है (मैदानी भाग में दजिया तथा पहाड़ी भाग में चिमाता)।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t3",
+    "q": "भारत में स्थानांतरित कृषि के क्षेत्रीय नामों को उनके संबंधित क्षेत्रों से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">स्थानांतरित कृषि</th><th class=\"border border-slate-300 px-2 py-1 text-left\">क्षेत्र</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(A) झूम</td><td class=\"border border-slate-300 px-2 py-1\">1. दक्षिण-पूर्वी राजस्थान</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(B) कुमारी</td><td class=\"border border-slate-300 px-2 py-1\">2. उत्तर-पूर्वी भारत</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(C) वाल्ट्रे (वालरा)</td><td class=\"border border-slate-300 px-2 py-1\">3. आंध्र प्रदेश</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(D) पोडू</td><td class=\"border border-slate-300 px-2 py-1\">4. पश्चिमी घाट</td></tr></tbody></table>",
+    "opts": [
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-4, B-1, C-2, D-3",
+      "A-2, B-3, C-1, D-4"
+    ],
+    "ans": 0,
+    "exp": "RSSB Jamadar PYQ: झूम (उत्तर-पूर्वी भारत), कुमारी (पश्चिमी घाट), वाल्ट्रे (दक्षिण-पूर्वी राजस्थान), पोडू (आंध्र प्रदेश)।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t2",
+    "q": "राजस्थान के प्रमुख 10 कृषि-जलवायु खंडों में से किस खंड में सोयाबीन का सर्वाधिक उत्पादन (कोटा व बारां) होता है?",
+    "opts": [
+      "अर्द्ध-शुष्क पूर्वी मैदान",
+      "आर्द्र दक्षिणी-पूर्वी मैदान (हाड़ौती पठार)",
+      "माही बेसिन",
+      "लूनी बेसिन"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan VDO & Livestock Assistant PYQ: सोयाबीन का सर्वाधिक उत्पादन हाड़ौती पठार (आर्द्र दक्षिणी-पूर्वी मैदान) में होता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t5",
+    "q": "जयपुर की मानसागर झील में प्रसिद्ध 'जल महल' का निर्माण किस शासक ने करवाया था?",
+    "opts": [
+      "राजा मानसिंह प्रथम",
+      "सवाई जयसिंह द्वितीय",
+      "सवाई प्रताप सिंह",
+      "मिर्जा राजा जयसिंह"
+    ],
+    "ans": 1,
+    "exp": "RSSB Jamadar PYQ: मानसागर झील के मध्य 'जल महल' का निर्माण सवाई जयसिंह द्वितीय द्वारा 18वीं शताब्दी में करवाया गया था।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t5",
+    "q": "बूंदी में भित्ति चित्रों से सुसज्जित प्रसिद्ध 'रंगमहल' का निर्माण किसने करवाया था?",
+    "opts": [
+      "राव रतन सिंह",
+      "महाराव बुद्ध सिंह",
+      "राव छत्रसाल",
+      "राव सुरजन सिंह"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan VDO & Livestock Assistant PYQ: बूंदी के रंगमहल और केशोरायपाटन के केशवराव मंदिर का निर्माण राव राजा छत्रसाल ने करवाया था।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "प्रसिद्ध गज़ल गायक मेहंदी हसन का जन्म राजस्थान के किस जिले में हुआ था?",
+    "opts": [
+      "झुंझुनूं (लूणा गाँव)",
+      "चूरू",
+      "बीकानेर",
+      "जोधपुर"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan VDO & Livestock Assistant PYQ: मेहंदी हसन का जन्म 18 जुलाई 1927 को झुंझुनूं जिले के लूणा गाँव में हुआ था।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "प्रसिद्ध चित्रकार 'निहालचंद' किस शासक के दरबारी चित्रकार थे, जिन्होंने 'बणी-ठणी' का चित्रण किया?",
+    "opts": [
+      "जयसिंह",
+      "सावंत सिंह (नागरीदास)",
+      "महाराणा प्रताप",
+      "रामसिंह"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan VDO & Livestock Assistant PYQ: निहालचंद किशनगढ़ के शासक सावंत सिंह (नागरीदास) के दरबारी चित्रकार थे।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "राजस्थान मूल के विश्वप्रसिद्ध शास्त्रीय वादक पं. रामनारायण और उस्ताद सुल्तान खान किस वाद्य यंत्र से संबंधित हैं?",
+    "opts": [
+      "सारंगी",
+      "कमायचा",
+      "तबला",
+      "सितार"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan VDO & Livestock Assistant PYQ: पं. रामनारायण और उस्ताद सुल्तान खान अंतरराष्ट्रीय ख्याति प्राप्त सारंगी वादक रहे हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t4",
+    "q": "बाड़मेर-बालोतरा के तिलवाड़ा में 15 दिनों तक चलने वाला राजस्थान का प्रसिद्ध पशु मेला किस लोक देवता से संबंधित है?",
+    "opts": [
+      "मल्लीनाथ जी",
+      "झुंझार जी",
+      "फत्ता जी",
+      "पाबूजी"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan CET Graduate Level PYQ: मल्लीनाथ जी की मुख्य पीठ तिलवाड़ा में है, जहाँ प्रतिवर्ष मल्लीनाथ पशु मेला भरता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET Graduate Level)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान में क्षेत्रफल की दृष्टि से सबसे बड़ा प्रशासनिक संभाग (Division) कौन-सा है?",
+    "opts": [
+      "जयपुर संभाग",
+      "बीकानेर संभाग",
+      "उदयपुर संभाग",
+      "जोधपुर संभाग"
+    ],
+    "ans": 3,
+    "exp": "RSSB Jamadar PYQ: जोधपुर संभाग क्षेत्रफल की दृष्टि से राजस्थान का सबसे बड़ा संभाग है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान में नगरपालिका चुनावों में एक निर्दलीय उम्मीदवार के नामांकन के लिए कितने प्रस्तावकों (Proposers) की आवश्यकता होती है?",
+    "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "ans": 3,
+    "exp": "RSSB Jamadar PYQ: राजस्थान में नगरपालिका चुनाव में निर्दलीय प्रत्याशी के नामांकन हेतु संबंधित वार्ड के 5 पंजीकृत मतदाता प्रस्तावक होने आवश्यक हैं।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान में पंचायती राज व्यवस्था का उद्घाटन कब और किसके द्वारा किया गया था?",
+    "opts": [
+      "2 अक्टूबर 1959, पं. जवाहरलाल नेहरू द्वारा (नागौर)",
+      "15 अगस्त 1957, पं. जवाहरलाल नेहरू द्वारा",
+      "26 जनवरी 1952, महात्मा गांधी द्वारा",
+      "2 अक्टूबर 1959, सरदार वल्लभभाई पटेल द्वारा"
+    ],
+    "ans": 0,
+    "exp": "RSSB Jamadar PYQ: 2 अक्टूबर 1959 को पं. जवाहरलाल नेहरू ने नागौर जिले (बगदरी गाँव) से भारत में त्रिस्तरीय पंचायती राज का शुभारंभ किया।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "राजस्थान के किस जिले में विधानसभा सीटों की संख्या सर्वाधिक (19 सीटें) रही है?",
+    "opts": [
+      "जयपुर",
+      "अलवर",
+      "जोधपुर",
+      "उदयपुर"
+    ],
+    "ans": 0,
+    "exp": "RSSB Jamadar PYQ: जयपुर जिले में सर्वाधिक विधानसभा निर्वाचन क्षेत्र स्थित हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "स्वतंत्रता के पश्चात राजस्थान के प्रथम मुख्यमंत्री कौन बने थे?",
+    "opts": [
+      "मोहनलाल सुखाड़िया",
+      "हीरालाल शास्त्री",
+      "जयनारायण व्यास",
+      "बरकतुल्लाह खान"
+    ],
+    "ans": 1,
+    "exp": "RSSB Jamadar PYQ: 30 मार्च 1949 को वृहद राजस्थान के गठन पर हीरालाल शास्त्री प्रथम (मनोनीत) मुख्यमंत्री बने थे।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "निम्नलिखित में से किसकी नियुक्ति राजस्थान के राज्यपाल द्वारा नहीं की जाती है?",
+    "opts": [
+      "राजस्थान लोक सेवा आयोग (RPSC) के अध्यक्ष",
+      "राजस्थान उच्च न्यायालय के न्यायाधीश",
+      "राजस्थान के कैबिनेट मंत्री",
+      "राज्य-वित्तपोषित विश्वविद्यालय के कुलपति"
+    ],
+    "ans": 1,
+    "exp": "RSSB Jamadar PYQ: उच्च न्यायालय के न्यायाधीशों की नियुक्ति भारत के राष्ट्रपति द्वारा अनुच्छेद 217 के अंतर्गत की जाती है, राज्यपाल द्वारा नहीं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान राज्य मानवाधिकार आयोग के अध्यक्ष एवं सदस्यों की चयन समिति में निम्नलिखित में से कौन शामिल नहीं होता है?",
+    "opts": [
+      "गृह मंत्री",
+      "विपक्ष के नेता",
+      "राज्यपाल",
+      "मुख्यमंत्री"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan VDO & Livestock Assistant PYQ: राज्यपाल केवल नियुक्ति करते हैं; चयन समिति में मुख्यमंत्री (अध्यक्ष), विधानसभा अध्यक्ष, गृह मंत्री और विपक्ष के नेता होते हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान सिविल सेवा अपील अधिकरण (Rajasthan Civil Services Appellate Tribunal) कहाँ स्थित है?",
+    "opts": [
+      "जोधपुर",
+      "बीकानेर",
+      "जयपुर",
+      "भरतपुर"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan VDO & Livestock Assistant PYQ: राजस्थान सिविल सेवा अपील अधिकरण की स्थापना 1 जुलाई 1976 को जयपुर में की गई थी।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "current_affairs",
+    "topicId": "ca_t1",
+    "q": "राजस्थान में 'मुख्यमंत्री निःशुल्क जाँच योजना' चरणबद्ध रूप से किस वर्ष प्रारंभ की गई थी?",
+    "opts": [
+      "2013",
+      "2014",
+      "2015",
+      "2016"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan VDO & Livestock Assistant PYQ: मुख्यमंत्री निःशुल्क जाँच योजना 7 अप्रैल 2013 को शुरू की गई थी (निःशुल्क दवा योजना 2 अक्टूबर 2011 को)।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Rajasthan VDO)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "निम्नलिखित में से किस यौगिक को 'बुझा हुआ चूना' (Slaked Lime) कहा जाता है?",
+    "opts": [
+      "कैल्शियम ऑक्साइड (CaO)",
+      "कैल्शियम हाइड्रॉक्साइड [Ca(OH)2]",
+      "कैल्शियम सल्फेट",
+      "कैल्शियम कार्बोनेट"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET Senior Secondary PYQ: बिना बुझे चूने (CaO) में जल मिलाने पर बुझा हुआ चूना यानी कैल्शियम हाइड्रॉक्साइड [Ca(OH)2] बनता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "निम्नलिखित पोषक तत्वों को उनके घटक/रूप से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-300 px-2 py-1 text-left\">स्तंभ-A (पोषक तत्व)</th><th class=\"border border-slate-300 px-2 py-1 text-left\">स्तंभ-B (घटक/रूप)</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">i. वसा (Fat)</td><td class=\"border border-slate-300 px-2 py-1\">a. शर्करा (Sugar)</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">ii. प्रोटीन (Protein)</td><td class=\"border border-slate-300 px-2 py-1\">b. कैल्शियम एवं सोडियम</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">iii. कार्बोहाइड्रेट</td><td class=\"border border-slate-300 px-2 py-1\">c. अमीनो अम्ल</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">iv. खनिज (Minerals)</td><td class=\"border border-slate-300 px-2 py-1\">d. ग्लिसरॉल एवं वसीय अम्ल</td></tr></tbody></table>",
+    "opts": [
+      "i-c, ii-d, iii-a, iv-b",
+      "i-b, ii-a, iii-d, iv-c",
+      "i-a, ii-b, iii-c, iv-d",
+      "i-d, ii-c, iii-a, iv-b"
+    ],
+    "ans": 3,
+    "exp": "Rajasthan CET Senior Secondary PYQ: वसा -> ग्लिसरॉल व वसीय अम्ल, प्रोटीन -> अमीनो अम्ल, कार्बोहाइड्रेट -> शर्करा, खनिज -> कैल्शियम व सोडियम।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "रूसी रसायनज्ञ दमित्री मेंडलीफ की आवर्त सारणी के समय कुल कितने तत्व ज्ञात थे?",
+    "opts": [
+      "57",
+      "53",
+      "63",
+      "67"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan CET Senior Secondary PYQ: मेंडलीफ ने 1869 में जब अपनी आवर्त सारणी बनाई, तब केवल 63 तत्व ज्ञात थे।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "मछलियों के हृदय (Heart) की संरचना के संबंध में निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "opts": [
+      "चार कक्षीय हृदय (एक अलिंद व एक निलय)",
+      "तीन कक्षीय हृदय (दो अलिंद व एक निलय)",
+      "चार कक्षीय हृदय (दो अलिंद व दो निलय)",
+      "दो कक्षीय हृदय (एक अलिंद व एक निलय)"
+    ],
+    "ans": 3,
+    "exp": "Rajasthan CET Senior Secondary PYQ: मछलियों में दो कक्षीय हृदय (1 अलिंद और 1 निलय) होता है जो एकल परिसंचरण करता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "निम्नलिखित में से कौन-सी प्रक्रिया एक ऑक्सीकरण अभिक्रिया (Oxidation Reaction) नहीं है?",
+    "opts": [
+      "लोहे पर जंग लगना",
+      "सोडा बोतल का खुलना",
+      "विकृतगंधिता (Rancidity)",
+      "दहन (Combustion)"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET Senior Secondary PYQ: सोडा बोतल खोलने पर दाब घटने से घुली CO2 गैस बाहर निकलती है, यह भौतिक परिवर्तन है—ऑक्सीकरण नहीं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "मानव शरीर एवं pH मान के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "opts": [
+      "जीवित प्राणी pH के बहुत बड़े परिवर्तन में भी जीवित रह सकते हैं",
+      "वर्षा के जल का pH 8.2 से कम होने पर अम्ल वर्षा कहलाती है",
+      "हमारा शरीर 7.0 से 7.8 के pH परास के भीतर कार्य करता है",
+      "मुँह का pH 1.5 से कम होने पर दंत क्षय शुरू होता है"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan CET Senior Secondary PYQ: मानव शरीर 7.0 से 7.8 pH परास में कार्य करता है (अम्ल वर्षा pH < 5.6 तथा दंत क्षय pH < 5.5 पर होता है)।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "वह प्रक्रिया जिसमें कोई ठोस पदार्थ द्रव अवस्था में बदले बिना सीधे गैस (वाष्प) में परिवर्तित हो जाता है, क्या कहलाती है?",
+    "opts": [
+      "निक्षेपण (Deposition)",
+      "ऊर्ध्वपातन (Sublimation)",
+      "वाष्पीकरण",
+      "गलन"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET Senior Secondary PYQ: ठोस का सीधे गैस में बदलना ऊर्ध्वपातन (Sublimation) कहलाता है, जैसे कपूर और अमोनियम क्लोराइड।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "सिलिकॉन डाइऑक्साइड (SiO2) मुख्य रूप से निम्नलिखित में से किसमें पाया जाता है?",
+    "opts": [
+      "रेत (Sand)",
+      "चीनी",
+      "नमक",
+      "बुझा हुआ चूना"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan CET Senior Secondary PYQ: रेत मुख्यतः क्वार्ट्ज के सूक्ष्म कणों से बनी होती है, जो रासायनिक रूप से सिलिकॉन डाइऑक्साइड (SiO2) है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "जिप्सम (CaSO4·2H2O) को किस तापमान पर गर्म करने पर वह जल के अणु त्यागकर प्लास्टर ऑफ पेरिस (कैल्शियम सल्फेट हेमीहाइड्रेट) बन जाता है?",
+    "opts": [
+      "115 K",
+      "173 K",
+      "215 K",
+      "373 K (100°C)"
+    ],
+    "ans": 3,
+    "exp": "Rajasthan CET Senior Secondary PYQ: जिप्सम को 373 K (100°C) पर गर्म करने से प्लास्टर ऑफ पेरिस (CaSO4·½H2O) प्राप्त होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "मानव नेत्र का कौन-सा भाग पुतली (Pupil) के आकार को नियंत्रित करता है?",
+    "opts": [
+      "कॉर्निया (स्वच्छ मंडल)",
+      "परितारिका (Iris)",
+      "रेटिना (दृष्टिपटल)",
+      "नेत्र लेंस"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET Senior Secondary PYQ: परितारिका (Iris) एक गहरा पेशीय डायफ्राम है जो पुतली के आकार और आँख में प्रवेश करने वाले प्रकाश को नियंत्रित करता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "टाइफाइड (आंत्र ज्वर) के निदान के लिए निम्नलिखित में से किस नैदानिक परीक्षण का उपयोग किया जाता है?",
+    "opts": [
+      "विडाल टेस्ट (Widal Test)",
+      "RT-PCR",
+      "ESR टेस्ट",
+      "एलिसा (ELISA) टेस्ट"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan CET Senior Secondary PYQ: साल्मोनेला टाइफी से होने वाले टाइफाइड की पुष्टि विडाल टेस्ट द्वारा की जाती है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "संरचना और कार्य में समान कोशिकाओं के समूह को क्या कहा जाता है?",
+    "opts": [
+      "अंग तंत्र",
+      "अंग",
+      "ऊतक (Tissue)",
+      "अणु"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan CET Senior Secondary PYQ: समान उत्पत्ति, संरचना व कार्य करने वाली कोशिकाओं का समूह 'ऊतक' (Tissue) कहलाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET 12th Level)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "प्रोटीन की कमी से बच्चों में निम्नलिखित में से कौन-सा कुपोषण जनित रोग हो जाता है?",
+    "opts": [
+      "रिकेट्स",
+      "क्वाशिओरकोर (Kwashiorkor)",
+      "रक्तस्राव",
+      "स्कर्वी"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET Science PYQ: आहार में प्रोटीन की गंभीर कमी से बच्चों में क्वाशिओरकोर (तथा प्रोटीन+ऊर्जा की कमी से मैरास्मस) रोग होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "अम्ल वर्षा (Acid Rain) के लिए मुख्य रूप से कौन-सी गैसें उत्तरदायी होती हैं?",
+    "opts": [
+      "ऑक्सीजन और कार्बन मोनोऑक्साइड",
+      "सल्फर डाइऑक्साइड (SO2) और नाइट्रोजन के ऑक्साइड (NOx)",
+      "केवल मीथेन और अमोनिया",
+      "हाइड्रोजन और हीलियम"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET Science PYQ: वायुमंडल में SO2 और NOx जलवाष्प से अभिक्रिया कर सल्फ्यूरिक व नाइट्रिक अम्ल बनाते हैं, जिससे अम्ल वर्षा होती है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "डी.एन.ए. (DNA) और आर.एन.ए. (RNA) के शर्करा अणुओं (डीऑक्सीराइबोज व राइबोज) में मुख्य अंतर क्या है?",
+    "opts": [
+      "3-C पर नाइट्रोजन का अभाव",
+      "2-C पर नाइट्रोजन की उपस्थिति",
+      "2-C पर ऑक्सीजन का अभाव (DNA में)",
+      "3-C पर ऑक्सीजन की उपस्थिति"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Account Assistant PYQ: DNA की डीऑक्सीराइबोज शर्करा में कार्बन संख्या 2 (2-C) पर ऑक्सीजन परमाणु अनुपस्थित होता है, जबकि RNA की राइबोज में उपस्थित होता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Account Assistant)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "निम्नलिखित में से कौन किसी भौगोलिक क्षेत्र की जैव-विविधता के लिए संकट हो सकते हैं?<br>(A) वैश्विक उष्णता (ग्लोबल वार्मिंग)<br>(B) प्राकृतिक आवास का विखंडन<br>(C) विदेशी प्रजातियों द्वारा आक्रमण<br>(D) शाकाहार को प्रोत्साहन<br>नीचे दिए गए कूटों का प्रयोग कर सही उत्तर चुनिए:",
+    "opts": [
+      "केवल (A) और (B)",
+      "केवल (B) और (C)",
+      "(A), (B), (C) और (D)",
+      "केवल (A), (B) और (C)"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Account Assistant PYQ: ग्लोबल वार्मिंग, आवास विखंडन और आक्रामक विदेशी प्रजातियाँ जैव-विविधता के लिए प्रमुख संकट हैं; शाकाहार को प्रोत्साहन संकट नहीं है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Account Assistant)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "रक्त में हीमोग्लोबिन की कमी (एनीमिया) वाले रोगियों को डॉक्टर मुख्य रूप से किन खाद्य पदार्थों के सेवन की सलाह देते हैं?",
+    "opts": [
+      "चावल, चीनी और घी",
+      "आँवला, गुड़ और हरी पत्तेदार सब्जियाँ",
+      "केवल दूध और दही",
+      "नमक और नींबू पानी"
+    ],
+    "ans": 1,
+    "exp": "Science PYQ: गुड़ व हरी पत्तेदार सब्जियाँ आयरन (लौह) से भरपूर होती हैं तथा आँवले का विटामिन C शरीर में आयरन के अवशोषण में मदद करता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (TET/CET Science)"
   }
 ];
