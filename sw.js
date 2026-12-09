@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lab-pathfinder-v3';
+const CACHE_NAME = 'lab-pathfinder-v4';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './extra-mcqs.js'];
 
 self.addEventListener('install', (e) => {
@@ -17,16 +17,26 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
-  if (e.request.url.includes('extra-mcqs.js')) {
+  const url = e.request.url;
+  const isNetworkFirst =
+    e.request.mode === 'navigate' ||
+    url.endsWith('/') ||
+    url.includes('index.html') ||
+    url.includes('extra-mcqs.js');
+
+  if (isNetworkFirst) {
     e.respondWith(
-      fetch(e.request).then((res) => {
-        const clone = res.clone();
-        caches.open(CACHE_NAME).then((c) => c.put(e.request, clone));
-        return res;
-      }).catch(() => caches.match(e.request))
+      fetch(e.request)
+        .then((res) => {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(e.request, clone));
+          return res;
+        })
+        .catch(() => caches.match(e.request))
     );
     return;
   }
+
   e.respondWith(
     caches.match(e.request).then((cached) => cached || fetch(e.request))
   );
