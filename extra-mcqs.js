@@ -1,6 +1,6 @@
 /**
  * Lab Attendant Pathfinder — External MCQs & Actual PYQs Bank
- * Total Questions in this file: 434 (100% syllabus-aligned, clean uniform options)
+ * Total Questions in this file: 747 (100% syllabus-aligned, clean uniform options)
  * Format: window.EXTRA_MCQS = [ { subjectId, topicId, q, opts: [4], ans: 0-3, exp, diff, source }, ... ];
  * Update this file directly on GitHub to add more MCQs without editing index.html or sw.js!
  */
@@ -3446,9 +3446,9 @@ window.EXTRA_MCQS = [
     "q": "साबुन के बुलबुले पर श्वेत प्रकाश पड़ने पर उसमें रंगीन धारियाँ किस प्रकाशीय घटना के कारण दिखाई देती हैं?",
     "opts": [
       "पूर्ण आंतरिक परावर्तन",
-      "प्रकाश का व्यतिकरण (Interference)",
-      "ध्रुवण (Polarization)",
-      "प्रकीर्णन (Scattering)"
+      "प्रकाश का व्यतिकरण",
+      "प्रकाश का ध्रुवण",
+      "प्रकाश का प्रकीर्णन"
     ],
     "ans": 1,
     "exp": "RSMSSB Supervisor PYQ: पतली फिल्म (साबुन के बुलबुले) की ऊपरी व निचली सतह से परावर्तित प्रकाश के व्यतिकरण (Interference) से रंग दिखते हैं।",
@@ -3700,9 +3700,9 @@ window.EXTRA_MCQS = [
     "topicId": "rg_t3",
     "q": "गोडावण (Great Indian Bustard) को IUCN की लाल सूची (Red List) में किस श्रेणी में रखा गया है?",
     "opts": [
-      "सुभेद्य (Vulnerable)",
-      "संकटापन्न (Endangered)",
-      "अति संकटापन्न (Critically Endangered)",
+      "सुभेद्य",
+      "संकटापन्न",
+      "अति संकटापन्न",
       "संकटमुक्त"
     ],
     "ans": 2,
@@ -6400,9 +6400,9 @@ window.EXTRA_MCQS = [
     "topicId": "sc_t3",
     "q": "मानव नेत्र का कौन-सा भाग पुतली (Pupil) के आकार को नियंत्रित करता है?",
     "opts": [
-      "कॉर्निया (स्वच्छ मंडल)",
-      "परितारिका (Iris)",
-      "रेटिना (दृष्टिपटल)",
+      "कॉर्निया",
+      "परितारिका",
+      "रेटिना",
       "नेत्र लेंस"
     ],
     "ans": 1,
@@ -6514,5 +6514,4700 @@ window.EXTRA_MCQS = [
     "exp": "Science PYQ: गुड़ व हरी पत्तेदार सब्जियाँ आयरन (लौह) से भरपूर होती हैं तथा आँवले का विटामिन C शरीर में आयरन के अवशोषण में मदद करता है।",
     "diff": "Easy",
     "source": "Actual PYQ (TET/CET Science)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t3",
+    "q": "'धीरे-धीरे' शब्द में कौन-सा क्रिया-विशेषण है?",
+    "opts": [
+      "कालवाचक क्रिया-विशेषण",
+      "स्थानवाचक क्रिया-विशेषण",
+      "रीतिवाचक क्रिया-विशेषण",
+      "परिमाणवाचक क्रिया-विशेषण"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'धीरे-धीरे' क्रिया के होने की रीति या ढंग को बताता है, अतः यह रीतिवाचक क्रिया-विशेषण है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "निम्नलिखित में से किस शब्द में विसर्ग संधि है?",
+    "opts": [
+      "सदैव",
+      "निश्चल",
+      "महोत्सव",
+      "इत्यादि"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec / VDO PYQ: 'निश्चल' का संधि-विच्छेद 'निः + चल' होता है, जो विसर्ग संधि का उदाहरण है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t11",
+    "q": "प्रशासनिक शब्दावली में 'Horticulturist' का सही हिंदी समकक्ष शब्द क्या है?",
+    "opts": [
+      "कृषि वैज्ञानिक",
+      "उद्यान विशेषज्ञ",
+      "वनपाल",
+      "भू-विज्ञानी"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'Horticulturist' के लिए मानक हिंदी पारिभाषिक शब्द 'उद्यान विशेषज्ञ' है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "निम्नलिखित में से 'शलभ' शब्द का सही पर्यायवाची समूह कौन-सा है?",
+    "opts": [
+      "भुनगा, पतिंगा",
+      "भँवरा, मधुकर",
+      "तितली, मकड़ी",
+      "मच्छर, मक्खी"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'शलभ' के पर्यायवाची भुनगा, पतिंगा, टिड्डा आदि हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "'क्षति - क्षिति' शब्द-युग्म का सही अर्थ क्रमशः क्या है?",
+    "opts": [
+      "पृथ्वी - हानि",
+      "हानि - पृथ्वी",
+      "नाश - आकाश",
+      "रक्षा - भूमि"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'क्षति' का अर्थ हानि या नुकसान तथा 'क्षिति' का अर्थ पृथ्वी होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t4",
+    "q": "निम्नलिखित में से किस विकल्प के सभी शब्द तद्भव हैं?",
+    "opts": [
+      "कपूर, ग्वाल, हल्दी",
+      "कर्पूर, गोपाल, हरिद्रा",
+      "अग्नि, घृत, दूर्वा",
+      "आम्र, क्षीर, मयूर"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: कपूर (कर्पूर), ग्वाल (गोपाल) और हल्दी (हरिद्रा) सभी तद्भव शब्द हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "निम्नलिखित में से कौन-सा विलोम-युग्म असंगत है?",
+    "opts": [
+      "आदान - प्रदान",
+      "उत्कर्ष - अपकर्ष",
+      "मान्य - धान्य",
+      "सगुण - निर्गुण"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'मान्य' का विलोम 'अमान्य' होता है, न कि 'धान्य'।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'इत्यादि' शब्द का सही संधि-विच्छेद क्या है?",
+    "opts": [
+      "इत + आदि",
+      "इति + आदि",
+      "इती + आदि",
+      "इत्य + आदि"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'इति + आदि = इत्यादि' यण स्वर संधि का उदाहरण है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "निम्नलिखित में से कौन-सा अर्थ 'अदिति' अनेकार्थक शब्द से संबंधित है?",
+    "opts": [
+      "देवलोक, वाणी",
+      "सूर्य, अग्नि",
+      "पर्वत, नदी",
+      "रात्रि, चंद्रमा"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'अदिति' शब्द के अनेकार्थी अर्थ देवमाता, देवलोक, वाणी, पृथ्वी आदि होते हैं।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t10",
+    "q": "निम्नलिखित में से विराम-चिह्न की दृष्टि से शुद्ध वाक्य कौन-सा है?",
+    "opts": [
+      "रोको मत जाने दो।",
+      "रोको मत, जाने दो।",
+      "रोको, मत, जाने दो।",
+      "रोको मत जाने, दो।"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'रोको मत, जाने दो।' में अल्पविराम का सही प्रयोग अर्थ को स्पष्ट करता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t8",
+    "q": "'जहाँ कोई दूसरा न हो' — इस वाक्यांश के लिए एक सार्थक शब्द क्या होगा?",
+    "opts": [
+      "निर्जन",
+      "एकांत",
+      "सुनसान",
+      "विजन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: जहाँ कोई दूसरा न हो, उसके लिए एक शब्द 'एकांत' प्रयुक्त होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t2",
+    "q": "'मुझको' किस पुरुषवाचक सर्वनाम का रूप है?",
+    "opts": [
+      "मध्यम पुरुष",
+      "अन्य पुरुष",
+      "उत्तम पुरुष",
+      "निजवाचक"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'मैं' उत्तम पुरुष सर्वनाम है और 'मुझको' इसका कर्म कारक रूप है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t9",
+    "q": "उच्चारण स्थान की दृष्टि से 'ए, ऐ' किस वर्ग के अंतर्गत आते हैं?",
+    "opts": [
+      "कंठोष्ठ्य",
+      "कंठतालव्य",
+      "दंतोष्ठ्य",
+      "मूर्धन्य"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: अ/आ (कंठ) + इ/ई (तालु) के मेल से बनने के कारण 'ए, ऐ' कंठतालव्य स्वर कहलाते हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "'विपिन - विपन्न' शब्द-युग्म का सही अर्थ क्रमशः क्या है?",
+    "opts": [
+      "दुखी - जंगल",
+      "जंगल - दुखी",
+      "राजा - दरिद्र",
+      "सागर - निर्धन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: 'विपिन' का अर्थ जंगल/वन तथा 'विपन्न' का अर्थ दुखी या संकटग्रस्त होता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t10",
+    "q": "'एक तो करेला, दूजे नीम चढ़ा' या 'इक नागिन अरु पंख लगायी' लोकोक्ति का अर्थ क्या है?",
+    "opts": [
+      "एक साथ दो गुण होना",
+      "एक दोष के साथ दूसरा दोष जुड़ जाना",
+      "साँप का उड़ना",
+      "असंभव कार्य होना"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: पहले से ही बुरे या दोषयुक्त होने पर एक और दोष जुड़ जाने के लिए यह लोकोक्ति प्रयुक्त होती है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t4",
+    "q": "निम्नलिखित में से 'गोधूम' तत्सम शब्द का सही तद्भव रूप क्या है?",
+    "opts": [
+      "गोबर",
+      "गेहूँ",
+      "गाय",
+      "गधा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: 'गोधूम' तत्सम शब्द है जिसका तद्भव रूप 'गेहूँ' होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "'पायस - पायसा' शब्द-युग्म का सही अर्थ क्रमशः क्या है?",
+    "opts": [
+      "खीर - निकट",
+      "वर्षा - शत्रु",
+      "जल - प्यास",
+      "दूध - मक्खन"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Group D PYQ: 'पायस' का अर्थ खीर तथा 'पायसा' का अर्थ निकट या पास होता है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'सत् + उपदेश' से बनने वाला सही संधि शब्द क्या होगा?",
+    "opts": [
+      "सदुपदेश",
+      "सदूपदेश",
+      "सतोपदेश",
+      "सत्उपदेश"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Group D PYQ: व्यंजन संधि के नियम से 'त्' के बाद स्वर आने पर 'त्' का 'द्' हो जाता है, अतः 'सदुपदेश' बनता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "'आदि - आदी' शब्द-युग्म का सही अर्थ क्रमशः क्या है?",
+    "opts": [
+      "अभ्यस्त - प्रारंभ",
+      "प्रारंभ - अभ्यस्त",
+      "अंत - आरंभ",
+      "प्रथम - अंतिम"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: 'आदि' का अर्थ प्रारंभ/इत्यादि तथा 'आदी' का अर्थ किसी चीज़ का अभ्यस्त (लती) होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'त्रिफला' शब्द में कौन-सा समास है?",
+    "opts": [
+      "द्वंद्व समास",
+      "द्विगु समास",
+      "अव्ययीभाव समास",
+      "कर्मधारय समास"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: 'तीन फलों का समाहार' होने तथा प्रथम पद संख्यावाची होने से 'त्रिफला' में द्विगु समास है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t6",
+    "q": "निम्नलिखित में से किस शब्द में उपसर्ग और प्रत्यय दोनों का प्रयोग हुआ है?",
+    "opts": [
+      "अकथनीय",
+      "सुगम",
+      "पढ़ाई",
+      "कमजोर"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Group D PYQ: 'अकथनीय' में 'अ' उपसर्ग, 'कथ' मूल शब्द तथा 'अनीय' प्रत्यय का प्रयोग हुआ है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t8",
+    "q": "'गद्य-पद्य मिश्रित रचना' के लिए एक शब्द क्या होगा?",
+    "opts": [
+      "महाकाव्य",
+      "चम्पू",
+      "खंडकाव्य",
+      "प्रबंधकाव्य"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: गद्य और पद्य दोनों से मिश्रित रचना को 'चम्पू' काव्य कहा जाता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t10",
+    "q": "'आए थे हरि भजन को ओटन लगे कपास' लोकोक्ति का सही अर्थ क्या है?",
+    "opts": [
+      "ईश्वर की भक्ति करना",
+      "किसी उच्च लक्ष्य को छोड़कर तुच्छ कार्य में लग जाना",
+      "कपास की खेती करना",
+      "मेहनत का फल मिलना"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: किसी श्रेष्ठ या आवश्यक कार्य के लिए आकर उसे छोड़ किसी साधारण कार्य में लग जाने को यह लोकोक्ति दर्शाती है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t1",
+    "q": "'निजत्व' किस प्रकार की संज्ञा का उदाहरण है?",
+    "opts": [
+      "व्यक्तिवाचक संज्ञा",
+      "जातिवाचक संज्ञा",
+      "भाववाचक संज्ञा",
+      "समूहवाचक संज्ञा"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB VDO PYQ: 'निज' सर्वनाम में 'त्व' प्रत्यय जुड़ने से 'निजत्व' भाववाचक संज्ञा बनती है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t9",
+    "q": "लिंग की दृष्टि से 'दही' शब्द क्या है?",
+    "opts": [
+      "स्त्रीलिंग",
+      "पुल्लिंग",
+      "उभयलिंग",
+      "नपुंसकलिंग"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: हिंदी में 'दही' शब्द पुल्लिंग माना जाता है, जैसे—'दही मीठा है'।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'निष्कारण' शब्द का सही संधि-विच्छेद क्या होगा?",
+    "opts": [
+      "निष् + कारण",
+      "निः + कारण",
+      "निस + कारण",
+      "नि + कारण"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: 'निः + कारण = निष्कारण' विसर्ग संधि का उदाहरण है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t4",
+    "q": "निम्नलिखित में से तत्सम शब्द का चयन कीजिए:",
+    "opts": [
+      "दूब",
+      "दूर्वा",
+      "दाँत",
+      "दूध"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: 'दूर्वा' एक तत्सम शब्द है जिसका तद्भव रूप 'दूब' होता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'प्रत्यंग' शब्द में कौन-सा समास है?",
+    "opts": [
+      "तत्पुरुष समास",
+      "अव्ययीभाव समास",
+      "कर्मधारय समास",
+      "बहुव्रीहि समास"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: 'प्रत्यंग' (प्रति + अंग = प्रत्येक अंग) में 'प्रति' अव्यय/उपसर्ग होने के कारण अव्ययीभाव समास है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'पो + अन' में कौन-सी संधि है तथा इससे बनने वाला शब्द क्या है?",
+    "opts": [
+      "यण संधि - प्वन",
+      "अयादि संधि - पवन",
+      "गुण संधि - पोवन",
+      "वृद्धि संधि - पावन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: 'पो + अन = पवन' में 'ओ + अ = अव्' होने से अयादि स्वर संधि है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t10",
+    "q": "'थोथा चना बाजे घना' लोकोक्ति का सही अर्थ क्या है?",
+    "opts": [
+      "अयोग्य व्यक्ति अपनी अधिक डींगें हाँकता है",
+      "चने का सस्ता होना",
+      "मेहनती व्यक्ति कम बोलता है",
+      "भरे हुए बर्तन से आवाज आना"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB VDO PYQ: कम ज्ञान या गुण वाला व्यक्ति बहुत अधिक दिखावा करता है—यही इस लोकोक्ति का अर्थ है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t3",
+    "q": "'वह पत्र लिख रही है।' — वाक्य में 'पत्र' शब्द में कौन-सा कारक है?",
+    "opts": [
+      "कर्ता कारक",
+      "कर्म कारक",
+      "करण कारक",
+      "संप्रदान कारक"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: लिखने की क्रिया का सीधा फल 'पत्र' पर पड़ रहा है, अतः यहाँ कर्म कारक है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "'तरणि - तरणी' शब्द-युग्म का सही अर्थ क्रमशः क्या है?",
+    "opts": [
+      "नाव - सूर्य",
+      "सूर्य - नाव",
+      "नदी - किनारा",
+      "किरण - चंद्रमा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: 'तरणि' (ह्रस्व इ) का अर्थ सूर्य तथा 'तरणी' (दीर्घ ई) का अर्थ नाव/नौका होता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t4",
+    "q": "'नकुल' तत्सम शब्द का सही तद्भव रूप क्या है?",
+    "opts": [
+      "नया",
+      "नेवला",
+      "नाखून",
+      "नारियल"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: 'नकुल' तत्सम शब्द का तद्भव रूप 'नेवला' होता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t9",
+    "q": "'कलाकार ने अभिनय किया होगा।' — इस वाक्य में कौन-सा काल है?",
+    "opts": [
+      "सामान्य भूतकाल",
+      "पूर्ण भूतकाल",
+      "संदिग्ध भूतकाल",
+      "हेतुहेतुमद् भूतकाल"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB VDO PYQ: क्रिया के भूतकाल में पूर्ण होने में संदेह प्रकट हो रहा है, अतः यह संदिग्ध भूतकाल है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'पितृ + अनुमति' की सही संधि क्या होगी?",
+    "opts": [
+      "पित्रानुमति",
+      "पित्रनुमति",
+      "पितृनुमति",
+      "पितरनुमति"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: 'पितृ + अनुमति' में 'ऋ + अ = र' होकर यण संधि से 'पित्रनुमति' शब्द बनता है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'षट् + आनन' की सही संधि क्या होगी?",
+    "opts": [
+      "षटानन",
+      "षडानन",
+      "षड़ानन",
+      "षठानन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: व्यंजन संधि के नियम से 'ट्' के बाद स्वर आने पर 'ट्' का 'ड्' हो जाता है, अतः 'षडानन' बनता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t4",
+    "q": "Select the correct passive voice form of: 'They made him prince.'",
+    "opts": [
+      "They will make him prince.",
+      "He was made a prince.",
+      "He will be made prince.",
+      "They will elect him prince."
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: Simple past active 'made' converts to 'was/were + V3', giving 'He was made a prince.'",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "What does the word 'pre-war' mean?",
+    "opts": [
+      "before the war",
+      "after the war",
+      "during the war",
+      "between the war"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB LDC PYQ: The prefix 'pre-' means before; hence 'pre-war' means existing or occurring before a war.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the correct prefix to make a new word with 'Continued':",
+    "opts": [
+      "mis",
+      "dis",
+      "un",
+      "in"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: Adding the prefix 'dis-' forms 'discontinued', meaning ceased doing or providing something.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the appropriate synonym of the word 'Minimum':",
+    "opts": [
+      "Little",
+      "Lowest",
+      "Wanting",
+      "Lack"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: 'Minimum' means the least or smallest possible quantity, so 'Lowest' is the closest synonym.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the correct synonym of 'DISMAL':",
+    "opts": [
+      "pleasant",
+      "gloomy",
+      "nice",
+      "cheerful"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: 'Dismal' means causing a mood of gloom or depression; hence 'gloomy' is its synonym.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Fill in the blank with the correct option: 'He is ________.'",
+    "opts": [
+      "lazier than more stupid",
+      "more lazy than stupid",
+      "lazy than more stupid",
+      "lazier than stupider"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: When comparing two qualities of the same person, use 'more + positive degree + than + positive degree' ('more lazy than stupid').",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "One word substitution: 'Murder of one's child' is called:",
+    "opts": [
+      "patricide",
+      "infanticide",
+      "matricide",
+      "filicide"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB LDC PYQ: 'Filicide' is the killing of one's son or daughter; 'infanticide' refers specifically to killing an infant.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the correct English translation of: 'सुबह से ही बारिश हो रही है।'",
+    "opts": [
+      "It is raining all morning.",
+      "It is raining since morning.",
+      "It has been raining from morning.",
+      "It has been raining since morning."
+    ],
+    "ans": 3,
+    "exp": "RSMSSB LDC PYQ: Present perfect continuous with a point of time ('सुबह से') uses 'has been + V-ing' and 'since morning'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Find out which part of the sentence has an error:<br>'The captain along with his team / are practicing very hard / for the forthcoming match.'",
+    "opts": [
+      "The captain along with his team",
+      "for the forthcoming match",
+      "No error",
+      "are practicing very hard"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: With 'along with', the verb agrees with the first singular subject ('The captain'), so 'is practicing' should replace 'are practicing'.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate antonym of the underlined word: 'This is such a <u>rowdy</u> classroom.'",
+    "opts": [
+      "Compliant",
+      "Chattering",
+      "Disorderly",
+      "Noisy"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: 'Rowdy' means noisy and disorderly; its antonym is 'Compliant' (obedient and well-behaved).",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate antonym of the underlined word: 'The patient found the doctor to be <u>obtuse</u>.'",
+    "opts": [
+      "astute",
+      "obese",
+      "banal",
+      "obsolete"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: 'Obtuse' means slow to understand; its opposite is 'astute' (very clever and sharp).",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Find the part of the sentence that has an error:<br>'Soap removes traces of pesticides / and heavy metals that hand / sanitizers can left behind.'",
+    "opts": [
+      "Soap removes traces of pesticides",
+      "and heavy metals that hand",
+      "sanitizers can left behind.",
+      "No error"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: Modal 'can' is followed by the base verb V1 ('leave'), not 'left'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the right synonym for the underlined word: 'She especially <u>relished</u> food from India.'",
+    "opts": [
+      "disliked",
+      "enjoyed",
+      "favoured",
+      "wanted"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Supervisor PYQ: 'Relished' means enjoyed greatly.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate antonym of 'Intense':",
+    "opts": [
+      "Regular",
+      "Rough",
+      "Stationary",
+      "Faint"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: 'Intense' means extreme or very strong; 'Faint' means slight or weak.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate meaning of the idiom: 'Lose your touch'",
+    "opts": [
+      "Doing someone a favour in hopes of return",
+      "To be passed from one person to another",
+      "Not being as successful as previously",
+      "Something being very difficult to find"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: 'Lose your touch' means to lose the ability to do something as well or successfully as before.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate synonym of 'Audacity':",
+    "opts": [
+      "Kindness",
+      "Caution",
+      "Daring",
+      "Meekness"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: 'Audacity' means boldness or willingness to take shocking risks; 'Daring' is its synonym.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate antonym of 'PLUNGE':",
+    "opts": [
+      "dive",
+      "duck",
+      "rise",
+      "fall"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: 'Plunge' means to dive or drop quickly; its antonym is 'rise'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Which part of the sentence has an error?<br>'With a total of 45 matches, / the T20 World Cup / will composition of two rounds.'",
+    "opts": [
+      "will composition of two rounds",
+      "No error",
+      "With a total of 45 matches",
+      "the T20 World Cup"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: Modal 'will' must be followed by V1 ('compose' or 'consist'), not the noun 'composition'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Give the antonym of 'Quell':",
+    "opts": [
+      "Praise",
+      "Contract",
+      "Incite",
+      "Recommend"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: 'Quell' means to suppress or put an end to; 'Incite' means to provoke or stir up.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t1",
+    "q": "Identify the incorrect part of the sentence: 'This is the first time we <u>are meeting</u> him.'",
+    "opts": [
+      "This",
+      "first",
+      "time",
+      "are meeting"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: 'This is the first time' is followed by Present Perfect tense ('have met'), not 'are meeting'.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Select the part that contains a grammatical error:<br>'Raman putted the vegetables / in the frying pan / and after adding some water, / closed the lid.'",
+    "opts": [
+      "and after adding some water",
+      "closed the lid",
+      "in the frying pan",
+      "Raman putted the vegetables"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: The past tense of 'put' is 'put', never 'putted'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t1",
+    "q": "Identify the segment that contains a grammatical error:<br>'Had you / not reached in time, / we will have / lost our lives.'",
+    "opts": [
+      "Had you",
+      "lost our lives",
+      "not reached in time",
+      "we will have"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: In a third conditional ('Had you not reached...'), the main clause uses 'would have + V3', not 'will have'.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate antonym of 'EMPATHY':",
+    "opts": [
+      "Sympathy",
+      "Appreciation",
+      "Warmth",
+      "Apathy"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: 'Empathy' means understanding others' feelings; 'Apathy' means lack of interest or emotion.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "One word substitution: 'A person who has taken a formal oath, especially one of allegiance.'",
+    "opts": [
+      "Jurant",
+      "Juridical",
+      "Juratory",
+      "Jurand"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Mahila Supervisor PYQ: A 'Jurant' is a person who has taken a formal oath of allegiance.",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "One word substitution: 'Something appearing to be true or real only until examined more closely.'",
+    "opts": [
+      "Superficial",
+      "Superstitious",
+      "Superfluous",
+      "Supernatural"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'Superficial' refers to something existing only on the surface and lacking depth.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the word that contains a Greek prefix meaning 'against':",
+    "opts": [
+      "Antidote",
+      "Counteract",
+      "Misinterpret",
+      "Irregular"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'Antidote' uses the Greek prefix 'anti-' meaning against.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t1",
+    "q": "Fill in the blank: 'Students of St. Xavier's _______ away all the prizes.'",
+    "opts": [
+      "bears",
+      "bore",
+      "borne",
+      "bearing"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Mahila Supervisor PYQ: The past tense of 'bear' (to win/carry off) is 'bore'.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate synonym of 'Hasty':",
+    "opts": [
+      "Locked",
+      "Restricted",
+      "Laidback",
+      "Expeditious"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'Hasty' means done quickly; 'Expeditious' means done with speed and efficiency.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Select the most appropriate antonym of 'EXTRAVAGANT':",
+    "opts": [
+      "generous",
+      "deficit",
+      "pauper",
+      "thrifty"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'Extravagant' means wasteful with money; 'thrifty' means economical and frugal.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t5",
+    "q": "Convert to Direct Speech: 'I wondered how many discoveries went unheeded.'",
+    "opts": [
+      "I said, \"How many discoveries have gone unheeded?\"",
+      "I said, \"How many discoveries went unheeded?\"",
+      "I said, \"Do discoveries go unheeded?\"",
+      "I said, \"How many discoveries go unheeded?\""
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Mahila Supervisor PYQ: Simple past 'went' in indirect speech reverts to simple present 'go' in direct speech.",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t4",
+    "q": "Convert to Active Voice: 'The Earth's natural resources are destroyed by global warming, deforestation, and pollution.'",
+    "opts": [
+      "Global warming, deforestation and pollution destroy the earth's natural resources.",
+      "Global warming, deforestation and pollution destroyed the earth's natural resources.",
+      "Global warming, deforestation and pollution can destroy the earth's natural resources.",
+      "Global warming, deforestation and pollution are destroyed in the earth's natural resources."
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Mahila Supervisor PYQ: Present simple passive ('are destroyed') converts to present simple active ('destroy').",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "One word substitution: 'Someone or something that is an indicator of future trends'",
+    "opts": [
+      "Beacon",
+      "Flaxen",
+      "Bellwether",
+      "Blond"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'Bellwether' refers to an indicator or predictor of future trends.",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t5",
+    "q": "Convert to Indirect Speech: '\"Mohan made this mess. Let him clear it up\", said his father.'",
+    "opts": [
+      "Mohan's father said that Mohan had made that mess and proposed that he clear it up.",
+      "Mohan's father said that Mohan had made that mess and he was to clear it.",
+      "Mohan's father said that Mohan had made that mess and suggested that he clear it.",
+      "Mohan's father said that Mohan had made that mess and that he should clear it."
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'made' shifts to 'had made', 'this' to 'that', and 'Let him clear it up' becomes 'that he should clear it'.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Transform Assertive to Interrogative: 'One must never underestimate the power of compounding in long-term wealth creation.'",
+    "opts": [
+      "Should one underestimate the power of compounding in long-term wealth creation?",
+      "Who can ever underestimate the power of compounding in long-term wealth creation?",
+      "Can one ever underestimate the power of compounding in long-term wealth creation?",
+      "Will one ever underestimate the power of compounding in long-term wealth creation?"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'Can one ever underestimate...' preserves the universal rhetorical assertion.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t1",
+    "q": "Express in Past Perfect Continuous tense: 'The marine team monitors whale activity in the southern ocean region.'",
+    "opts": [
+      "The marine team will have monitored whale activity in the southern ocean region.",
+      "The marine team was monitoring whale activity in the southern ocean region.",
+      "The marine team had been monitoring whale activity in the southern ocean region.",
+      "The marine team has been monitoring whale activity in the southern ocean region."
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Mahila Supervisor PYQ: Past perfect continuous uses 'had been + V-ing'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t1",
+    "q": "Express in Simple Future tense: 'By the time the new policy takes effect, the company will have trained all employees on the new procedures.'",
+    "opts": [
+      "By the time the new policy takes effect, the company will train all employees on the new procedures.",
+      "By the time the new policy takes effect, the company trains all employees on the new procedures.",
+      "By the time the new policy will take effect, the company will train all employees on the new procedures.",
+      "By the time the new policy takes effect, the company has trained all employees on the new procedures."
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Mahila Supervisor PYQ: The main clause uses 'will + V1' ('will train') while the time clause remains in simple present.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t5",
+    "q": "Express in Direct Speech: 'Aryan told Riya that he was going to the market.'",
+    "opts": [
+      "Aryan said to Riya, \"I was going to the market.\"",
+      "Aryan told Riya, \"He was going to the market.\"",
+      "Aryan said to Riya, \"He is going to the market.\"",
+      "Aryan told Riya, \"I am going to the market.\""
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'he was going' reverts to 'I am going' in direct speech.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t5",
+    "q": "Choose the correct Direct form: 'He asked his friend if he could borrow his book.'",
+    "opts": [
+      "He said to his friend, 'Can I borrow your book?'",
+      "He said to his friend, 'Could I borrow his book?'",
+      "He asked his friend, 'Can I borrow his book?'",
+      "He said, 'Friend, would I borrow your book?'"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Mahila Supervisor PYQ: 'could' reverts to 'Can', 'he' to 'I', and 'his book' to 'your book'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Mahila Supervisor)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Match the words in Column (A) with their Antonyms in Column (B):<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">Column (A)</th><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">Column (B)</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) Conspicuous</td><td class=\"border border-slate-300 px-2 py-1\">(i) Opaque</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) Transparent</td><td class=\"border border-slate-300 px-2 py-1\">(ii) Clear</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) Obsolete</td><td class=\"border border-slate-300 px-2 py-1\">(iii) Concealed</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(d) Obscure</td><td class=\"border border-slate-300 px-2 py-1\">(iv) Contemporary</td></tr></tbody></table>",
+    "opts": [
+      "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+      "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+      "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+      "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Group D PYQ: Conspicuous-Concealed, Transparent-Opaque, Obsolete-Contemporary, Obscure-Clear.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Match Column (A) with Column (B) to form meaningful sentences:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">Column (A)</th><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">Column (B)</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) Unless you work hard,</td><td class=\"border border-slate-300 px-2 py-1\">(i) you would probably spend much.</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) If you were rich,</td><td class=\"border border-slate-300 px-2 py-1\">(ii) got the prize.</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) The boy who stood first</td><td class=\"border border-slate-300 px-2 py-1\">(iii) before the train arrived.</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(d) We reached the station</td><td class=\"border border-slate-300 px-2 py-1\">(iv) you will fail.</td></tr></tbody></table>",
+    "opts": [
+      "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+      "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+      "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+      "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Group D PYQ: Unless you work hard -> you will fail; If you were rich -> you would probably spend much; The boy who stood first -> got the prize; We reached the station -> before the train arrived.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the correct one-word substitutions for:<br>(a) Extreme fear of confined places<br>(b) A person who has an irresistible desire to steal",
+    "opts": [
+      "(a) agoraphobia; (b) pyromaniac",
+      "(a) spacephobia; (b) dipsomaniac",
+      "(a) clastrophobia; (b) theftomaniac",
+      "(a) claustrophobia; (b) kleptomaniac"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Group D PYQ: 'Claustrophobia' is fear of confined places and 'Kleptomaniac' is a person with an irresistible urge to steal.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t5",
+    "q": "Choose the correct indirect speech of: 'He said, \"When did she arrive?\"'",
+    "opts": [
+      "He asked when she had arrived.",
+      "He asked when had she arrived.",
+      "He asks when she had arrived.",
+      "He asked when she had arrived?"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Group D PYQ: Indirect questions use assertive word order ('she had arrived') and end with a full stop.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "What is the meaning of the idiom 'Spill the beans'?",
+    "opts": [
+      "To waste food",
+      "To reveal a secret",
+      "To plant seeds",
+      "To create confusion"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'Spill the beans' means to reveal secret information unintentionally or prematurely.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t4",
+    "q": "Change into Passive Voice: 'You are to post the letter.'",
+    "opts": [
+      "The letter is to be posted by you.",
+      "The letter was to be posted by you.",
+      "The letter has to be posted by you.",
+      "The letter will be posted by you."
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'is/are + to + V1' changes to 'is/are + to be + V3' in passive voice.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t5",
+    "q": "Change into Indirect Speech: 'My mother said to Sarala, \"Where were you all these days?\"'",
+    "opts": [
+      "My mother asked Sarala where she had been all those days.",
+      "My mother asked Sarala where had she been all those days.",
+      "My mother told Sarala where she was all these days.",
+      "My mother asked Sarala where she has been all those days."
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'were' shifts to 'had been', 'these' to 'those', and interrogative order becomes assertive.",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the correctly spelt word:",
+    "opts": [
+      "Slege",
+      "Sledge",
+      "Sledje",
+      "Sladge"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'Sledge' is the correct spelling (a vehicle on runners for travelling over snow).",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Identify the sentence type: 'Bravo! He has won the trophy.'",
+    "opts": [
+      "Assertive sentence",
+      "Imperative sentence",
+      "Exclamatory sentence",
+      "Optative sentence"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Group D PYQ: Interjection 'Bravo!' expressing sudden praise marks an Exclamatory sentence.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t6",
+    "q": "Transform into Assertive: 'None but a Hercules could do this.'",
+    "opts": [
+      "Only a Hercules could do this.",
+      "Everyone could do this like Hercules.",
+      "A Hercules could not do this.",
+      "Could a Hercules do this?"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Group D PYQ: Negative 'None but' transforms into affirmative/assertive 'Only'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t2",
+    "q": "Choose the correct article: '_____ Ramayana is a sacred epic.'",
+    "opts": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Group D PYQ: Definite article 'The' is used before names of sacred books and epics.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t3",
+    "q": "Choose the correct preposition: 'He divided his property _____ his four sons.'",
+    "opts": [
+      "between",
+      "among",
+      "beside",
+      "into"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: 'Among' is used for distribution involving more than two persons.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "What is the meaning of the word 'Vulnerable'?",
+    "opts": [
+      "Strong and protected",
+      "Easily hurt or attacked",
+      "Completely invisible",
+      "Extremely wealthy"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'Vulnerable' means exposed to the possibility of being attacked or harmed.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत जुलाई 1994 में राजस्थान राज्य निर्वाचन आयोग का गठन किया गया था?",
+    "opts": [
+      "अनुच्छेद 243K",
+      "अनुच्छेद 243I",
+      "अनुच्छेद 324",
+      "अनुच्छेद 280"
+    ],
+    "ans": 0,
+    "exp": "RSSB Jamadar PYQ: अनुच्छेद 243K के तहत पंचायती राज व नगरपालिका चुनावों हेतु राज्य निर्वाचन आयोग का गठन किया जाता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान में नगरपालिका चुनावों में एक निर्दलीय उम्मीदवार के नामांकन के लिए कितने प्रस्तावकों की आवश्यकता होती है?",
+    "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "ans": 3,
+    "exp": "RSSB Jamadar PYQ: राजस्थान नगरपालिका चुनावों में निर्दलीय प्रत्याशी के नामांकन हेतु संबंधित वार्ड के 5 मतदाता प्रस्तावक आवश्यक हैं।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "राजस्थान विधानसभा के प्रथम प्रोटेम स्पीकर (Pro-tem Speaker) कौन थे?",
+    "opts": [
+      "यशवंत सिंह नाहर",
+      "पूनमचंद विश्नोई",
+      "नारायण सिंह मसूदा",
+      "महाराव संग्राम सिंह"
+    ],
+    "ans": 3,
+    "exp": "RSSB Jamadar / Supervisor PYQ: 24 मार्च 1952 को महाराव संग्राम सिंह प्रथम राजस्थान विधानसभा के प्रोटेम स्पीकर बने।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSSB Jamadar / Supervisor)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "राजस्थान उच्च न्यायालय की मुख्य पीठ की स्थापना जोधपुर में किस तिथि को हुई थी?",
+    "opts": [
+      "29 अगस्त 1949",
+      "26 जनवरी 1950",
+      "1 नवंबर 1956",
+      "30 मार्च 1949"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: राजस्थान उच्च न्यायालय का उद्घाटन 29 अगस्त 1949 को जोधपुर में किया गया था।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान राज्य मानवाधिकार आयोग में अध्यक्ष के अतिरिक्त कितने सदस्य होते हैं?",
+    "opts": [
+      "1 सदस्य",
+      "2 सदस्य",
+      "3 सदस्य",
+      "4 सदस्य"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Supervisor PYQ: 2019 के संशोधन के पश्चात राज्य मानवाधिकार आयोग में 1 अध्यक्ष और 2 सदस्य होते हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "संविधान के किस अनुच्छेद के अंतर्गत प्रत्येक राज्य के लिए एक उच्च न्यायालय का प्रावधान किया गया है?",
+    "opts": [
+      "अनुच्छेद 213",
+      "अनुच्छेद 214",
+      "अनुच्छेद 216",
+      "अनुच्छेद 226"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Supervisor PYQ: भारतीय संविधान के अनुच्छेद 214 के अनुसार प्रत्येक राज्य के लिए एक उच्च न्यायालय होगा।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "पश्चिमी क्षेत्र सांस्कृतिक केंद्र (उदयपुर) का पदेन अध्यक्ष कौन होता है?",
+    "opts": [
+      "राजस्थान के मुख्यमंत्री",
+      "राजस्थान के राज्यपाल",
+      "केंद्रीय संस्कृति मंत्री",
+      "उदयपुर के संभागीय आयुक्त"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Supervisor PYQ: राजस्थान के राज्यपाल पश्चिमी क्षेत्र सांस्कृतिक केंद्र (उदयपुर) के पदेन अध्यक्ष होते हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "भारत में लोकपाल एवं लोकायुक्त की अवधारणा किस क्षेत्र की 'ओम्बुड्समैन' संस्था से प्रेरित है?",
+    "opts": [
+      "स्कैंडिनेवियाई देश",
+      "संयुक्त राज्य अमेरिका",
+      "ब्रिटेन",
+      "फ्रांस"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: ओम्बुड्समैन संस्था सर्वप्रथम 1809 में स्वीडन (स्कैंडिनेविया) में स्थापित हुई थी।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान लोक सेवा आयोग (RPSC) के सदस्यों की नियुक्ति एवं पदमुक्ति किस अनुच्छेद से संबंधित है?",
+    "opts": [
+      "अनुच्छेद 315 व 318",
+      "अनुच्छेद 316 व 317",
+      "अनुच्छेद 320 व 321",
+      "अनुच्छेद 323 व 324"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: अनुच्छेद 316 में सदस्यों की नियुक्ति व कार्यकाल तथा अनुच्छेद 317 में हटाने व निलंबन का प्रावधान है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान पंचायत अधिनियम किस वर्ष पारित किया गया था?",
+    "opts": [
+      "1951",
+      "1953",
+      "1955",
+      "1959"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan Police Constable PYQ: राजस्थान पंचायत अधिनियम वर्ष 1953 में पारित किया गया था।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Raj Police Constable)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "लोकसभा में राजस्थान राज्य के लिए कुल कितनी सीटें आवंटित हैं?",
+    "opts": [
+      "20",
+      "25",
+      "28",
+      "30"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan Police Constable PYQ: राजस्थान से लोकसभा में 25 तथा राज्यसभा में 10 सदस्य चुने जाते हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Raj Police Constable)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "निम्नलिखित में से कौन-सा कार्य राज्य मानवाधिकार आयोग के क्षेत्राधिकार में नहीं आता है?",
+    "opts": [
+      "मानवाधिकार उल्लंघन की स्वतः संज्ञान लेकर जाँच करना",
+      "किसी भी जेल का निरीक्षण करना",
+      "मानवाधिकारों की सुरक्षा की समीक्षा करना",
+      "मानवाधिकार उल्लंघन के दोषी को दंडित करना"
+    ],
+    "ans": 3,
+    "exp": "RPSC RAS PYQ: मानवाधिकार आयोग एक अनुशंसात्मक निकाय है; इसे किसी दोषी को दंडित करने या मुआवजा देने का आदेश देने का सीधा न्यायिक अधिकार नहीं है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RPSC RAS)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t1",
+    "q": "91वें संविधान संशोधन अधिनियम (2003) के अनुसार मंत्रिपरिषद में मंत्रियों की कुल संख्या अधिकतम कितने प्रतिशत तक सीमित है?",
+    "opts": [
+      "10 प्रतिशत",
+      "12 प्रतिशत",
+      "15 प्रतिशत",
+      "20 प्रतिशत"
+    ],
+    "ans": 2,
+    "exp": "RPSC RAS PYQ: 91वें संविधान संशोधन द्वारा अनुच्छेद 75(1A) व 164(1A) में मंत्रिपरिषद का आकार सदन की कुल सदस्य संख्या के 15% तक सीमित किया गया।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RPSC RAS)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t1",
+    "q": "भारतीय संविधान में 'प्राण एवं दैहिक स्वतंत्रता का संरक्षण' किस अनुच्छेद में निहित है?",
+    "opts": [
+      "अनुच्छेद 19",
+      "अनुच्छेद 20",
+      "अनुच्छेद 21",
+      "अनुच्छेद 22"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: अनुच्छेद 21 प्रत्येक व्यक्ति को विधि द्वारा स्थापित प्रक्रिया के अतिरिक्त जीवन और व्यक्तिगत स्वतंत्रता के संरक्षण का अधिकार देता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t1",
+    "q": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) का कार्यकाल कितना होता है?",
+    "opts": [
+      "5 वर्ष या 62 वर्ष की आयु",
+      "6 वर्ष या 65 वर्ष की आयु",
+      "5 वर्ष या 65 वर्ष की आयु",
+      "6 वर्ष या 62 वर्ष की आयु"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET PYQ: अनुच्छेद 148 के अंतर्गत CAG का कार्यकाल 6 वर्ष या 65 वर्ष की आयु (जो भी पहले हो) होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "दंड प्रक्रिया संहिता के अंतर्गत 'वारंट मामला' (Warrant Case) उस अपराध से संबंधित होता है जिसमें दंड की अवधि होती है:",
+    "opts": [
+      "6 माह से कम",
+      "1 वर्ष से कम",
+      "2 वर्ष से अधिक",
+      "केवल जुर्माना"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: वारंट मामला वह होता है जो मृत्युदंड, आजीवन कारावास या 2 वर्ष से अधिक के कारावास से दंडनीय अपराध से संबंधित हो।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t3",
+    "q": "'खेजड़ी' (Prosopis cineraria) को आधिकारिक रूप से राजस्थान का राज्य वृक्ष किस वर्ष घोषित किया गया था?",
+    "opts": [
+      "1981",
+      "1983",
+      "1985",
+      "1990"
+    ],
+    "ans": 1,
+    "exp": "RSSB Jamadar PYQ: राजस्थान सरकार द्वारा वर्ष 1983 में खेजड़ी को आधिकारिक राज्य वृक्ष घोषित किया गया।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t1",
+    "q": "क्षेत्रफल की दृष्टि से राजस्थान का सबसे बड़ा संभाग कौन-सा है?",
+    "opts": [
+      "जयपुर संभाग",
+      "बीकानेर संभाग",
+      "उदयपुर संभाग",
+      "जोधपुर संभाग"
+    ],
+    "ans": 3,
+    "exp": "RSSB Jamadar PYQ: जोधपुर संभाग क्षेत्रफल की दृष्टि से राजस्थान का सबसे बड़ा संभाग है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSSB Jamadar)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t5",
+    "q": "2011 की जनगणना के अनुसार राजस्थान में 0 से 6 वर्ष आयु वर्ग में सबसे कम लिंगानुपात किस जिले का था?",
+    "opts": [
+      "सीकर",
+      "करौली",
+      "झुंझुनूं",
+      "श्रीगंगानगर"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Lab Assistant PYQ: 2011 की जनगणना में 0-6 आयु वर्ग में न्यूनतम बाल लिंगानुपात झुंझुनूं (837) जिले में दर्ज किया गया।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t4",
+    "q": "निम्नलिखित में से कौन-सा (सिंचाई परियोजना - जिला) युग्म सही सुमेलित नहीं है?",
+    "opts": [
+      "सोम कमला अम्बा - डूँगरपुर",
+      "चौली - डूँगरपुर",
+      "भीमसागर - झालावाड़",
+      "सावन भादो - कोटा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: चौली सिंचाई परियोजना झालावाड़ जिले में स्थित है, न कि डूँगरपुर में।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t6",
+    "q": "राजस्थान का सबसे व्यस्ततम राष्ट्रीय राजमार्ग कौन-सा रहा है (जो दिल्ली-जयपुर-मुंबई को जोड़ता है)?",
+    "opts": [
+      "NH-11",
+      "NH-15",
+      "NH-8",
+      "NH-3"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Lab Assistant PYQ: NH-8 (वर्तमान में NH-48/58 का भाग) राजस्थान का सबसे व्यस्ततम राष्ट्रीय राजमार्ग रहा है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t5",
+    "q": "2011 की जनगणना के संबंध में निम्नलिखित कथनों पर विचार कीजिए:<br>(A) कोटा जिले में 76.6% साक्षरता दर दर्ज की गई।<br>(B) जालौर जिले में महिला साक्षरता दर सबसे कम थी।<br>(C) राजस्थान की दशकीय जनसंख्या वृद्धि दर 21.3% थी।<br>सही कथन चुनिए:",
+    "opts": [
+      "केवल (A) और (B)",
+      "केवल (B) और (C)",
+      "केवल (A) और (C)",
+      "(A), (B) और (C) सभी"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Lab Assistant PYQ: 2011 में कोटा की साक्षरता 76.6%, जालौर की महिला साक्षरता न्यूनतम (38.5%) तथा राज्य की दशकीय वृद्धि दर 21.31% थी।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t2",
+    "q": "निम्नलिखित में से कौन-से क्षेत्र थार मरुस्थल के भाग हैं?<br>(A) गोडवाड़ प्रदेश<br>(B) शेखावाटी प्रदेश<br>(C) बनास मैदान<br>(D) घग्घर मैदान",
+    "opts": [
+      "(A) और (B)",
+      "(B) और (C)",
+      "(A), (B) और (D)",
+      "(A), (C) और (D)"
+    ],
+    "ans": 2,
+    "exp": "RPSC RAS PYQ: गोडवाड़, शेखावाटी और घग्घर का मैदान पश्चिमी रेतीले/अर्ध-शुष्क थार मरुस्थल के भाग हैं, जबकि बनास मैदान पूर्वी मैदान का भाग है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RPSC RAS)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t3",
+    "q": "राजस्थान का राज्य पशु 'चिंकारा' किस श्रेणी के अंतर्गत आता है तथा पालतू श्रेणी का राज्य पशु कौन-सा है?",
+    "opts": [
+      "वन्यजीव: चिंकारा, पालतू: ऊँट",
+      "वन्यजीव: काला हिरण, पालतू: गाय",
+      "वन्यजीव: गोडावण, पालतू: भेड़",
+      "वन्यजीव: बाघ, पालतू: ऊँट"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan Police Constable PYQ: वन्यजीव श्रेणी में चिंकारा (1981) तथा पशुधन/पालतू श्रेणी में ऊँट (2014) राजस्थान के राज्य पशु हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Raj Police Constable)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t6",
+    "q": "राष्ट्रीय राजमार्ग NH-3 राजस्थान के किन जिलों से होकर गुजरता है?",
+    "opts": [
+      "जयपुर - अजमेर",
+      "भरतपुर - धौलपुर",
+      "कोटा - बाराँ",
+      "उदयपुर - चित्तौड़गढ़"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan Police Constable PYQ: पुराना NH-3 (आगरा-धौलपुर-मुंबई मार्ग) राजस्थान में धौलपुर व भरतपुर क्षेत्र से संबंधित है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Raj Police Constable)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t3",
+    "q": "केंद्रीय शुष्क क्षेत्र अनुसंधान संस्थान (CAZRI) की स्थापना वर्ष 1959 में कहाँ की गई थी?",
+    "opts": [
+      "बीकानेर",
+      "जोधपुर",
+      "जैसलमेर",
+      "बाड़मेर"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan Police Constable / CET PYQ: CAZRI की स्थापना वर्ष 1959 में जोधपुर में की गई थी।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Raj Police Constable)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t3",
+    "q": "राष्ट्रीय बीजीय मसाला अनुसंधान केंद्र राजस्थान में कहाँ स्थित है?",
+    "opts": [
+      "सेवर (भरतपुर)",
+      "तबीजी (अजमेर)",
+      "तिजारा (अलवर)",
+      "बीछवाल (बीकानेर)"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET PYQ: राष्ट्रीय बीजीय मसाला अनुसंधान केंद्र तबीजी (अजमेर) में स्थित है, जबकि सेवर में सरसों और बीछवाल में शुष्क बागवानी केंद्र है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t5",
+    "q": "2011 की जनगणना के अनुसार राजस्थान में अनुसूचित जनजाति (ST) की कुल जनसंख्या लगभग कितनी थी?",
+    "opts": [
+      "72.14 लाख",
+      "92.38 लाख",
+      "105.20 लाख",
+      "84.50 लाख"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: 2011 की जनगणना के अनुसार राजस्थान में ST जनसंख्या लगभग 92.38 लाख (13.5%) थी।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t6",
+    "q": "राजस्थान में 925 मेगावाट क्षमता वाला राज्य का दूसरा सबसे बड़ा सोलर पार्क 'नोख सोलर पार्क' किस जिले में स्थित है?",
+    "opts": [
+      "जोधपुर",
+      "जैसलमेर",
+      "बाड़मेर",
+      "बीकानेर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: नोख सोलर पार्क (925 MW) जैसलमेर जिले में स्थित है, जबकि सबसे बड़ा भड़ला सोलर पार्क जोधपुर/फलोदी में है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t6",
+    "q": "राजस्थान में 'सिम्मको' (Cimmco) वैगन फैक्ट्री किस जिले में स्थित है?",
+    "opts": [
+      "कोटा",
+      "भरतपुर",
+      "अजमेर",
+      "अलवर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: सिम्मको (Central India Machinery Manufacturing Co.) रेलवे वैगन निर्माण के लिए भरतपुर में प्रसिद्ध है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t6",
+    "q": "राजस्थान के किस जिले में राष्ट्रीय राजमार्ग की लंबाई सबसे कम (लगभग 4.70 किमी) दर्ज की गई है?",
+    "opts": [
+      "खैरथल-तिजारा",
+      "धौलपुर",
+      "प्रतापगढ़",
+      "बाँसवाड़ा"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Lab Assistant PYQ: नवीनतम आंकड़ों में खैरथल-तिजारा जिले में राष्ट्रीय राजमार्ग की लंबाई न्यूनतम (4.70 किमी) है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t6",
+    "q": "राजस्थान में लाखेरी (बूंदी) में सर्वप्रथम सीमेंट कारखाने की स्थापना किस वर्ष हुई थी?",
+    "opts": [
+      "1912",
+      "1915",
+      "1921",
+      "1936"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: क्लिक निक्सन कंपनी द्वारा 1915 में लाखेरी (बूंदी) में राजस्थान का पहला सीमेंट कारखाना स्थापित किया गया था।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t5",
+    "q": "चित्तौड़गढ़ दुर्ग के संबंध में निम्नलिखित में से कौन-से कथन सही हैं?<br>(A) भैरवपोल और हनुमानपोल के बीच जयमल व कल्ला राठौड़ की छतरियाँ बनी हैं।<br>(B) यह राजस्थान का सबसे बड़ा 'लिविंग फोर्ट' है।",
+    "opts": [
+      "केवल (A)",
+      "केवल (B)",
+      "(A) और (B) दोनों",
+      "न तो (A), न ही (B)"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Lab Assistant PYQ: चित्तौड़गढ़ दुर्ग में भैरवपोल व हनुमानपोल के मध्य जयमल व कल्ला राठौड़ की छतरियाँ स्थित हैं तथा यह सबसे बड़ा लिविंग फोर्ट है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t5",
+    "q": "जून 2013 में राजस्थान के कुल कितने पहाड़ी दुर्गों को यूनेस्को (UNESCO) की विश्व धरोहर सूची में शामिल किया गया था?",
+    "opts": [
+      "चार",
+      "पाँच",
+      "छह",
+      "सात"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Lab Assistant PYQ: जून 2013 में 6 दुर्गों—चित्तौड़गढ़, कुंभलगढ़, रणथंभौर, गागरोन, आमेर व जैसलमेर को UNESCO सूची में शामिल किया गया।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "'आज़म और जाजम प्रिंट' राजस्थान के किस जिले की प्रसिद्ध हस्तकला है?",
+    "opts": [
+      "बाड़मेर",
+      "चित्तौड़गढ़",
+      "जयपुर",
+      "जोधपुर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: अकोला (चित्तौड़गढ़) दाबू प्रिंट तथा आज़म-जाजम प्रिंट के लिए प्रसिद्ध है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t4",
+    "q": "गरीबदासजी, संतदासजी, जगन्नाथजी और माधोदासजी आदि संत किस संप्रदाय से संबंधित थे?",
+    "opts": [
+      "रामस्नेही संप्रदाय",
+      "दादू पंथ",
+      "जसनाथी संप्रदाय",
+      "विश्नोई संप्रदाय"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: गरीबदासजी, संतदासजी, रज्जबजी, सुंदरदासजी आदि दादू दयाल जी के प्रमुख शिष्य थे।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "पानी को ठंडा रखने के लिए जस्ते से बना प्रसिद्ध पात्र 'बादला' राजस्थान में कहाँ का लोकप्रिय है?",
+    "opts": [
+      "बीकानेर",
+      "जोधपुर",
+      "जयपुर",
+      "बाड़मेर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: जोधपुर की जिंक निर्मित पानी की बोतलें 'बादला' पूरे देश में प्रसिद्ध हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t6",
+    "q": "राजस्थान में महिलाओं द्वारा दाँतों के बीच में सोने की कील जड़वाने को क्या कहा जाता है?",
+    "opts": [
+      "रखण",
+      "चूँप",
+      "बोरला",
+      "नथ"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: दाँतों के मध्य सोने की कील जड़वाना 'चूँप' कहलाता है, जबकि दाँतों पर सोने का खोल चढ़ाना 'रखण' कहलाता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t4",
+    "q": "रामस्नेही संप्रदाय की शाखाओं (सूची-I) को उनके संस्थापकों (सूची-II) से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">सूची-I (शाखा)</th><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">सूची-II (संस्थापक)</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(1) शाहपुरा</td><td class=\"border border-slate-300 px-2 py-1\">(i) संत हरिरामदासजी</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(2) सिंहथल</td><td class=\"border border-slate-300 px-2 py-1\">(ii) संत रामदासजी</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(3) खेड़ापा</td><td class=\"border border-slate-300 px-2 py-1\">(iii) संत दरियावजी</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(4) रेण</td><td class=\"border border-slate-300 px-2 py-1\">(iv) संत रामचरणजी</td></tr></tbody></table>",
+    "opts": [
+      "(1)-(iv), (2)-(i), (3)-(ii), (4)-(iii)",
+      "(1)-(i), (2)-(iv), (3)-(ii), (4)-(iii)",
+      "(1)-(iv), (2)-(ii), (3)-(i), (4)-(iii)",
+      "(1)-(iii), (2)-(i), (3)-(ii), (4)-(iv)"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Lab Assistant PYQ: शाहपुरा-रामचरणजी, सिंहथल-हरिरामदासजी, खेड़ापा-रामदासजी, रेण-दरियावजी।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "पद्मश्री देवीलाल सामर का संबंध राजस्थान की किस लोक कला के संरक्षण एवं संवर्धन से रहा है?",
+    "opts": [
+      "फड़ चित्रण",
+      "कठपुतली कला",
+      "माँडणा",
+      "तेरहताली नृत्य"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: देवीलाल सामर ने भारतीय लोक कला मंडल (उदयपुर) की स्थापना कर कठपुतली कला को अंतर्राष्ट्रीय पहचान दिलाई।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t6",
+    "q": "राजस्थान की कौन-सी जनजाति गोवर्धन पूजा के अवसर पर अपने शस्त्रों का प्रयोग नहीं करती है?",
+    "opts": [
+      "भील",
+      "मीणा",
+      "गरासिया",
+      "सहरिया"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: मीणा जनजाति गोवर्धन पूजा के दिन अहिंसा के प्रतीक स्वरूप अपने शस्त्रों का प्रयोग नहीं करती है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t8",
+    "q": "संत चरणदास जी की किस शिष्या ने 'विनय मालिका' ग्रंथ की रचना की थी?",
+    "opts": [
+      "सहजोबाई",
+      "दयाबाई",
+      "मीराबाई",
+      "गवरीबाई"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: दयाबाई ने 'दया बोध' तथा 'विनय मालिका' ग्रंथों की रचना की, जबकि सहजोबाई ने 'सहज प्रकाश' लिखा।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t4",
+    "q": "1857 के स्वतंत्रता संग्राम में मारवाड़ (आउवा) के क्रांतिकारियों की प्रेरणास्रोत किस कुलदेवी की मूर्ति थी?",
+    "opts": [
+      "करणी माता",
+      "सुगाली माता",
+      "जीण माता",
+      "नागणेची माता"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: 10 सिर व 54 भुजाओं वाली आउवा की सुगाली माता 1857 की क्रांति की देवी मानी जाती हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t6",
+    "q": "राजस्थान में पुरुषों के आभूषणों को उनके धारण किए जाने वाले अंग से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">आभूषण</th><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">अंग</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) गज्ज़ालू</td><td class=\"border border-slate-300 px-2 py-1\">(i) पैर</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) ताज़ीम</td><td class=\"border border-slate-300 px-2 py-1\">(ii) टखना</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) बलेरो</td><td class=\"border border-slate-300 px-2 py-1\">(iii) गला</td></tr></tbody></table>",
+    "opts": [
+      "(a)-(i), (b)-(ii), (c)-(iii)",
+      "(a)-(ii), (b)-(i), (c)-(iii)",
+      "(a)-(iii), (b)-(ii), (c)-(i)",
+      "(a)-(i), (b)-(iii), (c)-(ii)"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Lab Assistant PYQ: गज्ज़ालू पैर में, ताज़ीम टखने में तथा बलेरो गले में पहने जाने वाले पारंपरिक आभूषण हैं।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t5",
+    "q": "राजस्थान का कौन-सा दुर्ग 'धाराधारगढ़' तथा 'चौमुँहागढ़' के नाम से भी जाना जाता है?",
+    "opts": [
+      "भटनेर दुर्ग",
+      "चौमूँ का किला",
+      "माधोराजपुरा दुर्ग",
+      "बयाना दुर्ग"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: जयपुर के निकट चौमूँ दुर्ग को धाराधारगढ़, रघुनाथगढ़ एवं चौमुँहागढ़ भी कहा जाता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t6",
+    "q": "'तिमणिया' (तिमरिया) आभूषण महिलाओं द्वारा शरीर के किस अंग पर पहना जाता है?",
+    "opts": [
+      "सिर",
+      "गला",
+      "कमर",
+      "कान"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: तिमणिया गले में पहना जाने वाला राजस्थान का पारंपरिक आभूषण है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "जयपुर के किस शासक ने 15 अप्रैल 1818 को ईस्ट इंडिया कंपनी के साथ अधीनस्थ संधि पर हस्ताक्षर किए थे?",
+    "opts": [
+      "सवाई प्रताप सिंह",
+      "सवाई जगत सिंह",
+      "सवाई जय सिंह तृतीय",
+      "सवाई राम सिंह द्वितीय"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: आमेर/जयपुर के शासक सवाई जगत सिंह द्वितीय ने 15 अप्रैल 1818 को अंग्रेजों से संधि की थी।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "राजस्थान में 1857 के विद्रोह की प्रथम शुरुआत 28 मई 1857 को किस छावनी से हुई थी?",
+    "opts": [
+      "नीमच",
+      "नसीराबाद",
+      "एरिनपुरा",
+      "देवली"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: राजस्थान में 1857 की क्रांति सर्वप्रथम 28 मई 1857 को नसीराबाद (अजमेर) छावनी से प्रारंभ हुई।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t1",
+    "q": "महाराणा प्रताप द्वारा बसाई गई राजधानी 'चावंड' किस वर्ष तक मेवाड़ की राजधानी बनी रही?",
+    "opts": [
+      "1597",
+      "1605",
+      "1615",
+      "1620"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Lab Assistant PYQ: 1585 से 1615 ई. (मुगल-मेवाड़ संधि) तक चावंड मेवाड़ की राजधानी रही।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "मेवाड़ प्रजामंडल के मुख्य संस्थापक एवं प्रमुख नेता कौन थे?",
+    "opts": [
+      "जयनारायण व्यास",
+      "माणिक्यलाल वर्मा",
+      "हीरालाल शास्त्री",
+      "जमनालाल बजाज"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: 24 अप्रैल 1938 को मेवाड़ प्रजामंडल की स्थापना माणिक्यलाल वर्मा के नेतृत्व में हुई (प्रथम अध्यक्ष बलवंत सिंह मेहता थे)।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "स्वामी दयानंद सरस्वती द्वारा 'वैदिक यंत्रालय' की स्थापना कहाँ की गई थी?",
+    "opts": [
+      "उदयपुर",
+      "जोधपुर",
+      "अजमेर",
+      "जयपुर"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Lab Assistant PYQ: वैदिक यंत्रालय की स्थापना 1880 में बनारस/अजमेर (1883 के बाद अजमेर में संचालित) में हुई तथा परोपकारिणी सभा 1883 में उदयपुर में बनी।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "वागड़ क्षेत्र में 'सेवा संघ संस्था' तथा डूँगरपुर प्रजामंडल से जुड़े प्रसिद्ध स्वतंत्रता सेनानी कौन थे?",
+    "opts": [
+      "भोगीलाल पंड्या",
+      "गोकुलभाई भट्ट",
+      "विजय सिंह पथिक",
+      "मास्टर आदित्येंद्र"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Lab Assistant PYQ: 'वागड़ के गांधी' भोगीलाल पंड्या ने वागड़ सेवा मंदिर / सेवा संघ तथा डूँगरपुर प्रजामंडल की स्थापना में प्रमुख भूमिका निभाई।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "वर्ष 1938 में शाहपुरा प्रजामंडल की स्थापना किसके द्वारा की गई थी?",
+    "opts": [
+      "रमेश चंद्र ओझा व लादूराम व्यास",
+      "भूपेंद्रनाथ त्रिवेदी",
+      "त्रिलोकचंद माथुर",
+      "कांतिलाल"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Lab Assistant PYQ: 1938 में माणिक्यलाल वर्मा की प्रेरणा से रमेश चंद्र ओझा और लादूराम व्यास ने शाहपुरा प्रजामंडल की स्थापना की।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "बीकानेर प्रजामंडल के किस प्रमुख कार्यकर्ता की मृत्यु 1 जुलाई 1946 को रायसिंहनगर में पुलिस गोलीबारी में हुई थी?",
+    "opts": [
+      "सागरमल गोपा",
+      "बीरबल सिंह",
+      "बालमुकुंद बिस्सा",
+      "नानकजी भील"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: बीकानेर प्रजामंडल के रायसिंहनगर जुलूस में 1 जुलाई 1946 को बीरबल सिंह शहीद हुए थे।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t3",
+    "q": "शेखावाटी किसान आंदोलन के किस नेता को 'सरदार' की उपाधि से जाना जाता था?",
+    "opts": [
+      "हरलाल सिंह खर्रा",
+      "रामकरण आसोपा",
+      "नेतराम सिंह",
+      "पृथ्वी सिंह गोठड़ा"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Lab Assistant PYQ: झुंझुनूं-सीकर के प्रमुख किसान नेता हरलाल सिंह को 'सरदार' की उपाधि प्राप्त थी।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t1",
+    "q": "जयपुर के किस शासक के दरबार में 22 विद्वानों की मंडली 'गंधर्व बाईसी' निवास करती थी?",
+    "opts": [
+      "सवाई जय सिंह",
+      "सवाई प्रताप सिंह",
+      "सवाई ईश्वरी सिंह",
+      "सवाई माधो सिंह"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: हवामहल के निर्माता सवाई प्रताप सिंह ('ब्रजनिधि') के दरबार में गंधर्व बाईसी नामक 22 विद्वानों का समूह था।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "1936 में स्थापित धौलपुर प्रजामंडल के संस्थापकों में निम्नलिखित में से कौन शामिल नहीं थे?",
+    "opts": [
+      "ज्वालाप्रसाद जिज्ञासु",
+      "कृष्णदत्त पालीवाल",
+      "जौहरीलाल इंदु",
+      "जयनारायण व्यास"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Lab Assistant PYQ: धौलपुर प्रजामंडल की स्थापना 1936 में कृष्णदत्त पालीवाल, ज्वालाप्रसाद जिज्ञासु व जौहरीलाल इंदु ने की; जयनारायण व्यास मारवाड़ से संबंधित थे।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t1",
+    "q": "मेवाड़ और मालवा के मध्य दीर्घकालीन संघर्ष किस मेवाड़ शासक के काल में प्रारंभ हुआ था?",
+    "opts": [
+      "राणा लाखा",
+      "राणा क्षेत्र सिंह",
+      "राणा मोकल",
+      "राणा कुंभा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: राणा क्षेत्र सिंह (खेता) ने मालवा के दिलावर खाँ को पराजित किया, जिससे मेवाड़-मालवा संघर्ष प्रारंभ हुआ।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "बस्सी (चित्तौड़गढ़) किस प्रसिद्ध लकड़ी की हस्तकला के लिए जाना जाता है?",
+    "opts": [
+      "कावड़ कला",
+      "थेवा कला",
+      "ब्लू पॉटरी",
+      "कोफ्तगीरी"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: चित्तौड़गढ़ जिले का बस्सी गाँव काष्ठ कला एवं 'कावड़' निर्माण के लिए प्रसिद्ध है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t8",
+    "q": "'अचलदास खींची री वचनिका' नामक ऐतिहासिक कृति की रचना किसने की थी?",
+    "opts": [
+      "सूर्यमल्ल मिश्रण",
+      "शिवदास गादण",
+      "पद्मनाभ",
+      "मुहणोत नैणसी"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'अचलदास खींची री वचनिका' की रचना चारण कवि शिवदास गादण ने की थी।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "राजस्थान का पारंपरिक लोक वाद्य यंत्र 'रवाज' किस श्रेणी के अंतर्गत आता है?",
+    "opts": [
+      "तत् वाद्य",
+      "सुषिर वाद्य",
+      "अवनद्ध वाद्य",
+      "घन वाद्य"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: रवाज तारों से बजने वाला तत् वाद्य यंत्र है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t8",
+    "q": "राजस्थान की बोलियों को उनके प्रमुख जिलों से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">बोली</th><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">जिला</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) मेवाती</td><td class=\"border border-slate-300 px-2 py-1\">(i) अलवर</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) पंजाबी</td><td class=\"border border-slate-300 px-2 py-1\">(ii) हनुमानगढ़</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) मालवी</td><td class=\"border border-slate-300 px-2 py-1\">(iii) कोटा</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(d) मेवाड़ी</td><td class=\"border border-slate-300 px-2 py-1\">(iv) भीलवाड़ा</td></tr></tbody></table>",
+    "opts": [
+      "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: मेवाती-अलवर, पंजाबी-हनुमानगढ़, मालवी-कोटा/झालावाड़, मेवाड़ी-भीलवाड़ा/उदयपुर।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "वर्ष 1910 में 'वीर भारत सभा' की स्थापना किसके द्वारा की गई थी?",
+    "opts": [
+      "केसरी सिंह बारहठ व गोपाल सिंह खरवा",
+      "अर्जुन लाल सेठी",
+      "सागरमल गोपा",
+      "माणिक्यलाल वर्मा"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 1910 में कोटा में केसरी सिंह बारहठ एवं गोपाल सिंह खरवा ने क्रांतिकारी संगठन 'वीर भारत सभा' की स्थापना की थी।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t4",
+    "q": "राजस्थान की प्रमुख लोक देवियों को उनके मुख्य मंदिर स्थानों से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">लोक देवी</th><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">मंदिर स्थान</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) तनोट माता</td><td class=\"border border-slate-300 px-2 py-1\">(i) जैसलमेर</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) आई माता</td><td class=\"border border-slate-300 px-2 py-1\">(ii) बिलाड़ा</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) कुशाल माता</td><td class=\"border border-slate-300 px-2 py-1\">(iii) बदनोर</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(d) सच्चियाय माता</td><td class=\"border border-slate-300 px-2 py-1\">(iv) ओसियाँ</td></tr></tbody></table>",
+    "opts": [
+      "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+      "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: तनोट माता-जैसलमेर, आई माता-बिलाड़ा (जोधपुर), कुशाल माता-बदनोर (भीलवाड़ा/ब्यावर), सच्चियाय माता-ओसियाँ।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t5",
+    "q": "जयपुर के प्रसिद्ध 'हवामहल' का निर्माण वर्ष 1799 में किस शासक ने करवाया था?",
+    "opts": [
+      "सवाई जय सिंह",
+      "सवाई प्रताप सिंह",
+      "सवाई राम सिंह",
+      "सवाई मान सिंह"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: हवामहल का निर्माण 1799 में सवाई प्रताप सिंह ने करवाया (वास्तुकार लालचंद उस्ता थे)।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t3",
+    "q": "राजस्थान एकीकरण के द्वितीय चरण (पूर्व राजस्थान संघ, 25 मार्च 1948) की राजधानी किसे बनाया गया था?",
+    "opts": [
+      "उदयपुर",
+      "कोटा",
+      "अलवर",
+      "जयपुर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: दूसरे चरण 'पूर्व राजस्थान संघ' की राजधानी कोटा और राजप्रमुख महाराव भीम सिंह थे।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "राजस्थान की पहली सूती वस्त्र मिल 'द कृष्णा मिल्स लिमिटेड' की स्थापना 1889 में कहाँ की गई थी?",
+    "opts": [
+      "भीलवाड़ा",
+      "ब्यावर",
+      "पाली",
+      "किशनगढ़"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan Police Constable PYQ: सेठ दामोदर दास राठी द्वारा 1889 में ब्यावर में 'द कृष्णा मिल्स' की स्थापना की गई।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Raj Police Constable)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "ग्रैमी पुरस्कार विजेता पं. विश्व मोहन भट्ट किस वाद्य यंत्र के आविष्कार और वादन के लिए विश्वप्रसिद्ध हैं?",
+    "opts": [
+      "संतूर",
+      "मोहन वीणा",
+      "सरोद",
+      "शहनाई"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan Police Constable PYQ: जयपुर के पं. विश्व मोहन भट्ट 'मोहन वीणा' वादन के लिए प्रसिद्ध हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Raj Police Constable)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "ऐल्किल नाइट्राइट का उत्प्रेरकीय हाइड्रोजनीकरण करने पर मुख्य उत्पाद के रूप में क्या प्राप्त होता है?",
+    "opts": [
+      "ऐमीन",
+      "ऐल्कोहॉल",
+      "कार्बोक्सिलिक अम्ल",
+      "ईथर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: ऐल्किल नाइट्राइट (R-O-N=O) के अपचयन/हाइड्रोजनीकरण से ऐल्कोहॉल (R-OH) प्राप्त होता है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "हैजा रोग उत्पन्न करने वाला 'विब्रियो' (Vibrio) जीवाणु किस आकार का होता है?",
+    "opts": [
+      "गोलाकार",
+      "छड़ाकार",
+      "कॉमा के आकार का",
+      "सर्पिलाकार"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Group D PYQ: विब्रियो कोलेरी कॉमा (comma) के आकार का जीवाणु होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "बिच्छू या नेटल के डंक में निम्नलिखित में से कौन-सा अम्ल पाया जाता है?",
+    "opts": [
+      "एसिटिक अम्ल",
+      "टार्टरिक अम्ल",
+      "मेथेनॉइक अम्ल",
+      "ऑक्सैलिक अम्ल"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Group D PYQ: बिच्छू व नेटल के डंक तथा चींटी के डंक में मेथेनॉइक अम्ल (फॉर्मिक अम्ल) होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "बुलेट-प्रूफ जैकेट तथा हेलमेट बनाने में प्रयुक्त 'केवलर' (Kevlar) किस प्रकार का बहुलक है?",
+    "opts": [
+      "पॉलीएस्टर",
+      "पॉलीऐमाइड",
+      "पॉलीथीन",
+      "पॉलीविनाइल क्लोराइड"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: केवलर एक उच्च मजबूती वाला ऐरोमैटिक पॉलीऐमाइड (ऐरामिड) रेशा है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "निम्नलिखित में से कौन-सा एक एंटीऑक्सीडेंट (प्रति-ऑक्सीकारक) नहीं है?",
+    "opts": [
+      "विटामिन C",
+      "विटामिन E",
+      "बीटा-कैरोटीन",
+      "कॉलेकैल्सिफेरॉल"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Group D PYQ: कॉलेकैल्सिफेरॉल (विटामिन D3) मुख्यतः कैल्शियम अवशोषण में सहायक है, एंटीऑक्सीडेंट नहीं।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "अमोनिया (NH₃) का क्वथनांक फॉस्फीन (PH₃) से काफी अधिक होने का मुख्य कारण क्या है?",
+    "opts": [
+      "NH₃ का अणुभार अधिक होना",
+      "NH₃ में हाइड्रोजन बंध बनना",
+      "NH₃ में आयनिक बंध होना",
+      "PH₃ का अधिक ध्रुवीय होना"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D / Driver PYQ: नाइट्रोजन की उच्च विद्युतऋणता के कारण NH₃ अणुओं के मध्य अंतरा-आण्विक हाइड्रोजन बंध बनते हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "संक्रमण तत्व (Transition Elements) अच्छे उत्प्रेरक के रूप में कार्य करते हैं, क्योंकि इनमें:",
+    "opts": [
+      "निम्न गलनांक होता है",
+      "परिवर्तनशील ऑक्सीकरण अवस्था व रिक्त d-कक्षक होते हैं",
+      "अधिक परमाणु त्रिज्या होती है",
+      "पूर्ण भरे हुए d-कक्षक होते हैं"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: परिवर्तनशील संयोजकता/ऑक्सीकरण अवस्था और बड़े पृष्ठ क्षेत्रफल के कारण संक्रमण धातुएँ श्रेष्ठ उत्प्रेरक होती हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "कटे हुए सेब को हवा में खुला छोड़ने पर उसका भूरा पड़ जाना किस प्रकार का परिवर्तन है?",
+    "opts": [
+      "भौतिक परिवर्तन",
+      "रासायनिक परिवर्तन",
+      "ऊर्ध्वपातन",
+      "वाष्पन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Group D PYQ: सेब में उपस्थित एंजाइम व आयरन के वायु की ऑक्सीजन से अभिक्रिया (ऑक्सीकरण) के कारण भूरा रंग बनता है, जो रासायनिक परिवर्तन है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "एक उत्तल लेंस वस्तु की दो स्थितियों u = 24 सेमी तथा u = 16 सेमी पर समान आवर्धन का प्रतिबिंब बनाता है। लेंस की फोकस दूरी क्या होगी?",
+    "opts": [
+      "10 सेमी",
+      "16 सेमी",
+      "20 सेमी",
+      "24 सेमी"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Group D PYQ: समान आवर्धन (एक वास्तविक व एक आभासी प्रतिबिंब) के लिए f = (u₁ + u₂)/2 = (24 + 16)/2 = 20 सेमी।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "आनुवंशिकी का जनक (Father of Genetics) किसे कहा जाता है?",
+    "opts": [
+      "चार्ल्स डार्विन",
+      "ग्रेगर जॉन मेंडल",
+      "ह्यूगो डी व्रीस",
+      "टी.एच. मॉर्गन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: मटर के पौधे पर संकरण प्रयोगों के कारण ग्रेगर जॉन मेंडल को आनुवंशिकी का जनक कहा जाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "यदि आप समतल दर्पण के सामने खड़े होकर अपने बाएँ हाथ से दायाँ कान छुएँ, तो दर्पण में प्रतिबिंब कैसा दिखाई देगा?",
+    "opts": [
+      "बाएँ हाथ से दायाँ कान छूता हुआ",
+      "दाएँ हाथ से बायाँ कान छूता हुआ",
+      "दाएँ हाथ से दायाँ कान छूता हुआ",
+      "बाएँ हाथ से बायाँ कान छूता हुआ"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: समतल दर्पण में पार्श्व व्युत्क्रमण (Lateral Inversion) के कारण बायाँ भाग दायाँ और दायाँ भाग बायाँ दिखाई देता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "सफेदा (White Lead) का रासायनिक सूत्र क्या होता है?",
+    "opts": [
+      "PbCO₃",
+      "Pb(OH)₂·2PbCO₃",
+      "PbSO₄",
+      "Pb₃O₄"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: क्षारीय लेड कार्बोनेट Pb(OH)₂·2PbCO₃ को सफेदा (White Lead) कहा जाता है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "प्रकाश के परावर्तन के नियम किन सतहों के लिए सत्य होते हैं?",
+    "opts": [
+      "केवल समतल दर्पण के लिए",
+      "केवल अवतल दर्पण के लिए",
+      "केवल उत्तल दर्पण के लिए",
+      "सभी परावर्तक सतहों के लिए"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB LDC PYQ: परावर्तन के नियम (∠i = ∠r) नियमित व अनियमित सभी प्रकार की परावर्तक सतहों पर लागू होते हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "मानव शरीर में 'एनीमिया' (रक्ताल्पता) रोग किस खनिज तत्व की कमी से होता है?",
+    "opts": [
+      "कैल्शियम",
+      "आयोडीन",
+      "आयरन",
+      "सोडियम"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB LDC PYQ: आयरन (लौह तत्व) की कमी से हीमोग्लोबिन कम बनता है, जिससे एनीमिया रोग होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "एक उत्क्रमणीय रासायनिक अभिक्रिया में उत्प्रेरक किस प्रकार कार्य करता है?",
+    "opts": [
+      "केवल अग्र अभिक्रिया की दर बढ़ाता है",
+      "केवल पश्च अभिक्रिया की दर बढ़ाता है",
+      "अग्र और पश्च दोनों अभिक्रियाओं की दर को समान रूप से बढ़ाता है",
+      "साम्य स्थिरांक का मान बदल देता है"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB LDC PYQ: उत्प्रेरक सक्रियण ऊर्जा घटाकर अग्र एवं पश्च दोनों अभिक्रियाओं की दर को समान रूप से प्रभावित करता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "निम्नलिखित में से कौन-सी अभिक्रिया रेडॉक्स (ऑक्सीकरण-अपचयन) अभिक्रिया नहीं है?",
+    "opts": [
+      "2Mg + O₂ → 2MgO",
+      "Zn + CuSO₄ → ZnSO₄ + Cu",
+      "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+      "2H₂ + O₂ → 2H₂O"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB LDC PYQ: BaCl₂ + Na₂SO₄ एक द्विविस्थापन/अवक्षेपण अभिक्रिया है जिसमें ऑक्सीकरण संख्या में कोई परिवर्तन नहीं होता।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "प्रशीतकों (Refrigerators) तथा एयर कंडीशनर में प्रयुक्त कौन-सा रसायन ओजोन परत के क्षरण के लिए उत्तरदायी माना जाता है?",
+    "opts": [
+      "फ्रीऑन",
+      "नाइट्रोजन",
+      "आर्गन",
+      "मीथेन"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB LDC PYQ: फ्रीऑन (CFC - क्लोरोफ्लोरोकार्बन) समताप मंडल में ओजोन परत को नुकसान पहुँचाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "शुष्क बुझे हुए चूने Ca(OH)₂ पर क्लोरीन गैस (Cl₂) की अभिक्रिया से क्या प्राप्त होता है?",
+    "opts": [
+      "बेकिंग सोडा",
+      "विरंजक चूर्ण",
+      "धावन सोडा",
+      "जिप्सम"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: Ca(OH)₂ + Cl₂ → CaOCl₂ (विरंजक चूर्ण / ब्लीचिंग पाउडर) + H₂O।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "मानव में संतान का लिंग निर्धारण किन गुणसूत्रों के संयोजन से होता है?",
+    "opts": [
+      "माता के XX और पिता के XX",
+      "माता के XX और पिता के XY",
+      "माता के XY और पिता के XX",
+      "केवल ऑटोसोम द्वारा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: माता से केवल X तथा पिता से X या Y गुणसूत्र मिलने पर संतान (XX पुत्री / XY पुत्र) का लिंग निर्धारित होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "आँख के किस दोष में दूर की वस्तुएँ तो स्पष्ट दिखती हैं, परंतु पास की वस्तुएँ धुँधली दिखाई देती हैं तथा इसे किस लेंस से सुधारा जाता है?",
+    "opts": [
+      "निकट दृष्टि दोष — अवतल लेंस",
+      "दूर दृष्टि दोष — उत्तल लेंस",
+      "निकट दृष्टि दोष — उत्तल लेंस",
+      "दूर दृष्टि दोष — अवतल लेंस"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Driver PYQ: दूर दृष्टि दोष (Hyperopia) में प्रतिबिंब रेटिना के पीछे बनता है, जिसे अभिसारी उत्तल लेंस से ठीक किया जाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Driver)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "कार्बन का 'फुलरीन' (C₆₀) अपररूप किस वर्ष तथा किस वैज्ञानिक के समूह द्वारा खोजा गया था?",
+    "opts": [
+      "1985, आर.ई. स्मैली व साथी",
+      "1995, राइस विश्वविद्यालय",
+      "1972, जे.जे. थॉमसन",
+      "1950, मैरी क्यूरी"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Driver PYQ: फुलरीन की खोज 1985 में एच. क्रोटो, आर. कर्ल और आर.ई. स्मैली ने की थी, जिसके लिए 1996 में नोबेल पुरस्कार मिला।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Driver)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "OCR का पूरा नाम क्या है, जिसका उपयोग मुद्रित या हस्तलिखित पाठ को डिजिटल रूप में बदलने हेतु किया जाता है?",
+    "opts": [
+      "Optical Code Reader",
+      "Optical Character Recognition",
+      "Online Character Reader",
+      "Optical Computer Recognition"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: OCR (Optical Character Recognition) स्कैन किए गए दस्तावेज़ों के अक्षरों को संपादन योग्य टेक्स्ट में बदलता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "निम्नलिखित में से कौन-सा एक व्यक्तिगत डिजिटल सहायक (PDA) का उदाहरण है?",
+    "opts": [
+      "मेनफ्रेम कंप्यूटर",
+      "पामटॉप / हैंडहेल्ड कंप्यूटर",
+      "सुपर कंप्यूटर",
+      "वर्कस्टेशन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: PDA (Personal Digital Assistant) एक छोटा हैंडहेल्ड/पामटॉप कंप्यूटिंग उपकरण होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "CD-RW (Compact Disc Rewritable) की मुख्य विशेषता क्या है?",
+    "opts": [
+      "केवल एक बार डेटा लिखा जा सकता है",
+      "डेटा को बार-बार मिटाकर पुनः लिखा जा सकता है",
+      "यह चुंबकीय टेप पर आधारित है",
+      "यह एक वोलाटाइल मेमोरी है"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: CD-RW एक ऑप्टिकल डिस्क है जिस पर डेटा को कई बार मिटाकर नया डेटा लिखा जा सकता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS Excel में किस फ़ंक्शन का उपयोग किसी तालिका के पहले कॉलम में मान खोजकर उसी पंक्ति से संबंधित मान प्राप्त करने के लिए किया जाता है?",
+    "opts": [
+      "HLOOKUP",
+      "VLOOKUP",
+      "SUMIF",
+      "COUNTIF"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: VLOOKUP (Vertical Lookup) वर्टिकल कॉलम में मान खोजकर डेटा रिटर्न करता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "कंप्यूटर मेमोरी पदानुक्रम में प्रोसेसर के सबसे निकट स्थित सबसे तीव्र कैश मेमोरी कौन-सी होती है?",
+    "opts": [
+      "L3 कैश",
+      "L2 कैश",
+      "L1 कैश",
+      "वर्चुअल मेमोरी"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: L1 (Level 1) कैश सीधे CPU कोर के भीतर स्थित होती है और सबसे तेज होती है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "Windows में किसी एक के बाद एक असंगत (Non-adjacent) फाइलों को चुनने के लिए किस कुंजी के साथ क्लिक किया जाता है?",
+    "opts": [
+      "Shift + Click",
+      "Ctrl + Click",
+      "Alt + Click",
+      "Tab + Click"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: अलग-अलग (non-contiguous) फाइलों को चुनने के लिए Ctrl कुंजी दबाकर क्लिक किया जाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t2",
+    "q": "Windows ऑपरेटिंग सिस्टम में हार्ड डिस्क के विभाजन (Partition) बनाने, हटाने या फॉर्मेट करने के लिए किस टूल का उपयोग किया जाता है?",
+    "opts": [
+      "Device Manager",
+      "Disk Management",
+      "Task Manager",
+      "Registry Editor"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: Disk Management यूटिलिटी का उपयोग ड्राइव व पार्टीशन प्रबंधित करने हेतु होता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "CPU के बिना सीधे मेमोरी और I/O उपकरणों के मध्य डेटा स्थानांतरण किसके द्वारा किया जाता है?",
+    "opts": [
+      "ALU",
+      "DMA Controller",
+      "Program Counter",
+      "Assembler"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: DMA (Direct Memory Access) कंट्रोलर CPU के हस्तक्षेप के बिना तेज डेटा ट्रांसफर करता है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS Excel में किसी शर्त के आधार पर संख्याओं का औसत निकालने के लिए किस फ़ंक्शन का प्रयोग होता है?",
+    "opts": [
+      "AVERAGEA",
+      "AVERAGEIF",
+      "COUNTIF",
+      "SUMIF"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: AVERAGEIF फ़ंक्शन किसी निर्दिष्ट मानदंड (Criteria) को पूरा करने वाली कोशिकाओं का औसत निकालता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS PowerPoint में एक स्लाइड से दूसरी स्लाइड पर जाते समय दिखाई देने वाले गतिशील प्रभाव को क्या कहते हैं?",
+    "opts": [
+      "Slide Animation",
+      "Slide Transition",
+      "Slide Master",
+      "Slide Layout"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari / Grade 4 PYQ: दो स्लाइडों के बीच बदलने पर जो विजुअल इफेक्ट आता है उसे Slide Transition कहते हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS Excel में दो टेक्स्ट स्ट्रिंग्स को आपस में जोड़ने (Concatenate) के लिए किस ऑपरेटर का उपयोग किया जा सकता है?",
+    "opts": [
+      "+",
+      "&",
+      "*",
+      "#"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: MS Excel में एम्परसैंड (&) ऑपरेटर से दो या अधिक टेक्स्ट मान जोड़े जाते हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS Word में पैराग्राफ फॉर्मेटिंग के अंतर्गत निम्नलिखित में से कौन-सा एक वैध एलाइनमेंट (Alignment) नहीं है?",
+    "opts": [
+      "Left",
+      "Center",
+      "Justify",
+      "Precise"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Patwari / Grade 4 PYQ: MS Word में चार पैराग्राफ एलाइनमेंट (Left, Right, Center, Justify) होते हैं; 'Precise' कोई एलाइनमेंट नहीं है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS Excel में कॉलम A और पंक्ति 10 के प्रतिच्छेदन पर स्थित सेल का सही पता (Cell Reference) क्या होगा?",
+    "opts": [
+      "10A",
+      "A10",
+      "A:10",
+      "10-A"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: Excel में सेल एड्रेस पहले कॉलम अक्षर और फिर पंक्ति संख्या से लिखा जाता है, जैसे A10।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS Word में मेल मर्ज (Mail Merge) प्रक्रिया के लिए निम्नलिखित में से कौन-सा एक मान्य डेटा स्रोत (Data Source) नहीं हो सकता?",
+    "opts": [
+      "MS Excel वर्कशीट",
+      "MS Access डेटाबेस",
+      "MS PowerPoint प्रेजेंटेशन",
+      "Outlook संपर्क सूची"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Patwari PYQ: मेल मर्ज के लिए Excel, Access, Word टेबल या CSV का उपयोग होता है, PowerPoint स्लाइड डेटा स्रोत नहीं होती।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "ई-मेल प्रोटोकॉल IMAP के लिए सामान्यतः किन पोर्ट संख्याओं का उपयोग किया जाता है?",
+    "opts": [
+      "25 और 587",
+      "110 और 995",
+      "143 और 993",
+      "80 और 443"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Patwari / Grade 4 PYQ: IMAP अनएन्क्रिप्टेड के लिए पोर्ट 143 तथा सुरक्षित IMAPS (SSL/TLS) के लिए पोर्ट 993 का उपयोग करता है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS Excel में चयनित पंक्तियों को स्थायी रूप से हटाने के लिए सही मेनू क्रम क्या है?",
+    "opts": [
+      "Home > Delete > Delete Sheet Rows",
+      "Insert > Delete > Delete Rows",
+      "View > Remove > Delete Rows",
+      "Data > Clear > Remove Rows"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Patwari PYQ: Home टैब के Cells समूह में Delete > Delete Sheet Rows विकल्प से पंक्तियाँ हटाई जाती हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "OSI मॉडल की किस लेयर पर नेटवर्किंग उपकरण 'हब' (Hub) कार्य करता है?",
+    "opts": [
+      "डेटा लिंक लेयर",
+      "फिजिकल लेयर",
+      "नेटवर्क लेयर",
+      "ट्रांसपोर्ट लेयर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: हब एक नॉन-इंटेलिजेंट उपकरण है जो OSI की फिजिकल लेयर (Layer 1) पर कार्य करता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "आधुनिक MS Excel संस्करणों में डिफ़ॉल्ट फ़ॉन्ट नाम क्या होता है?",
+    "opts": [
+      "Times New Roman",
+      "Arial",
+      "Calibri",
+      "Verdana"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB VDO PYQ: MS Excel (2007 से 2019 आदि) में डिफ़ॉल्ट फ़ॉन्ट Calibri (11 pt) होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "विश्व का पहला वेब ब्राउज़र (WorldWideWeb / Nexus) किसके द्वारा विकसित किया गया था?",
+    "opts": [
+      "मार्क एंड्रीसन",
+      "टिम बर्नर्स-ली",
+      "लैरी पेज",
+      "जेरी यांग"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: 1990 में टिम बर्नर्स-ली ने पहला वेब ब्राउज़र 'WorldWideWeb' (बाद में Nexus) विकसित किया।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "ई-मेल भेजने (Send) के लिए मुख्यतः किस इंटरनेट प्रोटोकॉल का उपयोग किया जाता है?",
+    "opts": [
+      "POP3",
+      "SMTP",
+      "FTP",
+      "SNMP"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: SMTP (Simple Mail Transfer Protocol) का उपयोग ई-मेल भेजने व सर्वरों के बीच रूट करने हेतु किया जाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t2",
+    "q": "निम्नलिखित में से कौन-सी वैज्ञानिक और गणितीय गणनाओं हेतु विकसित प्रथम उच्च-स्तरीय प्रोग्रामिंग भाषा है?",
+    "opts": [
+      "COBOL",
+      "FORTRAN",
+      "Python",
+      "HTML"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: FORTRAN (Formula Translation) को IBM द्वारा 1957 में वैज्ञानिक व गणितीय कार्यों हेतु विकसित किया गया था।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "निम्नलिखित में से कौन-सा एक नॉन-इम्पैक्ट (Non-impact) प्रिंटर का उदाहरण है?",
+    "opts": [
+      "डॉट मैट्रिक्स प्रिंटर",
+      "डेज़ी व्हील प्रिंटर",
+      "इंकजेट प्रिंटर",
+      "लाइन प्रिंटर"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB VDO PYQ: इंकजेट और लेज़र प्रिंटर नॉन-इम्पैक्ट प्रिंटर हैं क्योंकि इनमें कागज और प्रिंट हेड का भौतिक टकराव नहीं होता।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "ऐसा मैलवेयर जो स्वयं को वैध और उपयोगी सॉफ्टवेयर के रूप में प्रस्तुत कर उपयोगकर्ता को धोखे से इंस्टॉल करने के लिए प्रेरित करता है, क्या कहलाता है?",
+    "opts": [
+      "वॉर्म",
+      "ट्रोजन हॉर्स",
+      "रूटकिट",
+      "कुकी"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: ट्रोजन हॉर्स वैध प्रोग्राम का रूप धारण कर सिस्टम में प्रवेश करता है, लेकिन यह स्वयं की प्रतिलिपि नहीं बनाता।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "डिजिटल सिग्नल को एनालॉग सिग्नल में तथा एनालॉग को डिजिटल में बदलने वाले उपकरण को क्या कहते हैं?",
+    "opts": [
+      "राउटर",
+      "स्विच",
+      "मॉडेम",
+      "रिपीटर"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB VDO PYQ: मॉडेम (Modulator-Demodulator) टेलीफोन/केबल लाइन के माध्यम से सिग्नल रूपांतरण करता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "सुपरकंप्यूटिंग का जनक (Father of Supercomputing) किसे माना जाता है?",
+    "opts": [
+      "चार्ल्स बैबेज",
+      "सीमोर क्रे",
+      "एलन ट्यूरिंग",
+      "जॉन वॉन न्यूमैन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: सीमोर क्रे (Seymour Cray) को CDC 6600 और Cray-1 जैसे सुपरकंप्यूटर बनाने हेतु सुपरकंप्यूटिंग का जनक कहा जाता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "1971 में ARPANET पर देखा गया विश्व का पहला कंप्यूटर वायरस कौन-सा था?",
+    "opts": [
+      "ILOVEYOU",
+      "क्रीपर",
+      "मायडूम",
+      "स्टक्सनेट"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: बॉब थॉमस द्वारा निर्मित 'क्रीपर' (Creeper) पहला प्रायोगिक कंप्यूटर वायरस/वॉर्म था।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "डिजिटल लॉजिक में किन दो लॉजिक गेट्स को 'यूनिवर्सल गेट्स' (Universal Gates) कहा जाता है?",
+    "opts": [
+      "AND व OR",
+      "NAND व NOR",
+      "XOR व XNOR",
+      "NOT व AND"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: NAND और NOR को यूनिवर्सल गेट कहा जाता है क्योंकि इनसे अन्य सभी लॉजिक गेट बनाए जा सकते हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "भारत में विकसित स्वदेशी वेब ब्राउज़र कौन-सा है?",
+    "opts": [
+      "सफारी",
+      "एपिक",
+      "मोज़िला फ़ायरफ़ॉक्स",
+      "ओपेरा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: 'एपिक' (Epic) हिडन रिफ्लेक्स द्वारा विकसित भारत का स्वदेशी वेब ब्राउज़र है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "एक समय में एक बिट डेटा संचारित करने वाले पारंपरिक COM पोर्ट को किस नाम से जाना जाता है?",
+    "opts": [
+      "पैरेलल पोर्ट",
+      "सीरियल पोर्ट",
+      "USB पोर्ट",
+      "HDMI पोर्ट"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: सीरियल (COM) पोर्ट डेटा को क्रमिक रूप से एक समय में एक बिट संचारित करता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "भारत में सर्वप्रथम आम जनता के लिए इंटरनेट सेवा (15 अगस्त 1995) किस कंपनी द्वारा शुरू की गई थी?",
+    "opts": [
+      "BSNL",
+      "VSNL",
+      "MTNL",
+      "AIRTEL"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: 15 अगस्त 1995 को विदेश संचार निगम लिमिटेड (VSNL) ने भारत में सार्वजनिक इंटरनेट सेवा प्रारंभ की।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t2",
+    "q": "40 छात्रों और एक शिक्षक की कक्षा की औसत आयु 18 वर्ष है। यदि शिक्षक को हटा दिया जाए, तो औसत आयु 0.5 वर्ष कम हो जाती है। शिक्षक की आयु क्या है?",
+    "opts": [
+      "41 वर्ष",
+      "38 वर्ष",
+      "39 वर्ष",
+      "40 वर्ष"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari / Group D PYQ: 41 व्यक्तियों का कुल योग = 41×18 = 738; 40 छात्रों का योग = 40×17.5 = 700; शिक्षक की आयु = 738 - 700 = 38 वर्ष।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t4",
+    "q": "यदि ₹3550 को X, Y और Z में इस प्रकार बाँटा जाए कि 3X = 5Y = 7Z हो, तो X का हिस्सा कितना होगा?",
+    "opts": [
+      "₹1550",
+      "₹1750",
+      "₹1050",
+      "₹750"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: X:Y:Z = 1/3 : 1/5 : 1/7 = 35:21:15। कुल 71 इकाई = 3550 => 1 इकाई = 50 => X = 35×50 = ₹1750।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t1",
+    "q": "दो अंकों की एक संख्या के अंकों का गुणनफल 12 है। यदि संख्या में 36 जोड़ दिया जाए, तो अंकों के स्थान आपस में बदल जाते हैं। वह संख्या क्या है?",
+    "opts": [
+      "62",
+      "26",
+      "34",
+      "43"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: 2×6 = 12 और 26 + 36 = 62 (अंक पलट जाते हैं), अतः अभीष्ट संख्या 26 है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t4",
+    "q": "A और B की वर्तमान आयु का अनुपात 4:5 है। 5 वर्ष बाद उनकी आयु का अनुपात 5:6 हो जाता है। A की वर्तमान आयु कितनी है?",
+    "opts": [
+      "16 वर्ष",
+      "20 वर्ष",
+      "24 वर्ष",
+      "25 वर्ष"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: अनुपात अंतर 1 इकाई = 5 वर्ष => A की वर्तमान आयु = 4×5 = 20 वर्ष।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t4",
+    "q": "30% और 50% सांद्रता वाले दो अम्ल घोलों को किस अनुपात में मिलाया जाए कि 35% सांद्रता वाला घोल प्राप्त हो?",
+    "opts": [
+      "1:3",
+      "3:1",
+      "2:3",
+      "3:2"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: मिश्रण नियम से (50-35) : (35-30) = 15 : 5 = 3 : 1।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t5",
+    "q": "120 मीटर और 180 मीटर लंबी दो रेलगाड़ियाँ विपरीत दिशाओं में क्रमशः 50 किमी/घंटा और 40 किमी/घंटा की चाल से चल रही हैं। वे एक-दूसरे को कितने समय में पार करेंगी?",
+    "opts": [
+      "10 सेकंड",
+      "12 सेकंड",
+      "15 सेकंड",
+      "18 सेकंड"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: कुल दूरी = 300 मी; सापेक्ष चाल = 90 किमी/घंटा = 25 मी/से; समय = 300/25 = 12 सेकंड।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t5",
+    "q": "900 किमी की यात्रा में एक तेज ट्रेन धीमी ट्रेन से 3 घंटे कम समय लेती है। यदि धीमी ट्रेन की चाल तेज ट्रेन से 10 किमी/घंटा कम है, तो तेज ट्रेन की चाल क्या है?",
+    "opts": [
+      "50 किमी/घंटा",
+      "60 किमी/घंटा",
+      "70 किमी/घंटा",
+      "45 किमी/घंटा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: 900/50 - 900/60 = 18 - 15 = 3 घंटे, अतः तेज ट्रेन की चाल 60 किमी/घंटा है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t3",
+    "q": "अस्मिता ₹9,534 की राशि 4% वार्षिक साधारण ब्याज दर पर निवेश कर ₹11,442 का कुल मिश्रधन प्राप्त करती है। उसने यह राशि कितने वर्षों के लिए निवेश की थी?",
+    "opts": [
+      "4 वर्ष",
+      "5 वर्ष",
+      "6 वर्ष",
+      "3 वर्ष"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: ब्याज = 11442 - 9534 = ₹1908; समय = (1908×100)/(9534×4) = 5 वर्ष।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t5",
+    "q": "10 पुरुष एक कार्य को 10 दिन में पूरा कर सकते हैं, जबकि 12 महिलाएँ उसी कार्य को 10 दिन में पूरा करती हैं। यदि 15 पुरुष और 6 महिलाएँ मिलकर कार्य करें, तो कार्य कितने दिन में समाप्त होगा?",
+    "opts": [
+      "4 दिन",
+      "5 दिन",
+      "6 दिन",
+      "8 दिन"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: 10 पुरुष = 12 महिलाएँ => 15 पुरुष + 6 महिलाएँ = 15 पुरुष + 5 पुरुष = 20 पुरुष। समय = (10×10)/20 = 5 दिन।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t3",
+    "q": "एक साइकिल विक्रेता ₹840 अंकित मूल्य पर 10% की छूट देने के बाद भी 26% का लाभ कमाता है। साइकिल का क्रय मूल्य क्या है?",
+    "opts": [
+      "₹550",
+      "₹600",
+      "₹620",
+      "₹640"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: विक्रय मूल्य = 840×0.9 = ₹756; क्रय मूल्य = 756/1.26 = ₹600।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t1",
+    "q": "संख्या श्रेणी 15, 35, 77, 143, ? में प्रश्नवाचक चिह्न (?) के स्थान पर कौन-सी संख्या आएगी?",
+    "opts": [
+      "195",
+      "221",
+      "247",
+      "209"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: क्रमागत विषम अभाज्य संख्याओं के गुणनफल हैं: 3×5=15, 5×7=35, 7×11=77, 11×13=143, अगला 13×17 = 221।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t3",
+    "q": "₹20,000 के दो भागों में से एक को 8% और दूसरे को 4/3% वार्षिक साधारण ब्याज पर दिया जाता है। यदि कुल वार्षिक आय ₹800 हो, तो 8% पर दी गई राशि क्या है?",
+    "opts": [
+      "₹6,000",
+      "₹8,000",
+      "₹10,000",
+      "₹12,000"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: औसत दर = (800/20000)×100 = 4%। मिश्रण से (4 - 4/3) : (8 - 4) = 8/3 : 4 = 2 : 3 => 8% वाला भाग = (2/5)×20000 = ₹8,000।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t3",
+    "q": "एक व्यक्ति ने दो गायें ₹30,000 में खरीदीं। एक को 15% हानि और दूसरी को 19% लाभ पर बेचा। यदि दोनों के विक्रय मूल्य समान हों, तो दोनों गायों के क्रय मूल्य क्रमशः क्या हैं?",
+    "opts": [
+      "₹17,500 और ₹12,500",
+      "₹18,000 और ₹12,000",
+      "₹16,000 और ₹14,000",
+      "₹17,000 और ₹13,000"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Patwari PYQ: 0.85 C₁ = 1.19 C₂ => C₁/C₂ = 119/85 = 7/5। 12 इकाई = 30,000 => ₹17,500 व ₹12,500।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t6",
+    "q": "दो समानांतर रेखाओं को एक तिर्यक रेखा काटती है। एक ही तरफ के दो अंतःकोणों के समद्विभाजकों के बीच का कोण कितना होता है?",
+    "opts": [
+      "60°",
+      "90°",
+      "120°",
+      "45°"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari PYQ: अंतःकोणों का योग 180° होता है, अतः उनके समद्विभाजकों के बीच बना कोण 180°/2 = 90° होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t5",
+    "q": "एक कार तीन समान दूरियाँ क्रमशः 22 किमी/घंटा, 33 किमी/घंटा और 44 किमी/घंटा की चाल से तय करती है। पूरी यात्रा की औसत चाल क्या होगी?",
+    "opts": [
+      "30 किमी/घंटा",
+      "30.8 किमी/घंटा",
+      "32 किमी/घंटा",
+      "33 किमी/घंटा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: औसत चाल = 3 / (1/22 + 1/33 + 1/44) = 3×132 / (6+4+3) = 396/13 ≈ 30.8 किमी/घंटा।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "'कमल, मोती, पानी में उत्पन्न होने वाला' — ये किस शब्द के अनेकार्थी शब्द हैं?",
+    "opts": [
+      "इन्द्रधनुष",
+      "जलद",
+      "जलज",
+      "पयोधर"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'जलज' के अनेकार्थी शब्द कमल, मोती, शंख, मछली, चंद्रमा आदि हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t10",
+    "q": "'अंधेर नगरी' मुहावरे का सही अर्थ क्या है?",
+    "opts": [
+      "जहाँ अंधेरा हो",
+      "सुनसान जगह",
+      "राज्यविहीन स्थान",
+      "अन्याय की जगह"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'अंधेर नगरी' का अर्थ अन्याय या कुव्यवस्था की जगह होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "'आसन्न' शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+    "opts": [
+      "कुर्सी",
+      "तैयार",
+      "प्रतीक्षा",
+      "नज़दीक"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'आसन्न' का अर्थ निकट आया हुआ या नज़दीक होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t10",
+    "q": "'स्पष्ट को प्रमाण की जरूरत नहीं पड़ती' — इस भाव को व्यंजित करने वाली लोकोक्ति कौन-सी है?",
+    "opts": [
+      "हाथ कंगन को आरसी क्या",
+      "साँच को आँच नहीं",
+      "अपना हाथ जगन्नाथ",
+      "खरबूजे को देखकर खरबूजा रंग बदलता है"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'हाथ कंगन को आरसी क्या' का अर्थ है कि प्रत्यक्ष को प्रमाण की आवश्यकता नहीं होती।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "'कर' शब्द का उपयुक्त अनेकार्थक समूह कौन-सा है?",
+    "opts": [
+      "कृ, क्रिया, विशेषण",
+      "सुधाकर, दिवाकर, हिमकर",
+      "दुष्कर, पीकर, खाकर",
+      "हाथ, किरण, करना"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'कर' के अनेकार्थी अर्थ हाथ, किरण, टैक्स (शुल्क) तथा करना होते हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "निम्नलिखित में से कौन-सा शब्द 'कमल' का पर्यायवाची नहीं है?",
+    "opts": [
+      "राजीव",
+      "कुवलय",
+      "जलद",
+      "अंबुज"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'जलद' का अर्थ बादल (मेघ) होता है, जबकि राजीव, कुवलय व अंबुज कमल के पर्यायवाची हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t10",
+    "q": "'दूध के दाँत न टूटना' मुहावरे का सही अर्थ क्या है?",
+    "opts": [
+      "बहुत छोटा होना",
+      "बहुत सुंदर होना",
+      "बहुत प्यारा होना",
+      "अनुभव न होना"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'दूध के दाँत न टूटना' मुहावरे का अर्थ ज्ञान या अनुभव न होना होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "निम्नलिखित में से कौन-सा अर्थ 'द्विज' शब्द का नहीं है?",
+    "opts": [
+      "दाँत",
+      "चंद्रमा",
+      "कपूर",
+      "पक्षी"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'द्विज' के अर्थ दाँत, पक्षी, चंद्रमा, ब्राह्मण आदि हैं; 'कपूर' 'अब्ज' या 'सारंग' का अर्थ है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "निम्नलिखित में से कौन-सा एक विलोम-युग्म सही नहीं है?",
+    "opts": [
+      "संलग्न - असंलग्न",
+      "सहोदर - अन्योदर",
+      "स्वल्पायु - चिरायु",
+      "सबाध - दुर्बाध"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'सबाध' का विलोम 'निर्बाध' होता है, न कि 'दुर्बाध'।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "'अतीव' शब्द का सही संधि-विच्छेद क्या है?",
+    "opts": [
+      "अति + ईव",
+      "अति + इव",
+      "अति + एव",
+      "अत + एव"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'अति + इव = अतीव' में दीर्घ स्वर संधि (इ + इ = ई) है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "पहले शब्द के अंत में व्यंजन हो और दूसरे शब्द के प्रारंभ में व्यंजन या स्वर हो, तो उनके मेल से होने वाली संधि को क्या कहते हैं?",
+    "opts": [
+      "विसर्ग संधि",
+      "स्वर संधि",
+      "व्यंजन संधि",
+      "दीर्घ संधि"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: व्यंजन का व्यंजन या स्वर से मेल होने पर जो विकार उत्पन्न होता है, उसे व्यंजन संधि कहते हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "निम्नलिखित में से कौन-सा शब्द 'स्वस्थ' का विलोम नहीं है?",
+    "opts": [
+      "अस्वस्थ",
+      "अहित",
+      "रुग्ण",
+      "बीमार"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'अहित' शब्द 'हित' का विलोम है, 'स्वस्थ' का नहीं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t5",
+    "q": "संधि और समास के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+    "opts": [
+      "समास में वर्णों का मेल होता है।",
+      "संधि में पदों का मेल होता है।",
+      "संधि में वर्णों के मेल से विकार उत्पन्न होता है।",
+      "समास में पदों का विच्छेद होता है।"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: संधि में दो वर्णों या ध्वनियों के मेल से विकार उत्पन्न होता है, जबकि समास में पदों का मेल होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "इनमें से किस विकल्प में परस्पर विलोम शब्द नहीं हैं?",
+    "opts": [
+      "सम्मुख - अभिमुख",
+      "उन्मीलन - निमीलन",
+      "शुक्ल - कृष्ण",
+      "सृष्टि - प्रलय"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'सम्मुख' का विलोम 'विमुख' होता है, 'अभिमुख' नहीं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "hindi",
+    "topicId": "hi_t7",
+    "q": "निम्नलिखित में से 'जगत' शब्द का सही पर्यायवाची क्या है?",
+    "opts": [
+      "आलय",
+      "धाम",
+      "आगार",
+      "भुवन"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Agriculture Supervisor PYQ: 'भुवन' जगत/संसार का पर्यायवाची है, जबकि आलय, धाम व आगार घर के पर्यायवाची हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Ag Supervisor)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "निम्नलिखित में से कौन-सा एक जल में घुलनशील विटामिन (Water-soluble Vitamin) है?",
+    "opts": [
+      "विटामिन A",
+      "विटामिन B₁",
+      "विटामिन D",
+      "विटामिन E"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET PYQ: विटामिन B समूह और विटामिन C जल में घुलनशील हैं, जबकि A, D, E, K वसा में घुलनशील हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "मानव शरीर का सबसे कठोर पदार्थ कौन-सा होता है?",
+    "opts": [
+      "केराटिन",
+      "अस्थि",
+      "दाँत का इनेमल",
+      "अमीनो अम्ल"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan CET PYQ: दाँत का इनेमल (Tooth Enamel) कैल्शियम फॉस्फेट से निर्मित मानव शरीर का सबसे कठोर ऊतक है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "प्रोटीन की कमी से होने वाला रोग निम्नलिखित में से कौन-सा है?",
+    "opts": [
+      "रिकेट्स",
+      "रक्तस्राव",
+      "क्वाशिओरकोर",
+      "एनीमिया"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan CET PYQ: आहार में प्रोटीन की गंभीर कमी से बच्चों में क्वाशिओरकोर रोग होता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "निम्नलिखित में से किसे 'हास्य गैस' (Laughing Gas) के नाम से जाना जाता है?",
+    "opts": [
+      "CO",
+      "CH₄",
+      "SO₂",
+      "N₂O"
+    ],
+    "ans": 3,
+    "exp": "Rajasthan CET PYQ: नाइट्रस ऑक्साइड (N₂O) को हास्य गैस (Laughing Gas) कहा जाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "बच्चों को डी.पी.टी. (DPT) का टीका किन रोगों से बचाव के लिए लगाया जाता है?",
+    "opts": [
+      "डेंगू, पर्टुसिस और टाइफाइड",
+      "डेंगू, पोलियो और टिटनेस",
+      "डिप्थीरिया, पर्टुसिस और टाइफाइड",
+      "डिप्थीरिया, पर्टुसिस और टिटनेस"
+    ],
+    "ans": 3,
+    "exp": "Rajasthan CET PYQ: DPT टीका डिप्थीरिया (गलाघोंटू), पर्टुसिस (काली खाँसी) और टिटनेस से सुरक्षा प्रदान करता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "कमरे के तापमान और मानक दाब पर निम्नलिखित में से कौन-से तत्व द्रव अवस्था में पाए जाते हैं?<br>1. हीलियम<br>2. ब्रोमीन<br>3. पारा<br>4. क्लोरीन",
+    "opts": [
+      "उपरोक्त सभी",
+      "2, 3 और 4",
+      "2 और 3",
+      "1, 2 और 3"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan CET PYQ: सामान्य ताप पर पारा (धातु) और ब्रोमीन (अधातु) द्रव अवस्था में पाए जाते हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "शिशुओं को बी.सी.जी. (BCG) का टीका किस रोग से बचाव के लिए लगाया जाता है?",
+    "opts": [
+      "डिप्थीरिया",
+      "क्षय रोग (T.B.)",
+      "हैजा",
+      "मलेरिया"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET PYQ: BCG (Bacillus Calmette-Guérin) का टीका तपेदिक/क्षय रोग (TB) से बचाव के लिए लगाया जाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t2",
+    "q": "अत्यंत सूक्ष्म वस्तुओं को बड़ा करके देखने के लिए किस प्रकाशीय उपकरण का उपयोग किया जाता है?",
+    "opts": [
+      "सूक्ष्मदर्शी",
+      "हाइड्रोस्कोप",
+      "इलेक्ट्रोस्कोप",
+      "पेरिस्कोप"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan CET PYQ: सूक्ष्मदर्शी (Microscope) उत्तल लेंसों की सहायता से अति सूक्ष्म वस्तुओं का आवर्धित प्रतिबिंब बनाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "सूची-I (अम्ल) को सूची-II (प्राकृतिक स्रोत) से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">सूची-I (अम्ल)</th><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">सूची-II (स्रोत)</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) सिट्रिक अम्ल</td><td class=\"border border-slate-300 px-2 py-1\">1. मक्खन</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) ब्यूटाइरिक अम्ल</td><td class=\"border border-slate-300 px-2 py-1\">2. नींबू</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) एसिटिक अम्ल</td><td class=\"border border-slate-300 px-2 py-1\">3. दूध</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(d) लैक्टिक अम्ल</td><td class=\"border border-slate-300 px-2 py-1\">4. सिरका</td></tr></tbody></table>",
+    "opts": [
+      "a-4, b-3, c-2, d-1",
+      "a-2, b-1, c-4, d-3",
+      "a-1, b-2, c-3, d-4",
+      "a-2, b-1, c-3, d-4"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET PYQ: सिट्रिक अम्ल-नींबू, ब्यूटाइरिक अम्ल-मक्खन, एसिटिक अम्ल-सिरका, लैक्टिक अम्ल-दूध/दही।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "कार्बन का कौन-सा अपररूप दृढ़ त्रि-आयामी (3D) चतुष्फलकीय संरचना के रूप में होता है?",
+    "opts": [
+      "ग्रेफाइट",
+      "फुलरीन",
+      "हीरा",
+      "लैम्प ब्लैक"
+    ],
+    "ans": 2,
+    "exp": "Rajasthan CET PYQ: हीरे में प्रत्येक कार्बन परमाणु चार अन्य कार्बन परमाणुओं से जुड़कर एक दृढ़ 3D चतुष्फलकीय जाल बनाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "'कार्सिनोमा' (Carcinoma) शब्द का संबंध किस प्रकार के ट्यूमर/कैंसर से है?",
+    "opts": [
+      "संयोजी ऊतक के घातक ट्यूमर",
+      "त्वचा एवं श्लेष्मा झिल्ली (उपकला ऊतक) के घातक ट्यूमर",
+      "संयोजी ऊतक के सुदम ट्यूमर",
+      "रक्त कोशिकाओं के ट्यूमर"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET PYQ: कार्सिनोमा उपकला (Epithelial) ऊतकों—जैसे त्वचा और आंतरिक अंगों की श्लेष्मा झिल्ली—में उत्पन्न होने वाला कैंसर है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (Rajasthan CET)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t3",
+    "q": "लाल रक्त कोशिकाओं (RBCs) में CO₂ और H₂O के बीच अभिक्रिया की दर को कौन-सा एंजाइम बढ़ाता है?",
+    "opts": [
+      "कार्बोनिक एनहाइड्रेज",
+      "एडिनाइलेट साइक्लेज",
+      "कार्बोनिक सिंथेटेज",
+      "अल्कलाइन फॉस्फेटेज"
+    ],
+    "ans": 0,
+    "exp": "Rajasthan CET Graduate Level PYQ: कार्बोनिक एनहाइड्रेज एंजाइम RBC में CO₂ + H₂O ⇌ H₂CO₃ की गति को तीव्र करता है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (Rajasthan CET Grad)"
+  },
+  {
+    "subjectId": "science",
+    "topicId": "sc_t1",
+    "q": "द्रवित पेट्रोलियम गैस (LPG) का मुख्य घटक क्या होता है?",
+    "opts": [
+      "मीथेन और एथेन",
+      "ब्यूटेन और प्रोपेन",
+      "हेक्सेन और ऑक्टेन",
+      "एसिटिलीन और एथिलीन"
+    ],
+    "ans": 1,
+    "exp": "Rajasthan CET Graduate Level PYQ: LPG मुख्य रूप से ब्यूटेन (~50%) और प्रोपेन (~48%) हाइड्रोकार्बन गैसों का मिश्रण है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (Rajasthan CET Grad)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t4",
+    "q": "एक डिब्बे में पेन और पेंसिल का अनुपात 7:6 है। यदि डिब्बे में 180 पेंसिलें हैं, तो पेन और पेंसिलों की कुल संख्या कितनी है?",
+    "opts": [
+      "400",
+      "200",
+      "390",
+      "150"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: 6 इकाई = 180 => 1 इकाई = 30; कुल 13 इकाई = 13 × 30 = 390।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t1",
+    "q": "दो संख्याओं का LCM उनके HCF का 45 गुना है। यदि एक संख्या 125 है और उनके HCF तथा LCM का योग 1150 है, तो दूसरी संख्या ज्ञात कीजिए:",
+    "opts": [
+      "275",
+      "230",
+      "215",
+      "225"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB CET Sr Sec PYQ: 46×HCF = 1150 => HCF = 25, LCM = 1125; दूसरी संख्या = (1125×25)/125 = 225।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t3",
+    "q": "साधारण ब्याज पर कोई धनराशि 7 वर्षों में दोगुनी हो जाती है। वह कितने वर्षों में चार गुनी हो जाएगी?",
+    "opts": [
+      "42 वर्ष",
+      "18 वर्ष",
+      "21 वर्ष",
+      "38 वर्ष"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: (2-1)/7 = (4-1)/T₂ => T₂ = 7 × 3 = 21 वर्ष।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t3",
+    "q": "एक व्यापारी किसी वस्तु को ₹3078 में बेचकर 14% का लाभ कमाता है। वस्तु का क्रय मूल्य ज्ञात कीजिए:",
+    "opts": [
+      "₹2700",
+      "₹2900",
+      "₹2800",
+      "₹3000"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: क्रय मूल्य = (3078 / 114) × 100 = 27 × 100 = ₹2700।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t3",
+    "q": "'A' ने 'B' को ₹5000, 2 वर्षों के लिए और 'C' को ₹3000, 4 वर्षों के लिए समान साधारण ब्याज दर पर उधार दिए तथा दोनों से कुल ₹2200 ब्याज प्राप्त किया। वार्षिक ब्याज दर क्या है?",
+    "opts": [
+      "7%",
+      "8%",
+      "10%",
+      "5%"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: (5000×2×R)/100 + (3000×4×R)/100 = 2200 => 220R = 2200 => R = 10%।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t6",
+    "q": "एक समद्विबाहु त्रिभुज की दो बराबर भुजाएँ 8 सेमी तथा आधार 4 सेमी है। इसका परिमाप कितना होगा?",
+    "opts": [
+      "26 सेमी",
+      "24 सेमी",
+      "16 सेमी",
+      "20 सेमी"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB CET Sr Sec PYQ: त्रिभुज का परिमाप = 8 + 8 + 4 = 20 सेमी।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t1",
+    "q": "वह छोटी से छोटी संख्या कौन-सी है जिसे 5, 6, 7 और 8 से भाग देने पर प्रत्येक दशा में 3 शेष बचे, परंतु 9 से भाग देने पर कोई शेष न बचे?",
+    "opts": [
+      "3363",
+      "1683",
+      "2523",
+      "1677"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: LCM(5,6,7,8)=840; 840k+3 में k=2 रखने पर 1683 प्राप्त होता है जो 9 से पूर्णतः विभाज्य है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t6",
+    "q": "एक आयताकार मैदान की लंबाई और चौड़ाई का अनुपात 5:4 है। यदि चौड़ाई लंबाई से 20 मीटर कम है, तो मैदान का परिमाप क्या है?",
+    "opts": [
+      "280 मी",
+      "260 मी",
+      "360 मी",
+      "410 मी"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: 5q - 4q = 20 => L=100, B=80; परिमाप = 2(100+80) = 360 मीटर।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t3",
+    "q": "राम ने एक वस्तु ₹8,200 में खरीदी और 35% लाभ पर बेची। उस राशि से उसने दूसरी वस्तु खरीदी और 20% हानि पर बेच दी। उसका कुल लाभ या हानि क्या है?",
+    "opts": [
+      "₹655 लाभ",
+      "₹656 लाभ",
+      "₹655 हानि",
+      "₹656 हानि"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: प्रभावी % = 35 - 20 - (35×20)/100 = 8% लाभ; 8200 का 8% = ₹656 लाभ।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t1",
+    "q": "एक संख्या को 77 से विभाजित करने पर शेषफल 30 प्राप्त होता है। यदि उसी संख्या को 11 से विभाजित किया जाए, तो शेषफल क्या होगा?",
+    "opts": [
+      "8",
+      "7",
+      "9",
+      "0"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 77, 11 का गुणज है, अतः अभीष्ट शेषफल = 30 mod 11 = 8।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t2",
+    "q": "एक संख्या में 16⅔% की वृद्धि करने पर उसका मान 49 हो जाता है। मूल संख्या ज्ञात कीजिए:",
+    "opts": [
+      "42",
+      "45",
+      "56",
+      "40"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 16⅔% = 1/6; वृद्धि के बाद 7/6 भाग = 49 => मूल संख्या = 49 × 6 / 7 = 42।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t1",
+    "q": "सरल कीजिए: 65 − 40% of (200 ÷ 5 × 3 − 6) + (16 − 12) − 20 ÷ 4 = ?",
+    "opts": [
+      "16.4",
+      "17.8",
+      "18.4",
+      "20.2"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB CET Sr Sec PYQ: 65 − 0.4×(120−6) + 4 − 5 = 65 − 45.6 − 1 = 18.4।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t2",
+    "q": "एक कस्बे की जनसंख्या 5% वार्षिक दर से बढ़ रही है। यदि वर्तमान जनसंख्या 16,000 है, तो दो वर्ष बाद जनसंख्या कितनी होगी?",
+    "opts": [
+      "17,600",
+      "17,640",
+      "17,620",
+      "17,680"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 16000 × (21/20)² = 40 × 441 = 17,640।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t5",
+    "q": "360 मीटर लंबी एक ट्रेन एक बिजली के खंभे को 12 सेकंड में पार करती है। 150 मीटर लंबे पुल को पार करने में ट्रेन को कितना समय लगेगा?",
+    "opts": [
+      "24 सेकंड",
+      "21 सेकंड",
+      "18 सेकंड",
+      "17 सेकंड"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB CET Sr Sec PYQ: चाल = 360/12 = 30 मी/से; कुल दूरी = 360+150 = 510 मी; समय = 510/30 = 17 सेकंड।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t4",
+    "q": "पीतल में ताँबे और जस्ते का अनुपात 11:10 है। 210 किग्रा पीतल में ताँबे की मात्रा कितनी होगी?",
+    "opts": [
+      "100 किग्रा",
+      "110 किग्रा",
+      "105 किग्रा",
+      "99 किग्रा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: ताँबा = (11 / 21) × 210 = 110 किग्रा।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t2",
+    "q": "राजस्थान विधानसभा का सदस्य बने बिना कोई व्यक्ति अधिकतम कितने महीनों तक राज्य में मंत्री पद पर बना रह सकता है?",
+    "opts": [
+      "3 माह",
+      "4 माह",
+      "6 माह",
+      "12 माह"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: अनुच्छेद 164(4) के अनुसार कोई व्यक्ति लगातार अधिकतम 6 माह तक ही बिना विधायिका का सदस्य बने मंत्री रह सकता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t8",
+    "q": "दुरसा आढ़ा ने अपनी डिंगल कविताएँ मुख्य रूप से किस शासक के पक्ष व प्रशंसा में लिखी थीं?",
+    "opts": [
+      "महाराणा प्रताप",
+      "पृथ्वीराज चौहान",
+      "हम्मीर देव",
+      "राणा सांगा"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: 16वीं शताब्दी के प्रसिद्ध डिंगल कवि दुरसा आढ़ा ने महाराणा प्रताप के शौर्य की प्रशंसा में वीर रस की कविताएँ रचीं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t3",
+    "q": "राजस्थान राज्य के एकीकरण के समय कुल कितनी देसी रियासतों को मिलाया गया था?",
+    "opts": [
+      "19 रियासतें",
+      "18 रियासतें",
+      "14 रियासतें",
+      "21 रियासतें"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: राजस्थान के एकीकरण में 19 देसी रियासतें, 3 ठिकाने (नीमराना, लावा, कुशलगढ़) और अजमेर-मेरवाड़ा शामिल थे।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t6",
+    "q": "राजस्थान में बायोमास ऊर्जा (Biomass Energy) के उत्पादन की अपार संभावनाएँ किस प्रमुख स्रोत की उपलब्धता के कारण हैं?",
+    "opts": [
+      "मरुस्थलीय क्षेत्र",
+      "सूर्य की ऊष्मा",
+      "पशुधन",
+      "सरसों की तूड़ी (Mustard Husk)"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: राजस्थान में बायोमास ऊर्जा के मुख्य स्रोत सरसों की तूड़ी (भूसी) तथा जूलीफ्लोरा (विलायती बबूल) हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t4",
+    "q": "सूची-I (सूफी संत/दरगाह) को सूची-II (स्थान) से सुमेलित कीजिए:<table class=\"w-full text-xs border-collapse border border-slate-300 my-2\"><thead><tr><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">सूची-I</th><th class=\"border border-slate-300 px-2 py-1 bg-slate-100 text-left\">सूची-II</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-2 py-1\">(a) शेख हमीदुद्दीन मीठे महाबली</td><td class=\"border border-slate-300 px-2 py-1\">(i) जयपुर</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(b) मौलाना ज़ियाउद्दीन</td><td class=\"border border-slate-300 px-2 py-1\">(ii) गागरोन</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(c) शेख नज़मुद्दीन</td><td class=\"border border-slate-300 px-2 py-1\">(iii) खाटू</td></tr><tr><td class=\"border border-slate-300 px-2 py-1\">(d) शेख बाबा इशाक</td><td class=\"border border-slate-300 px-2 py-1\">(iv) फतेहपुर</td></tr></tbody></table>",
+    "opts": [
+      "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+      "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+      "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: मीठे साहब की दरगाह गागरोन (झालावाड़), मौलाना ज़ियाउद्दीन जयपुर, शेख नज़मुद्दीन फतेहपुर तथा शेख बाबा इशाक खाटू।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "1817-1818 में राजपूताना की निम्नलिखित रियासतों ने ईस्ट इंडिया कंपनी से संधि की। इनका सही कालानुक्रम क्या है?<br>1. कोटा  2. जोधपुर  3. करौली  4. उदयपुर",
+    "opts": [
+      "3, 1, 2, 4",
+      "4, 3, 2, 1",
+      "2, 1, 3, 4",
+      "1, 2, 3, 4"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: करौली (नवंबर 1817) -> कोटा (दिसंबर 1817) -> जोधपुर (6 जनवरी 1818) -> उदयपुर (13 जनवरी 1818)।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "निम्नलिखित में से कौन-सा (संस्था - स्थापना वर्ष) युग्म सही सुमेलित है?",
+    "opts": [
+      "राजस्थान ललित कला अकादमी - 1957",
+      "राजस्थान संस्कृत अकादमी - 1969",
+      "जयपुर कथक केंद्र - 1982",
+      "राजस्थान हिंदी ग्रंथ अकादमी - 1980"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: राजस्थान ललित कला अकादमी की स्थापना 1957 में हुई थी (हिंदी ग्रंथ अकादमी 1969, कथक केंद्र 1978, संस्कृत अकादमी 1980)।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t5",
+    "q": "2011 की जनगणना के अनुसार राजस्थान में सर्वाधिक ग्रामीण तथा सर्वाधिक शहरी लिंगानुपात वाले जिले क्रमशः कौन-से हैं?",
+    "opts": [
+      "राजसमंद और बाँसवाड़ा",
+      "पाली और टोंक",
+      "डूँगरपुर और चूरू",
+      "जालौर और नागौर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Supervisor PYQ: 2011 की जनगणना में सर्वाधिक ग्रामीण लिंगानुपात पाली (1003) तथा सर्वाधिक शहरी लिंगानुपात टोंक (985) में रहा।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t4",
+    "q": "राजस्थान की 'मरुगंगा' (Maruganga) के नाम से किसे जाना जाता है?",
+    "opts": [
+      "बाणगंगा नदी",
+      "इंदिरा गांधी नहर",
+      "गंगनहर",
+      "माही नदी"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Supervisor PYQ: थार मरुस्थल को हरा-भरा बनाने के कारण इंदिरा गांधी नहर को राजस्थान की मरुगंगा कहा जाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t2",
+    "q": "राजस्थान के दौसा शहर का नाम किस पहाड़ी के नाम पर रखा गया है?",
+    "opts": [
+      "मानगढ़",
+      "अलवर",
+      "कमलनाथ",
+      "देवगिरी"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: दौसा शहर के पास स्थित देवगिरी पहाड़ी के नाम पर इसका नाम पड़ा, जहाँ बड़गुर्जर शासकों का किला है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t1",
+    "q": "भरतपुर के प्रसिद्ध जाट शासक महाराजा सूरजमल का अन्य नाम क्या था?",
+    "opts": [
+      "नाहर सिंह",
+      "रणजीत सिंह",
+      "रतन सिंह",
+      "सुजान सिंह"
+    ],
+    "ans": 3,
+    "exp": "RSMSSB Supervisor PYQ: भरतपुर के सिनसिनवार जाट शासक महाराजा सूरजमल को सुजान सिंह के नाम से भी जाना जाता था।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t1",
+    "q": "हल्दीघाटी के युद्ध को 'बादशाह बाग का युद्ध' किस इतिहासकार ने कहा था?",
+    "opts": [
+      "आशीर्वादी लाल श्रीवास्तव",
+      "जेम्स टॉड",
+      "अबुल फज़ल",
+      "दशरथ शर्मा"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Supervisor PYQ: डॉ. आशीर्वादी लाल श्रीवास्तव ने अपनी पुस्तक 'मुगल कालीन भारत' में हल्दीघाटी युद्ध को बादशाह बाग का युद्ध कहा है।",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t3",
+    "q": "राजस्थान के एकीकरण का मुख्य श्रेय किसे दिया जाता है?",
+    "opts": [
+      "पं. जवाहरलाल नेहरू",
+      "हीरालाल शास्त्री",
+      "सरदार वल्लभभाई पटेल",
+      "लॉर्ड माउंटबेटन"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Supervisor PYQ: 7 चरणों में पूर्ण हुए राजस्थान के एकीकरण (1948–1956) का मुख्य श्रेय सरदार वल्लभभाई पटेल को जाता है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "निम्नलिखित में से कौन-सी एक वोलाटाइल (अस्थायी) प्राइमरी मेमोरी है जिसमें बिजली बंद होने पर डेटा नष्ट हो जाता है?",
+    "opts": [
+      "ROM",
+      "RAM",
+      "हार्ड डिस्क",
+      "पेन ड्राइव"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: RAM (Random Access Memory) एक वोलाटाइल मेमोरी है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "निम्नलिखित में से कौन-सा एक चुंबकीय भंडारण माध्यम (Magnetic Storage) है जिसकी मानक 3.5 इंच क्षमता 1.44 MB होती थी?",
+    "opts": [
+      "फ्लॉपी डिस्क",
+      "DVD-ROM",
+      "ब्लू-रे डिस्क",
+      "SSD"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 3.5 इंच फ्लॉपी डिस्क चुंबकीय माध्यम पर आधारित थी जिसकी क्षमता 1.44 MB थी।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "CPU और मुख्य मेमोरी (RAM) के बीच गति के अंतर को कम करने के लिए किस तीव्र मेमोरी का उपयोग किया जाता है?",
+    "opts": [
+      "कैश मेमोरी",
+      "वर्चुअल मेमोरी",
+      "मैग्नेटिक टेप",
+      "फ्लैश ड्राइव"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: कैश मेमोरी CPU और RAM के मध्य बफर के रूप में कार्य कर डेटा एक्सेस तेज करती है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "जब कोई उपयोगकर्ता किसी वेबसाइट पर जाता है, तो दूसरे डोमेन द्वारा उपयोगकर्ता की ब्राउज़िंग गतिविधि ट्रैक करने हेतु सेव की गई फाइल क्या कहलाती है?",
+    "opts": [
+      "फायरवॉल",
+      "थर्ड-पार्टी कुकीज़",
+      "प्रॉक्सी सर्वर",
+      "बुकमार्क"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Patwari / Grade 4 PYQ: थर्ड-पार्टी कुकीज़ क्रॉस-साइट ट्रैकिंग और लक्षित विज्ञापन के लिए उपयोग की जाती हैं।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Patwari)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "इंटरनेट पर उपयोग होने वाला प्रोटोकॉल ICMP (Internet Control Message Protocol) मुख्यतः किस कार्य के लिए प्रयुक्त होता है?",
+    "opts": [
+      "फाइल अपलोड करने के लिए",
+      "नेटवर्क त्रुटि संदेश और डायग्नोस्टिक (जैसे ping) भेजने के लिए",
+      "वेबपेज एन्क्रिप्ट करने के लिए",
+      "ई-मेल प्राप्त करने के लिए"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: ICMP नेटवर्क डिवाइसों के बीच त्रुटि संदेश व संचालन जानकारी (जैसे ping, traceroute) भेजने हेतु उपयोग होता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "कंप्यूटर मॉनिटर से संबंधित मानक 'VGA' का पूर्ण रूप क्या है?",
+    "opts": [
+      "Visual Graphics Adapter",
+      "Video Graphics Array",
+      "Virtual Graphics Array",
+      "Video General Adapter"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB VDO PYQ: VGA (Video Graphics Array) 1987 में IBM द्वारा प्रस्तुत एनालॉग डिस्प्ले मानक है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB VDO)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "नेटवर्किंग में 'कोएक्सियल केबल' (Coaxial Cable) किस OSI लेयर के अंतर्गत आती है?",
+    "opts": [
+      "नेटवर्क लेयर",
+      "फिजिकल लेयर",
+      "सेशन लेयर",
+      "एप्लीकेशन लेयर"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB LDC PYQ: सभी केबल, कनेक्टर और सिग्नल माध्यम OSI मॉडल की फिजिकल लेयर (Layer 1) का हिस्सा होते हैं।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "भारत की उपग्रह आधारित नेविगेशन संवर्धन प्रणाली 'GAGAN' का पूरा नाम क्या है?",
+    "opts": [
+      "GPS Aided Geo Augmented Navigation",
+      "Global Geo Aerial Navigation",
+      "Geo Assisted Ground Navigation",
+      "General Aviation Guidance Network"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB LDC PYQ: GAGAN (GPS Aided Geo Augmented Navigation) ISRO और AAI द्वारा विकसित भारतीय SBAS प्रणाली है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB LDC)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the correct meaning of the word 'Demagoguery':",
+    "opts": [
+      "Political appeal to popular desires and prejudices rather than rational argument",
+      "Scientific study of population statistics",
+      "Government run strictly by military generals",
+      "Peaceful negotiation between two nations"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'Demagoguery' refers to appealing to emotions and prejudices of ordinary people to gain political support.",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Which of the following is closest in meaning to 'Unilateral'?",
+    "opts": [
+      "Mutual",
+      "Individual",
+      "Bilateral",
+      "Collective"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB CET Sr Sec PYQ: 'Unilateral' means performed by or affecting only one person, group, or country ('Individual' / one-sided).",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t4",
+    "q": "Convert into Active Voice: 'Their hotel room was found ransacked by them.'",
+    "opts": [
+      "They found their hotel room ransacked.",
+      "They find their hotel room ransacked.",
+      "They had found their hotel room ransacked.",
+      "They were finding their hotel room ransacked."
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: Simple past passive 'was found' converts to simple past active 'found'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "One word substitution: 'A person who dabbles in an art or field without serious commitment' (opposite of Professional):",
+    "opts": [
+      "Dilettante",
+      "Connoisseur",
+      "Maestro",
+      "Veteran"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Group D PYQ: A 'Dilettante' cultivates an area of interest without real commitment or professional knowledge.",
+    "diff": "Hard",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t2",
+    "q": "Fill in the blank with the correct article: 'I live on _____ top floor of an old house.'",
+    "opts": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "ans": 2,
+    "exp": "RSMSSB Group D PYQ: Specific superlative/positional phrases like 'top floor' take the definite article 'the'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Group D)"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t3",
+    "q": "Fill in the blank with the correct preposition: 'The debate will be held on the _____ July.'",
+    "opts": [
+      "fifth of",
+      "five of",
+      "fifth in",
+      "five at"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB CET Sr Sec PYQ: Dates with ordinals use 'the fifth of July'.",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB CET Sr Sec)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t4",
+    "q": "संत दादू दयाल के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+    "opts": [
+      "वे दादू-पंथ के संस्थापक थे।",
+      "उनका जन्म 1544 ई. में इलाहाबाद में हुआ था।",
+      "उन्हें करुणा के संत के रूप में जाना जाता है।",
+      "वे 1603 ई. में मृत्यु तक राजस्थान के नरैना में रहे।"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Supervisor PYQ: संत दादू दयाल का जन्म 1544 ई. में अहमदाबाद (गुजरात) में हुआ था, न कि इलाहाबाद में।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t7",
+    "q": "पिछवाई चित्रकला राजस्थान की किस चित्रकला शैली की प्रमुख विशेषता है?",
+    "opts": [
+      "किशनगढ़ शैली",
+      "नाथद्वारा शैली",
+      "बूंदी शैली",
+      "अलवर शैली"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Supervisor PYQ: राजसमंद जिले की नाथद्वारा उप-शैली (मेवाड़ स्कूल) श्रीकृष्ण लीलाओं से जुड़ी पिछवाई चित्रकला के लिए प्रसिद्ध है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Supervisor)"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t4",
+    "q": "राजस्थान की किस लोक देवी को हिंगलाज माता का अवतार माना जाता है?",
+    "opts": [
+      "आशापुरा माता",
+      "करणी माता",
+      "जीण माता",
+      "शीतला माता"
+    ],
+    "ans": 0,
+    "exp": "RSMSSB Lab Assistant PYQ: नाडोल/पोकरण की आशापुरा माता को हिंगलाज माता का अवतार माना जाता है।",
+    "diff": "Medium",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "raj_geo",
+    "topicId": "rg_t6",
+    "q": "राजस्थान में सूचना प्रौद्योगिकी एवं बहु-उत्पाद विशेष आर्थिक क्षेत्र 'महिंद्रा वर्ल्ड सिटी' किस जिले में स्थित है?",
+    "opts": [
+      "जोधपुर",
+      "जयपुर",
+      "उदयपुर",
+      "कोटा"
+    ],
+    "ans": 1,
+    "exp": "RSMSSB Lab Assistant PYQ: महिंद्रा वर्ल्ड सिटी (SEZ) जयपुर (अजमेर रोड) में स्थित है।",
+    "diff": "Easy",
+    "source": "Actual PYQ (RSMSSB Lab Assistant)"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t2",
+    "q": "निम्नलिखित में से कौन-सा कार्य ऑपरेटिंग सिस्टम (OS) द्वारा किया जाता है?",
+    "opts": [
+      "प्रोसेस प्रबंधन",
+      "मेमोरी प्रबंधन",
+      "डिवाइस प्रबंधन",
+      "उपरोक्त सभी"
+    ],
+    "ans": 3,
+    "exp": "ऑपरेटिंग सिस्टम प्रोसेस, मेमोरी, फाइल और डिवाइस प्रबंधन सहित सभी मुख्य सिस्टम कार्य संभालता है।",
+    "diff": "Easy",
+    "source": "RSMSSB VDO PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "कंप्यूटर सिस्टम में CPU को तत्काल ध्यान देने का संकेत भेजने वाली प्रक्रिया क्या कहलाती है?",
+    "opts": [
+      "बफरिंग",
+      "इंटरप्ट",
+      "पोलिंग",
+      "थ्रेडिंग"
+    ],
+    "ans": 1,
+    "exp": "इंटरप्ट (Interrupt) हार्डवेयर या सॉफ्टवेयर द्वारा CPU को भेजा जाने वाला संकेत है जिससे वह वर्तमान कार्य रोककर तात्कालिक कार्य पर ध्यान देता है।",
+    "diff": "Medium",
+    "source": "RSMSSB VDO PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t1",
+    "q": "कंप्यूटर हार्डवेयर के संदर्भ में ISA का पूर्ण रूप क्या है?",
+    "opts": [
+      "Internal System Architecture",
+      "Industry Standard Architecture",
+      "Integrated System Access",
+      "Interface Standard Adapter"
+    ],
+    "ans": 1,
+    "exp": "ISA का पूर्ण रूप Industry Standard Architecture है, जो IBM PC-संगत कंप्यूटरों के लिए एक 16-बिट आंतरिक बस मानक था।",
+    "diff": "Medium",
+    "source": "RSMSSB VDO PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "सामान्य टेलीफोन लाइन पर उच्च गति का ब्रॉडबैंड इंटरनेट प्रदान करने वाली तकनीक कौन-सी है?",
+    "opts": [
+      "DSL",
+      "ARP",
+      "SMTP",
+      "BIOS"
+    ],
+    "ans": 0,
+    "exp": "DSL (Digital Subscriber Line) मौजूदा तांबे की टेलीफोन लाइनों पर हाई-स्पीड इंटरनेट डेटा ट्रांसमिशन प्रदान करती है।",
+    "diff": "Easy",
+    "source": "RSMSSB VDO PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "निम्नलिखित में से कौन-सा मैलवेयर उपयोगकर्ता की सहमति के बिना गुप्त रूप से उसकी जानकारी एकत्र करता है?",
+    "opts": [
+      "स्पाइवेयर",
+      "फायरवॉल",
+      "कुकीज",
+      "राउटर"
+    ],
+    "ans": 0,
+    "exp": "स्पाइवेयर (Spyware) एक दुर्भावनापूर्ण सॉफ्टवेयर है जो उपयोगकर्ता की जानकारी या सहमति के बिना उसकी गतिविधियाँ और डेटा चुराता है।",
+    "diff": "Easy",
+    "source": "RSMSSB VDO PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t2",
+    "q": "क्लाइंट-सर्वर या वेब आर्किटेक्चर में 'बैक-एंड' (Back-end) के रूप में मुख्यतः कौन कार्य करता है?",
+    "opts": [
+      "डेटाबेस",
+      "ब्राउज़र",
+      "मॉनिटर",
+      "कीबोर्ड"
+    ],
+    "ans": 0,
+    "exp": "वेब और एप्लिकेशन आर्किटेक्चर में डेटाबेस और सर्वर-साइड लॉजिक बैक-एंड के रूप में डेटा संग्रहीत और प्रोसेस करते हैं।",
+    "diff": "Medium",
+    "source": "RSMSSB LDC PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "इंटरनेट शब्दावली में URL का सही पूर्ण रूप क्या है?",
+    "opts": [
+      "Universal Resource Link",
+      "Uniform Resource Locator",
+      "Unified Routing Language",
+      "User Reference Locator"
+    ],
+    "ans": 1,
+    "exp": "URL का पूर्ण रूप Uniform Resource Locator है, जो इंटरनेट पर किसी वेब संसाधन का पता बताता है।",
+    "diff": "Easy",
+    "source": "RSMSSB LDC PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t2",
+    "q": "C/C++ प्रोग्रामिंग में पोस्ट-इंक्रीमेंट ऑपरेटर `i++` का क्या प्रभाव होता है?",
+    "opts": [
+      "मान को पहले बढ़ाता है फिर लौटाता है",
+      "वर्तमान मान लौटाने के बाद मान को 1 बढ़ाता है",
+      "मान को दोगुना करता है",
+      "मान को शून्य कर देता है"
+    ],
+    "ans": 1,
+    "exp": "पोस्ट-इंक्रीमेंट (`i++`) पहले वेरिएबल का वर्तमान मान व्यंजक में उपयोग करता है और उसके बाद मान में 1 की वृद्धि करता है।",
+    "diff": "Medium",
+    "source": "RSMSSB LDC PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "ऑनलाइन बैंकिंग और सुरक्षा में प्रयुक्त OTP का पूर्ण रूप क्या है?",
+    "opts": [
+      "One-Time Password",
+      "Open Transfer Protocol",
+      "Online Transaction Pin",
+      "One-Type Process"
+    ],
+    "ans": 0,
+    "exp": "OTP का पूर्ण रूप One-Time Password है, जो केवल एक लॉगिन सत्र या लेनदेन के लिए मान्य होता है।",
+    "diff": "Easy",
+    "source": "RSMSSB Patwari PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "इंटरनेट निम्नलिखित में से किस नेटवर्क प्रकार का सबसे प्रमुख उदाहरण है?",
+    "opts": [
+      "LAN",
+      "MAN",
+      "WAN",
+      "PAN"
+    ],
+    "ans": 2,
+    "exp": "इंटरनेट विश्वव्यापी स्तर पर जुड़े नेटवर्कों का समूह है, जो WAN (Wide Area Network) का उदाहरण है।",
+    "diff": "Easy",
+    "source": "RSMSSB Patwari PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "MS Office में स्वचालित रूप से पहचाने गए डेटा (जैसे दिनांक या नाम) पर त्वरित क्रिया विकल्प देने वाली सुविधा क्या कहलाती है?",
+    "opts": [
+      "स्मार्ट टैग",
+      "मेल मर्ज",
+      "बुकमार्क",
+      "मैक्रो"
+    ],
+    "ans": 0,
+    "exp": "MS Office में स्मार्ट टैग (Smart Tag) विशेष प्रकार के टेक्स्ट को पहचानकर उससे संबंधित शॉर्टकट विकल्प प्रदान करता है।",
+    "diff": "Medium",
+    "source": "RSMSSB Patwari PYQ"
+  },
+  {
+    "subjectId": "computer",
+    "topicId": "cp_t3",
+    "q": "निम्नलिखित में से कौन-सा एक ईमेल सेवा प्रदाता (Email Provider) है?",
+    "opts": [
+      "आउटलुक",
+      "गूगल क्रोम",
+      "वीएलसी प्लेयर",
+      "विनरार"
+    ],
+    "ans": 0,
+    "exp": "आउटलुक (Outlook), जीमेल और यांडेक्स प्रमुख ईमेल सेवा प्रदाता हैं, जबकि क्रोम ब्राउज़र है।",
+    "diff": "Easy",
+    "source": "RSMSSB Patwari PYQ"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t7",
+    "q": "Choose the word that means 'doing something at the agreed or proper time':",
+    "opts": [
+      "Tardy",
+      "Punctual",
+      "Erratic",
+      "Leisurely"
+    ],
+    "ans": 1,
+    "exp": "'Punctual' means happening or doing something at the agreed or proper time.",
+    "diff": "Easy",
+    "source": "Rajasthan CET Sr Sec PYQ"
+  },
+  {
+    "subjectId": "english",
+    "topicId": "en_t3",
+    "q": "Fill in the blank with the correct preposition:<br>He raised his finger to point ___ his opponent during the debate.",
+    "opts": [
+      "on",
+      "to",
+      "for",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "'Point to' is used to indicate direction toward someone or something.",
+    "diff": "Medium",
+    "source": "Rajasthan CET Sr Sec PYQ"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "स्वामी दयानंद सरस्वती द्वारा 1883 ई. में 'परोपकारिणी सभा' की स्थापना कहाँ की गई थी?",
+    "opts": [
+      "अजमेर",
+      "उदयपुर",
+      "जोधपुर",
+      "कोटा"
+    ],
+    "ans": 1,
+    "exp": "स्वामी दयानंद सरस्वती ने फरवरी 1883 में उदयपुर में परोपकारिणी सभा की स्थापना की थी।",
+    "diff": "Medium",
+    "source": "RSMSSB Lab Assistant PYQ"
+  },
+  {
+    "subjectId": "raj_hist",
+    "topicId": "rh_t2",
+    "q": "जनवरी 1818 में मेवाड़ के किस महाराणा ने ईस्ट इंडिया कंपनी के साथ सहायक संधि पर हस्ताक्षर किए थे?",
+    "opts": [
+      "महाराणा स्वरूप सिंह",
+      "महाराणा भीम सिंह",
+      "महाराणा फतेह सिंह",
+      "महाराणा सज्जन सिंह"
+    ],
+    "ans": 1,
+    "exp": "13 जनवरी 1818 को मेवाड़ के महाराणा भीम सिंह ने ईस्ट इंडिया कंपनी के साथ संधि की थी।",
+    "diff": "Medium",
+    "source": "RSMSSB Lab Assistant PYQ"
+  },
+  {
+    "subjectId": "polity",
+    "topicId": "po_t3",
+    "q": "राजस्थान की किस योजना के अंतर्गत कृषि उपज मंडियों में किसानों को रियायती दरों पर गुणवत्तापूर्ण भोजन उपलब्ध कराया जाता है?",
+    "opts": [
+      "किसान कलेवा योजना",
+      "अन्नपूर्णा भंडार योजना",
+      "भामाशाह योजना",
+      "इंदिरा रसोई योजना"
+    ],
+    "ans": 0,
+    "exp": "किसान कलेवा योजना के तहत राजस्थान की कृषि उपज मंडियों में किसानों को रियायती दर पर भोजन मिलता है।",
+    "diff": "Easy",
+    "source": "RSMSSB Supervisor PYQ"
+  },
+  {
+    "subjectId": "maths",
+    "topicId": "ma_t1",
+    "q": "व्यंजक x² + (a+b+c)x + ab + bc का सही गुणनखंड क्या होगा?",
+    "opts": [
+      "(x+a)(x+b+c)",
+      "(x+b)(x+a+c)",
+      "(x+c)(x+a+b)",
+      "(x+a)(x+b)"
+    ],
+    "ans": 1,
+    "exp": "x² + (a+b+c)x + b(a+c) = x² + bx + (a+c)x + b(a+c) = (x+b)(x+a+c)।",
+    "diff": "Medium",
+    "source": "RSMSSB Patwari PYQ"
   }
 ];
